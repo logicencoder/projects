@@ -12,7 +12,7 @@ The technology listed with each project is not a limit; I use whatever a project
 
 ### Universal Service Manager
 
-![Universal Service Manager services grid with status, logs and lifecycle controls](https://raw.githubusercontent.com/logicencoder/universal-service-manager-overview/69911dc6b38ee5e5ab071ca3b6847aa15666f0e0/assets/universal-service-manager-services-grid.png)
+![Universal Service Manager service card with status, CPU, memory, uptime and start, stop and restart buttons](https://raw.githubusercontent.com/logicencoder/universal-service-manager-overview/471a2c85bcb8f2eafd016827981bf1d205ee775a/assets/universal-service-manager-service-card.png)
 
 Running a growing set of applications meant a terminal for each of them, separate tools for logs, Docker and systemd, and an SSH session for every small change. I wanted to work efficiently with everything in one place and found nothing that fitted my requirements, so I built my own.
 
@@ -31,11 +31,11 @@ Python apps, Node.js tools, shell jobs, containers and native services appear to
 
 ### Logic Encoder Crypto App Store
 
-![Crypto App Store catalogue, basket, payment progress and completed delivery](https://raw.githubusercontent.com/logicencoder/le-crypto-app-store-overview/a273c0866b31eca342d3e34f0c1d2db2358c27f8/assets/crypto-app-store-catalogue-basket-payment-delivery.png)
+![Logic Encoder Crypto App Store catalogue with versions, prices and Add buttons](https://raw.githubusercontent.com/logicencoder/le-crypto-app-store-overview/70c5de4a220375e7a680a519ebadc332503ad4fe/assets/crypto-app-store-catalogue.png)
 
 I did not set out to sell things; I wanted to try what it takes to sell digital products at all. Accepting crypto payments means solving a lot of different problems, from the security around payments to reliable delivery, and it was demanding and instructive. I could not find anything like it, so I designed the whole architecture myself. It was also a test bed for security: I used it to try protections and to see how well a payment and delivery flow holds up against abuse.
 
-Everything happens inside Telegram: the buyer browses applications with images, prices and versions, gets a payment screen with an order reference, the exact amount, the address and the remaining time, and after verified payment the files arrive directly in the chat. A browser storefront offers the same catalogue. Behind it an operator workspace follows every order live, with filters for waiting, confirming, completed and problem orders, and a warehouse where products, prices, versions and deliverable files are maintained.
+Everything happens inside Telegram: the buyer browses applications with images, prices and versions, gets a payment screen with an order reference, the exact amount, the address and the remaining time, and after verified payment the files arrive directly in the chat. A browser storefront offers the same catalogue. The live store runs on the Ethereum Sepolia test network. Behind it an operator workspace follows every order live, with filters for waiting, confirming, completed and problem orders, and a warehouse where products, prices, versions and deliverable files are maintained.
 
 | Layer | Technologies |
 |---|---|
@@ -84,7 +84,7 @@ It is a configurable trading desk: panels can be moved, resized and collapsed, a
 
 ### Ethereum Gas Tracker
 
-![Ethereum Gas Tracker dashboard with gas price chart and fee tiers](https://raw.githubusercontent.com/logicencoder/ethereum-gas-tracker-plugin-overview/c59c20632fdc165eb3660463dbedc02c0319bb52/assets/ethereum-gas-tracker-dashboard-gas-price-chart.png)
+![Ethereum Gas Tracker fee cards with price in Gwei, tip, wait time and transfer cost](https://raw.githubusercontent.com/logicencoder/ethereum-gas-tracker-plugin-overview/ccf8e6d5db3db54101fb41c5d249a1c02336ba3c/assets/ethereum-gas-tracker-tiers.png)
 
 Other gas trackers did not have everything I wanted, so I built my own. It runs publicly on my site and was also a test bed for server-side rendering and search-engine optimisation.
 

@@ -178,17 +178,17 @@ Inside WordPress it shows how visitors reach the site and what they use: an over
 
 ### Celestial Lab
 
-![Celestial Lab satellite map with a 3D globe of orbiting objects](https://raw.githubusercontent.com/logicencoder/celestial-lab-plugin-overview/75f0c881bf7ccb1e8403e5c7ca94fd8cdb3036f3/assets/celestial-lab-satellite-map-3d-globe-orbits.png)
+![Celestial Lab live 3D globe with every tracked satellite, the ISS selected with its orbit](https://raw.githubusercontent.com/logicencoder/celestial-lab-plugin-overview/ac7df4a3c5c0e351a93de6892daa8544065b5eac/assets/live-globe.png)
 
 Mostly a fun project: I am an astronomy fan, and I wanted one place where I can look at space instead of many separate archives.
 
-Seven experiences share one workspace, starting with a source-aware summary. Satellite Map explores published orbital catalogues, filters orbital bands and follows the ISS or Tiangong, with a separately loaded Starlink layer; aurora, space environment, solar wind and alerts relate geomagnetic activity to the measurements behind it; Sun Live combines an observed solar disk, wavelengths, active regions and flares; People in Space separates the provider-reported roster from mission context; and there are views for exoplanets, asteroid encounters and launches.
+Nine live modules and a Space overview page share one workspace. Earth observation shows earthquakes, satellite fire detections, industrial fires, Arctic and Antarctic sea ice and a day-and-night globe. Satellites follows every tracked object from the CelesTrak catalogues on a live 3D globe, predicts visible passes for your location and watches orbital decay. People in space lists who is aboard the ISS and Tiangong with their ground track; the Moon module computes phases, eclipses and landing sites without any feed; Space weather and Sun show the Kp index, aurora forecast, 12 solar channels, active regions and flare probabilities; and there are views for launches, near-Earth asteroids, fireballs and exoplanets.
 
 | Layer | Technologies |
 |---|---|
 | Type | WordPress plugin |
 | Application | WordPress, PHP, JavaScript, HTML, CSS |
-| Interactive visualization | Three.js, Globe.gl, WebGL |
+| Interactive visualization | Three.js, satellite.js, WebGL |
 | Data collection | Python |
 
 [Overview](https://github.com/logicencoder/celestial-lab-plugin-overview) · [Live](https://logicencoder.com/celestial-lab/)

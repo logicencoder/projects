@@ -120,7 +120,7 @@ A visitor picks a coin and sees its price, 24-hour statistics, volume, how tradi
 
 I was curious how the applications that add subtitles to a video are made, so I started to take the idea apart. That was reverse engineering, and step by step I kept adding more multimedia features. The audio-effects lab came from something I had wanted for years: building effects for music myself.
 
-It is one web application with ten workspaces: Studio (transcribe, edit lines, style and render), an audio effects lab with 68 visualizers, a video effects lab with 87 overlays, context prompts, a video editor, a downloader, vocal and stem separation with 14 models, a hardware panel, an automation workflow that posts to X, Telegram and Rumble only after approval, and settings. Clips can be processed one by one or in batches, from source file to finished video. It runs on my own computer; transcription uses the CPU or an optional GPU render node.
+It is one web application with ten workspaces: Studio (transcribe, edit lines, style and render), an audio effects lab with 68 visualizers, a video effects lab with 87 overlays, context prompts, a video editor, a downloader, vocal and stem separation with 14 models, a hardware panel, an automation workflow that posts to X, Telegram and Rumble (by default only after approval), and settings. Clips can be processed one by one or in batches, from source file to finished video. It runs on my own computer; transcription uses the CPU or an optional GPU render node.
 
 | Layer | Technologies |
 |---|---|

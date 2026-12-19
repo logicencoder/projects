@@ -195,11 +195,11 @@ Seven experiences share one workspace, starting with a source-aware summary. Sat
 
 ### System Monitor App
 
-![System Monitor App terminal dashboard](https://raw.githubusercontent.com/logicencoder/system-monitor-app-overview/d254228adc2cccd1bde1f951493a704bdd7c1990/system-monitor-app-terminal-dashboard.png)
+![System Monitor App CPU panel with total load, per-core bars, frequency, load average and uptime](https://raw.githubusercontent.com/logicencoder/system-monitor-app-overview/4868d3e22076aa43c86b81ac879b78ea468a2bec/assets/system-monitor-app-cpu-panel.png)
 
 I did not want seven terminals open just to watch the hardware, so I put everything in one place and can keep working.
 
-A single terminal program (Textual and psutil, one self-contained Linux executable) with panels for CPU with per-core load, memory and swap, network, disk, GPU and temperature sensors. Processes can be sorted by CPU or memory with one key, important systemd services and blocked firewall connections are listed, and an alerts panel keeps the last 100 alerts. It works in a plain SSH session, with no desktop on the monitored machine.
+A single terminal program (Textual and psutil, also built as one Linux x86_64 executable) with panels for CPU with per-core load, memory and swap, network with ping latency, disk, NVIDIA GPU, temperature sensors and battery. Processes can be sorted by CPU or memory with one key, 17 important systemd services show their state, a firewall panel counts blocked connections (needs root), and an alerts panel shows the latest warnings from configurable thresholds.
 
 | Layer | Technologies |
 |---|---|

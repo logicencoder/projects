@@ -142,13 +142,13 @@ A self-hosted, defensive vulnerability-management console for my own network and
 
 [Overview](https://github.com/logicencoder/security-orchestrator-overview)
 
-### LE HSCR — Radio Monitoring Workspace
+### LE HSCR
 
-![LE HSCR radio monitoring workspace](https://raw.githubusercontent.com/logicencoder/le-hscr-overview/fcbe22bb9830dc80983ea6d5e8b2455d5cc27e72/assets/le-hscr-radio-monitoring-workspace.png)
+![LE HSCR Bluetooth radar with nearby devices placed on close, near and far rings](https://raw.githubusercontent.com/logicencoder/le-hscr-overview/81d3b42d60abfa3f5adb5d5f2b59593a3a0e3b17/assets/le-hscr-bluetooth-radar.png)
 
 A single browser console for Bluetooth, Wi-Fi, satellite reception and USB, meant for authorised radio research on equipment and networks I own or may test.
 
-It shows what the connected adapters and the tuner can see, keeps the history of what was seen and merges the logs of all radios into one stream. Bluetooth LE scans actively or passively and parses iBeacon and Eddystone advertisements; Wi-Fi scans in managed or monitor mode with a spectrum trace and waterfall; the satellite tuner is detected, powered and tuned by transponder or manually; the USB view lists attached devices and can reset one when an adapter disappears. It runs in a Docker container with the adapters passed through, stays on the local network by default and sends no telemetry.
+It shows what the connected adapters and the tuner can see, keeps the history of what was seen and merges the logs of all radios into one stream. Bluetooth LE scans actively or passively and parses iBeacon and Eddystone advertisements; Wi-Fi scans in managed or monitor mode with a spectrum trace and waterfall; Wi-Fi capture saves handshakes as .pcap and hc22000 for my own networks; the satellite tuner scans transponders into a channel list, plays and records channels and analyses the transport stream; the USB view shows the device tree and can rescan or reset the host controllers when an adapter disappears. It runs in a Docker container with the adapters passed through, on my own network, without a login.
 
 | Layer | Technologies |
 |---|---|

@@ -98,19 +98,19 @@ Every new block becomes three send tiers (economical, standard and faster inclus
 
 [Overview](https://github.com/logicencoder/ethereum-gas-tracker-plugin-overview) · [Live](https://logicencoder.com/ethereum-gas-tracker/)
 
-### MEXC Live Statistics
+### MEXC Live Trading Stats
 
-![MEXC Live Statistics dashboard with market trades and analytics](https://raw.githubusercontent.com/logicencoder/mexc-live-stats-plugin-overview/f6dcf708abb56af0f24a134d11fda7ed140583f7/assets/mexc-live-statistics-live-dashboard-market-trades.png)
+![MEXC Live Trading Stats pair overview with price, 24 h change, volume and bot score](https://raw.githubusercontent.com/logicencoder/mexc-live-stats-plugin-overview/b66b5787b3d378eab858e1f7ad4ea48c619e3f54/assets/mexc-live-trading-stats-coin-overview.png)
 
 A test of optimisation: processing a lot of real-time data, aggregating it and drawing it for many visitors at once without wasting resources. The same thing exists for the Gate exchange.
 
-A visitor picks a coin and sees its price, 24-hour statistics, volume, how trading splits between buyers and sellers, detected bot activity and a live tape of trades, all updated over a WebSocket. For the operator there is a Coin Manager (tracked, dead and missing pairs, add and reload, an activity log) and a monitoring area for connection throughput and server health. Each coin is also published as a server-rendered page with structured data, so search engines can read it without running JavaScript.
+A visitor picks one of about 1,100 MEXC USDT spot pairs and sees its price, 24-hour statistics, buy and sell order flow, trade sizes, liquidity (spread and the cost of a $10K or $100K market buy), a bot-activity score that compares repeated sizes, timing and bursts with chance, the usual day by hour, how MEXC prices compare with Gate, and a live tape of trades with TXT, CSV and JSON export. Market-wide views list unusual volume against the last 7 days and the share of pairs that saw more buying than selling. Trades arrive over a WebSocket in MessagePack frames; each pair also has a server-rendered page with structured data, so search engines can read it without JavaScript.
 
 | Layer | Technologies |
 |---|---|
-| Type | WordPress plugin |
-| Application | PHP, WordPress |
-| Supporting technologies | HTML, CSS, JavaScript; MEXC public market data; WebSockets; optional TradingView chart (off by default) |
+| Type | WordPress plugin with a Python data service |
+| Application | PHP, WordPress; Python, FastAPI, PostgreSQL |
+| Supporting technologies | JavaScript with own SVG charts; MEXC public market streams; WebSockets, MessagePack |
 
 [Overview](https://github.com/logicencoder/mexc-live-stats-plugin-overview) · [Live](https://logicencoder.com/mexc-app/) · [Same thing for the Gate exchange](https://logicencoder.com/gate-app/)
 

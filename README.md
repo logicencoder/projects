@@ -12,7 +12,7 @@ The technology listed with each project is not a limit; I use whatever a project
 
 ### Universal Service Manager
 
-![Universal Service Manager service card with status, CPU, memory, uptime and start, stop and restart buttons](https://raw.githubusercontent.com/logicencoder/universal-service-manager-overview/471a2c85bcb8f2eafd016827981bf1d205ee775a/assets/universal-service-manager-service-card.png)
+![Universal Service Manager service card with status, CPU, memory, uptime and start, stop and restart buttons](https://raw.githubusercontent.com/logicencoder/universal-service-manager-overview/889a93c2730b439ec90706b89aaa22f56be520dc/assets/universal-service-manager-service-card.png)
 
 Running a growing set of applications meant a terminal for each of them, separate tools for logs, Docker and systemd, and an SSH session for every small change. I wanted to work efficiently with everything in one place and found nothing that fitted my requirements, so I built my own.
 
@@ -31,7 +31,7 @@ Python apps, Node.js tools, shell jobs, containers and native services appear to
 
 ### Logic Encoder Crypto App Store
 
-![Logic Encoder Crypto App Store catalogue with versions, prices and Add buttons](https://raw.githubusercontent.com/logicencoder/le-crypto-app-store-overview/70c5de4a220375e7a680a519ebadc332503ad4fe/assets/crypto-app-store-catalogue.png)
+![Logic Encoder Crypto App Store catalogue with versions, prices and Add buttons](https://raw.githubusercontent.com/logicencoder/le-crypto-app-store-overview/8877dee9b9e3ed853be71a9c1e9799e1d5806340/assets/crypto-app-store-catalogue.png)
 
 I did not set out to sell things; I wanted to try what it takes to sell digital products at all. Accepting crypto payments means solving a lot of different problems, from the security around payments to reliable delivery, and it was demanding and instructive. I could not find anything like it, so I designed the whole architecture myself. It was also a test bed for security: I used it to try protections and to see how well a payment and delivery flow holds up against abuse.
 
@@ -51,7 +51,7 @@ Everything happens inside Telegram: the buyer browses applications with images, 
 
 ### Logic Encoder Work Brain
 
-![Logic Encoder Work Brain 3D knowledge graph with notes, projects, skills and sources as coloured points](https://raw.githubusercontent.com/logicencoder/second-brain-overview/6527219603efa4efafdff887a13a39a27a3c49ba/assets/work-brain-3d-graph.png)
+![Logic Encoder Work Brain 3D knowledge graph with notes, projects, skills and sources as coloured points](https://raw.githubusercontent.com/logicencoder/second-brain-overview/269dc28590f6434a13559eb10779716ee9e6517d/assets/work-brain-3d-graph.png)
 
 My work is spread over dozens of projects, notes and decisions. Based on Andrej Karpathy's idea of an LLM-maintained wiki and the 3D brain application from Nate Herk's AIS-OS, I built a personal knowledge system so that I can work more efficiently. It really does improve my work; I have checked that myself.
 
@@ -69,7 +69,7 @@ Notes become points of an explorable 3D graph, coloured by kind (work knowledge,
 
 ### MEXC Trading App
 
-![MEXC Trading App order book with asks, bids, quantities and cumulative depth](https://raw.githubusercontent.com/logicencoder/mexc_trading_app-overview/489679a7c9302390c76e6c8e24dfdc3b686efb9a/assets/mexc-trading-app-order-book.png)
+![MEXC Trading App order book with asks, bids, quantities and cumulative depth](https://raw.githubusercontent.com/logicencoder/mexc_trading_app-overview/211a9eb696aa0b2bdb8dddb7ee0efdfcb2f3a4dd/assets/mexc-trading-app-order-book.png)
 
 Building my own trading interface with bots, completely from the ground up, was a dream of mine for many years. I wanted full control over how I trade, with manual trading and automation in one workstation that I understand to the last detail.
 
@@ -84,7 +84,7 @@ It is a configurable trading desk: panels can be moved, resized and collapsed, a
 
 ### Ethereum Gas Tracker
 
-![Ethereum Gas Tracker fee cards with price in Gwei, tip, wait time and transfer cost](https://raw.githubusercontent.com/logicencoder/ethereum-gas-tracker-plugin-overview/ccf8e6d5db3db54101fb41c5d249a1c02336ba3c/assets/ethereum-gas-tracker-tiers.png)
+![Ethereum Gas Tracker fee cards with price in Gwei, tip, wait time and transfer cost](https://raw.githubusercontent.com/logicencoder/ethereum-gas-tracker-plugin-overview/87a01af8028011d8150d8d793b063d0119f53533/assets/ethereum-gas-tracker-tiers.png)
 
 Other gas trackers did not have everything I wanted, so I built my own. It runs publicly on my site and was also a test bed for server-side rendering and search-engine optimisation.
 
@@ -100,7 +100,7 @@ Every new block becomes three send tiers (economical, standard and faster inclus
 
 ### MEXC Live Trading Stats
 
-![MEXC Live Trading Stats pair overview with price, 24 h change, volume and bot score](https://raw.githubusercontent.com/logicencoder/mexc-live-stats-plugin-overview/b66b5787b3d378eab858e1f7ad4ea48c619e3f54/assets/mexc-live-trading-stats-coin-overview.png)
+![MEXC Live Trading Stats pair overview with price, 24 h change, volume and bot score](https://raw.githubusercontent.com/logicencoder/mexc-live-stats-plugin-overview/1bb7ea191b46851cd9298c875dd117369cdbe928/assets/mexc-live-trading-stats-coin-overview.png)
 
 A test of optimisation: processing a lot of real-time data, aggregating it and drawing it for many visitors at once without wasting resources. The same thing exists for the Gate exchange.
 
@@ -116,7 +116,7 @@ A visitor picks one of about 1,100 MEXC USDT spot pairs and sees its price, 24-h
 
 ### LE Karaoke Studio
 
-![LE Karaoke Studio Audio Effects Lab grid of animated music visualizers](https://raw.githubusercontent.com/logicencoder/le-karaoke-studio-overview/b91100a431e5d6df1d326cbafa4ad6c0827ab890/assets/le-karaoke-studio-afx-effect-grid.png)
+![LE Karaoke Studio Audio Effects Lab grid of animated music visualizers](https://raw.githubusercontent.com/logicencoder/le-karaoke-studio-overview/4575b2f4c76e479ae802f4d82119fbec9983e91d/assets/le-karaoke-studio-afx-effect-grid.png)
 
 I was curious how the applications that add subtitles to a video are made, so I started to take the idea apart. That was reverse engineering, and step by step I kept adding more multimedia features. The audio-effects lab came from something I had wanted for years: building effects for music myself.
 
@@ -144,7 +144,7 @@ A self-hosted, defensive vulnerability-management console for my own network and
 
 ### LE HSCR
 
-![LE HSCR Bluetooth radar with nearby devices placed on close, near and far rings](https://raw.githubusercontent.com/logicencoder/le-hscr-overview/81d3b42d60abfa3f5adb5d5f2b59593a3a0e3b17/assets/le-hscr-bluetooth-radar.png)
+![LE HSCR Bluetooth radar with nearby devices placed on close, near and far rings](https://raw.githubusercontent.com/logicencoder/le-hscr-overview/017d98483fef07376e93697889d3b08ba1881587/assets/le-hscr-bluetooth-radar.png)
 
 A single browser console for Bluetooth, Wi-Fi, satellite reception and USB, meant for authorised radio research on equipment and networks I own or may test.
 
@@ -213,7 +213,7 @@ A single terminal program (Textual and psutil, one self-contained Linux executab
 
 ### Rocinante Command Center
 
-![Rocinante Command Center simulated navigation](https://raw.githubusercontent.com/logicencoder/roci-command-center-overview/76d1af1701427683a75136a5c288d2611a859333/assets/rocinante-command-center-solar-system-tactical-deck.png)
+![Rocinante Command Center simulated navigation](https://raw.githubusercontent.com/logicencoder/roci-command-center-overview/983d6a8cc0400ff482f483e47b2445fd95e073f0/assets/rocinante-command-center-solar-system-tactical-deck.png)
 
 A fictional ship command deck that I built to show a visual style I can deploy to other applications: dense, instrument-like panels, 3D scenes and live-moving data.
 
@@ -230,7 +230,7 @@ You can operate it: a command deck for a light frigate with three sections and f
 
 ### Le Sound Normalizer
 
-![Le Sound Normalizer with compressor knobs and 15-band equalizer](https://raw.githubusercontent.com/logicencoder/le-sound-normalizer-overview/ca883ee28549150d457c51dd0e0c5d7fe200c17f/assets/le-sound-normalizer-15-band-equalizer-compressor.png)
+![Le Sound Normalizer with compressor knobs and 15-band equalizer](https://raw.githubusercontent.com/logicencoder/le-sound-normalizer-overview/c40effc08a0812facde8e47b77a6f7ee1bde4448/assets/le-sound-normalizer-15-band-equalizer-compressor.png)
 
 Watching films, the jump from quiet dialogue to a loud action scene meant reaching for the volume again and again, which is annoying. I built a normalizer for that. It was also my test of building, compiling and packaging an application for Windows, because most of what I write targets Linux.
 
@@ -250,7 +250,7 @@ You choose a loudness ceiling and how firmly loud material is pulled toward quie
 
 ### Ethereum Chain Swap Monitor
 
-![Ethereum Chain Swap Monitor swap detail with pool liquidity breakdown](https://raw.githubusercontent.com/logicencoder/eth-chain-swaps-monitor-overview/8fe4193f20b100d6523d750b175e89951727ae87/assets/eth-chain-swap-monitor-pool-liquidity-breakdown-swap-detail.png)
+![Ethereum Chain Swap Monitor swap detail with pool liquidity breakdown](https://raw.githubusercontent.com/logicencoder/eth-chain-swaps-monitor-overview/136b07fb4d78a351b71c37adfbeb5a862923a72b/assets/eth-chain-swap-monitor-pool-liquidity-breakdown-swap-detail.png)
 
 Another data-heavy build: following swaps on Ethereum as they happen means processing a large amount of data reliably in real time.
 
@@ -265,7 +265,7 @@ A Python process reads new Ethereum blocks and logs from a node, recognises swap
 
 ### CEX/DEX Arbitrage App
 
-![CEX/DEX Arbitrage App with pool discovery, arbitrage scanner and trading rules](https://raw.githubusercontent.com/logicencoder/cex-dex-arb-overview/5a6b8c1144a49414fa3fb7ccf8cf3581b60bbd86/assets/cex-dex-arbitrage-app-pool-discovery-arb-scanner-trading-rules.png)
+![CEX/DEX Arbitrage App with pool discovery, arbitrage scanner and trading rules](https://raw.githubusercontent.com/logicencoder/cex-dex-arb-overview/b04b60fa7d2b537ce72aa6dbab6cd8c2eea7921a/assets/cex-dex-arbitrage-app-pool-discovery-arb-scanner-trading-rules.png)
 
 One of my first big applications, a monolith of roughly twenty thousand lines. I used it to test how such a project can be taken apart into microservices, how to display a lot of different real-time data at once and how to automate trades by market criteria.
 
@@ -297,7 +297,7 @@ A fast native Linux player for local audio and video and for URLs such as YouTub
 
 ### Dynex MEXC Balance Monitor
 
-![Dynex MEXC Balance Monitor dashboard with balance, in and out charts and transaction feed](https://raw.githubusercontent.com/logicencoder/dynex-mexc-balance-monitor-plugin-overview/8b2c6d80a105ee7ceb0ac9247f2a88e8e4670eb4/assets/dynex-mexc-balance-monitor-live-dashboard-in-out-charts.png)
+![Dynex MEXC Balance Monitor dashboard with balance, in and out charts and transaction feed](https://raw.githubusercontent.com/logicencoder/dynex-mexc-balance-monitor-plugin-overview/136f68ab744afa27c141f9b0d04c49a645427ab2/assets/dynex-mexc-balance-monitor-live-dashboard-in-out-charts.png)
 
 The data about how much DNX the exchange wallet holds and moves was not published anywhere; only I had it. I wanted to make those flows visible to everyone, so I built this monitor and put it on my site.
 
@@ -316,7 +316,7 @@ A Python worker scans the chain and posts summaries to a WordPress plugin. The d
 
 ### TS Analyzer
 
-![TS Analyzer inspecting an actual receiver transport stream](https://raw.githubusercontent.com/logicencoder/ts-analyzer-overview/0d6b2ffbd7964526782d51f9fec36e1c8ad081d5/assets/ts-analyzer-transport-analysis.png)
+![TS Analyzer inspecting an actual receiver transport stream](https://raw.githubusercontent.com/logicencoder/ts-analyzer-overview/c9b248b3e382655fd34e7b92128abf9f2534243e/assets/ts-analyzer-transport-analysis.png)
 
 I am interested in satellite feeds and in analysing streams, not in watching television. I wanted an application for looking inside transport streams.
 
@@ -330,7 +330,7 @@ A stream can look unstable because of reception, tuning, transport errors or the
 
 ### LE Settings
 
-![LE Settings administration console](https://raw.githubusercontent.com/logicencoder/le-settings-plugin-overview/bb65c6d7748d5787a647417964705b8f1b6cf4f6/assets/le-settings-admin-console-overview.png)
+![LE Settings administration console](https://raw.githubusercontent.com/logicencoder/le-settings-plugin-overview/e0d3f13f18488f4ef793333b15006f0e42bd6d7e/assets/le-settings-admin-console-overview.png)
 
 A test bed for managing my own WordPress site from one console: protection and security features, and notifications to me when something happens.
 
@@ -346,7 +346,7 @@ The console has nine tabs. Status shows which protections and trackers are on; T
 
 ### Logic Encoder Enhanced Theme
 
-![Logic Encoder Enhanced WordPress theme front page](https://raw.githubusercontent.com/logicencoder/logic-encoder-theme-overview/8e5a586b41684e5d0334b9169c93d9a22c014dc2/logic-encoder-theme-wordpress-front-page.png)
+![Logic Encoder Enhanced WordPress theme front page](https://raw.githubusercontent.com/logicencoder/logic-encoder-theme-overview/253d3f1badbd6d0e595330a10a0dd1c0014b26f0/logic-encoder-theme-wordpress-front-page.png)
 
 The WordPress theme behind logicencoder.com.
 
@@ -364,7 +364,7 @@ A dark technical design with a homepage built from sections whose text, colours 
 
 ### Russian DC Observatory
 
-![Russian DC Observatory populated public overview](https://raw.githubusercontent.com/logicencoder/russian-dc-observatory-monitor-overview/951c2fe0ab4e9a9cbee154fcaa1294e5c0433732/assets/russian-dc-observatory-connectivity-overview.png)
+![Russian DC Observatory populated public overview](https://raw.githubusercontent.com/logicencoder/russian-dc-observatory-monitor-overview/88bf8d1848689b86cee482368055ae2bd4d00f9f/assets/russian-dc-observatory-connectivity-overview.png)
 
 A research workspace for comparing evidence about Russian Internet connectivity, where sources and uncertainty stay visible and a missing observation is never treated as proof of an outage.
 
@@ -380,7 +380,7 @@ The overview brings service observations, network incidents, traffic context and
 
 ### Awair Monitor Dashboard
 
-![Awair environmental metrics and measurement history](https://raw.githubusercontent.com/logicencoder/le-awair-monitor-dashboard-overview/1154807b0cd2a9dd009256f177a5bbb623567599/assets/awair-monitor-dashboard-air-quality-score-trend-history.png)
+![Awair environmental metrics and measurement history](https://raw.githubusercontent.com/logicencoder/le-awair-monitor-dashboard-overview/8fab091ceb0a4c334feb85773589cf1244b5f4d1/assets/awair-monitor-dashboard-air-quality-score-trend-history.png)
 
 Nothing like this existed: the manufacturer only offers a complicated cloud route. I found that the device has a local API, so I built my own dashboard in the browser.
 
@@ -397,7 +397,7 @@ A score gauge and cards for temperature, humidity and the other air-quality valu
 
 ### Air Quality Slovakia
 
-![Air Quality Slovakia history of hourly readings and station changes](https://raw.githubusercontent.com/logicencoder/air-quality-slovakia-bridge-overview/aa117721e4a6f29b286fd9fcbd34a0f934f4d1cc/assets/air-quality-slovakia-history-hourly-source-index.png)
+![Air Quality Slovakia history of hourly readings and station changes](https://raw.githubusercontent.com/logicencoder/air-quality-slovakia-bridge-overview/9095ef15edcb3da6e9ab9af025ec21095e60f4d5/assets/air-quality-slovakia-history-hourly-source-index.png)
 
 Air quality in Slovakia from the national monitoring network, with the source and the age of each number visible.
 
@@ -418,7 +418,7 @@ One board and one map show where the air is clean, where it is not and how that 
 
 ### Dynex Large Transactions
 
-![Dynex Large Transactions live transaction feed](https://raw.githubusercontent.com/logicencoder/dynex-large-transactions-plugin-overview/7272500cdab077e7e8f7dc234a7918703a1a9b08/assets/dynex-large-transactions-live-transactions-expanded.png)
+![Dynex Large Transactions live transaction feed](https://raw.githubusercontent.com/logicencoder/dynex-large-transactions-plugin-overview/8eba1676d3f097dc0a0af389a1ca014a116c2048/assets/dynex-large-transactions-live-transactions-expanded.png)
 
 Large transfers disappear in a busy chain feed, so this view keeps them apart.
 

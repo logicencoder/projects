@@ -129,6 +129,19 @@ It is one web application with ten workspaces: Studio (transcribe, edit lines, s
 
 [Overview](https://github.com/logicencoder/le-karaoke-studio-overview)
 
+### Security Orchestrator
+
+![Security Orchestrator vulnerabilities table with lab data: critical Apache path traversal findings and high nghttp2 and sudo findings on lab servers](https://raw.githubusercontent.com/logicencoder/security-orchestrator-overview/5a4205958a350d30efb71464c1d7b91183d74b93/assets/security-orchestrator-vulnerability-list.png)
+
+A self-hosted, defensive vulnerability-management console for my own network and websites. It finds the devices on the networks it is allowed to scan, lists their services and installed packages, matches them against a local copy of public vulnerability databases (NVD, CISA KEV, EPSS, OSV, Exploit-DB, Ubuntu and Debian trackers), confirms findings with safe checks only (Metasploit runs just a module's `check`), and plans package upgrades that run only after two approvals, with a dry run and rollback. Websites get passive header and TLS checks, and active checks only with an authorisation. Every screenshot comes from a built-in test lab of deliberately vulnerable machines; the earlier Red-Team Lite project was merged into it.
+
+| Layer | Technologies |
+|---|---|
+| Application | Python, FastAPI, SQLite |
+| Supporting technologies | Nmap and other Kali tools in containers; Metasploit (check only); JavaScript single-page console with Server-Sent Events |
+
+[Overview](https://github.com/logicencoder/security-orchestrator-overview)
+
 ### LE HSCR — Radio Monitoring Workspace
 
 ![LE HSCR radio monitoring workspace](https://raw.githubusercontent.com/logicencoder/le-hscr-overview/fcbe22bb9830dc80983ea6d5e8b2455d5cc27e72/assets/le-hscr-radio-monitoring-workspace.png)

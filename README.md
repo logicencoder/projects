@@ -51,7 +51,7 @@ Everything happens inside Telegram: the buyer browses applications with images, 
 
 ### Logic Encoder Work Brain
 
-![Logic Encoder Work Brain 3D knowledge graph](https://raw.githubusercontent.com/logicencoder/second-brain-overview/ade90436790d039dca7ef10b3221989c35a76dea/assets/logic-encoder-work-brain-3d-knowledge-graph.png)
+![Logic Encoder Work Brain 3D knowledge graph with notes, projects, skills and sources as coloured points](https://raw.githubusercontent.com/logicencoder/second-brain-overview/6527219603efa4efafdff887a13a39a27a3c49ba/assets/work-brain-3d-graph.png)
 
 My work is spread over dozens of projects, notes and decisions. Based on Andrej Karpathy's idea of an LLM-maintained wiki and the 3D brain application from Nate Herk's AIS-OS, I built a personal knowledge system so that I can work more efficiently. It really does improve my work; I have checked that myself.
 
@@ -69,11 +69,11 @@ Notes become points of an explorable 3D graph, coloured by kind (work knowledge,
 
 ### MEXC Trading App
 
-![MEXC Trading App dashboard with chart, order book and manual order panel](https://raw.githubusercontent.com/logicencoder/mexc_trading_app-overview/b79be717b87b75ccec6b3d8b426609f326df60b5/assets/mexc-trading-app-trading-dashboard-order-book.png)
+![MEXC Trading App order book with asks, bids, quantities and cumulative depth](https://raw.githubusercontent.com/logicencoder/mexc_trading_app-overview/489679a7c9302390c76e6c8e24dfdc3b686efb9a/assets/mexc-trading-app-order-book.png)
 
 Building my own trading interface with bots, completely from the ground up, was a dream of mine for many years. I wanted full control over how I trade, with manual trading and automation in one workstation that I understand to the last detail.
 
-It is a configurable trading desk: panels can be moved, resized and collapsed, and the layout saved and reset, around a chart, the order book with depth, a live trades tape, balances and a trading panel with size shortcuts. The bot panel offers five modes: Mode 1 Instant Execution takes orders from other traders inside a price range with market orders (styles TAKE, PING, 50/50 or RANDOM); Mode 2 Grid Limit Orders places layered limit orders and replenishes them when filled; Mode 3 Step Re-entry Ladder places one order and moves the price by a percentage after each full fill until a stop rule or the budget is reached; Mode 4 Front of Book keeps one order at the best bid or ask and re-quotes one tick ahead when displaced; Mode 5 Scheduled Exact places one exact limit order at a set time. A multi-bot workspace, performance information, system statistics and debug logs help me follow and investigate what the bots do.
+It is a configurable trading desk: panels can be moved, resized and collapsed, and the layout saved and reset, around a chart, the order book with depth, a live trades tape, balances and a trading panel with size shortcuts. The bot panel offers five modes: Mode 1 Instant Execution trades against book levels inside a price range with immediate-or-cancel limit orders or briefly held limit orders (styles TAKE, PING, 50/50 or RANDOM); Mode 2 keeps one limit order in the range and places the next one after a fill, cancel or expiry; Mode 3 Step Re-entry Ladder places one order and moves the price by a percentage after each full fill until a stop rule or the budget is reached; Mode 4 Front of Book keeps one order at the best bid or ask and re-quotes one tick ahead when displaced; Mode 5 Scheduled Exact places one exact limit order at a set time. A multi-bot workspace, performance information, system statistics and debug logs help me follow and investigate what the bots do.
 
 | Layer | Technologies |
 |---|---|

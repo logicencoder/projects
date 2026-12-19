@@ -116,16 +116,16 @@ A visitor picks a coin and sees its price, 24-hour statistics, volume, how tradi
 
 ### LE Karaoke Studio
 
-![LE Karaoke Studio workspace with transcription, editor and timeline](https://raw.githubusercontent.com/logicencoder/le-karaoke-studio-overview/2ed33c86e42aa9774c3cfee7a482f40597e4e0c6/assets/le-karaoke-studio-work-transcription-editor-timeline.png)
+![LE Karaoke Studio Audio Effects Lab grid of animated music visualizers](https://raw.githubusercontent.com/logicencoder/le-karaoke-studio-overview/b91100a431e5d6df1d326cbafa4ad6c0827ab890/assets/le-karaoke-studio-afx-effect-grid.png)
 
 I was curious how the applications that add subtitles to a video are made, so I started to take the idea apart. That was reverse engineering, and step by step I kept adding more multimedia features. The audio-effects lab came from something I had wanted for years: building effects for music myself.
 
-It is one web application with ten workspaces: Studio (transcribe, edit lines, style and render), audio and video effects labs, context prompts, a video editor, a downloader, vocal and stem separation, a GPU watch panel, an automation workflow and settings. Clips can be processed one by one or in batches, with subtitle styling and visualiser options for a consistent look, job progress and downloadable results, from source file to finished video. It runs on a GPU machine under my own control.
+It is one web application with ten workspaces: Studio (transcribe, edit lines, style and render), an audio effects lab with 68 visualizers, a video effects lab with 87 overlays, context prompts, a video editor, a downloader, vocal and stem separation with 14 models, a hardware panel, an automation workflow that posts to X, Telegram and Rumble only after approval, and settings. Clips can be processed one by one or in batches, from source file to finished video. It runs on my own computer; transcription uses the CPU or an optional GPU render node.
 
 | Layer | Technologies |
 |---|---|
 | Application | Python, FastAPI |
-| Supporting technologies | React, TypeScript; Whisper, PyTorch; FFmpeg, Remotion, HyperFrames; yt-dlp |
+| Supporting technologies | React, TypeScript; faster-whisper, Parakeet, PyTorch; FFmpeg, Remotion, HyperFrames; yt-dlp |
 
 [Overview](https://github.com/logicencoder/le-karaoke-studio-overview)
 

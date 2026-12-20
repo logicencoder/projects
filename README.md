@@ -116,7 +116,7 @@ A visitor picks one of about 1,100 MEXC USDT spot pairs and sees its price, 24-h
 
 ### LE Karaoke Studio
 
-![LE Karaoke Studio work screen with transcription, editor and timeline](https://raw.githubusercontent.com/logicencoder/le-karaoke-studio-overview/2ed33c86e42aa9774c3cfee7a482f40597e4e0c6/assets/le-karaoke-studio-work-transcription-editor-timeline.png)
+![LE Karaoke Studio desktop view with a finished demo job, pipeline steps, project log and live karaoke subtitle preview](https://raw.githubusercontent.com/logicencoder/le-karaoke-studio-overview/4762ef4c579d231c5f14ceaebbb2f613d913cba8/assets/le-karaoke-studio-desktop-demo.png)
 
 I was curious how the applications that add subtitles to a video are made, so I started to take the idea apart. That was reverse engineering, and step by step I kept adding more multimedia features. The audio-effects lab came from something I had wanted for years: building effects for music myself.
 

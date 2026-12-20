@@ -130,6 +130,51 @@ Besides the markets table and favourites it has market-wide views of unusual vol
 
 [Overview](https://github.com/logicencoder/gate-live-stats-plugin-overview) · [Live](https://logicencoder.com/gate-app/)
 
+### Military Flights Monitor
+
+![Military Flights Monitor live ADS-B map with aircraft details](https://raw.githubusercontent.com/logicencoder/military-flights-monitor-bridge-overview/0ef937dbbb46c5e01f8b1545684977df13e098c1/assets/military-flights-monitor-live-map-aircraft-details.png)
+
+Public ADS-B observations of military aircraft on a live map, a searchable board and activity and intel views.
+
+A Python worker keeps a 14-day sighting log and posts snapshots to a WordPress plugin. The page has a live map with trails and a density layer, a contact card with a 1 to 10 interest score and its reasons, a board that sorts, filters and exports to CSV, 48-hour activity charts and an intel view with aircraft on station, close pairs and new airframes. It is placed with one shortcode.
+
+| Layer | Technologies |
+|---|---|
+| Type | WordPress plugin |
+| Worker | Python, SQLite sighting log |
+| Plugin | PHP and WordPress, REST ingest, shortcode |
+| Interface | JavaScript, Leaflet, SVG charts |
+
+[Overview](https://github.com/logicencoder/military-flights-monitor-bridge-overview) · [Live](https://logicencoder.com/military-flight-tracker/)
+
+### CVE Exploit Tracker
+
+![CVE Exploit Tracker overview: KEV catalogue counters, the vulnerabilities to patch first, overdue KEV deadlines and KEV additions per week](https://raw.githubusercontent.com/logicencoder/cve-exploit-tracker-overview/59eb47b8022d767c37ac566acfdd311c752373b9/assets/cve-exploit-tracker-desktop.png)
+
+Exploited vulnerabilities from public records (the CISA KEV catalogue and recent NVD publications) in a searchable digest, with the vulnerabilities to patch first and overdue KEV deadlines.
+
+| Layer | Technologies |
+|---|---|
+| Type | WordPress plugin |
+| Collection | Python worker that downloads the CISA KEV catalogue and recent NVD publications every six hours |
+| Relevance filter | Keyword list for common server and developer stacks (operating systems, web servers, PHP and WordPress, Python, Node, Java, containers, databases,… |
+| History and de-duplication | SQLite log of what was already published |
+
+[Overview](https://github.com/logicencoder/cve-exploit-tracker-overview) · [Live](https://logicencoder.com/cve-exploit-tracker/)
+
+### European Electricity Monitor
+
+![European Electricity Monitor overview: European day-ahead mean price, hourly price across Europe, cheapest and most expensive market and markets ranked by daily average](https://raw.githubusercontent.com/logicencoder/elec-prices-bridge-overview/d470f7a297439a18925ac3543ff9c277d63f9c1b/assets/european-electricity-monitor-desktop.png)
+
+European electricity prices set against demand, generation and cross-border activity.
+
+| Layer | Technologies |
+|---|---|
+| Type | WordPress plugin |
+| Core stack | Python; PHP; WordPress; JavaScript; SQLite |
+
+[Overview](https://github.com/logicencoder/elec-prices-bridge-overview) · [Live](https://logicencoder.com/european-electricity-monitor/)
+
 ### LE Karaoke Studio
 
 ![LE Karaoke Studio desktop view with a finished demo job, pipeline steps, project log and live karaoke subtitle preview](https://raw.githubusercontent.com/logicencoder/le-karaoke-studio-overview/4762ef4c579d231c5f14ceaebbb2f613d913cba8/assets/le-karaoke-studio-desktop-demo.png)
@@ -506,51 +551,6 @@ Registration, email verification, login, account recovery and access administrat
 | Supporting technologies | HTML, CSS, JavaScript |
 
 [Overview](https://github.com/logicencoder/logicencoder-login-system-plugin-overview) · [Live](https://logicencoder.com/login/)
-
-### European Electricity Monitor
-
-![European Electricity Monitor overview: European day-ahead mean price, hourly price across Europe, cheapest and most expensive market and markets ranked by daily average](https://raw.githubusercontent.com/logicencoder/elec-prices-bridge-overview/d470f7a297439a18925ac3543ff9c277d63f9c1b/assets/european-electricity-monitor-desktop.png)
-
-European electricity prices set against demand, generation and cross-border activity.
-
-| Layer | Technologies |
-|---|---|
-| Type | WordPress plugin |
-| Core stack | Python; PHP; WordPress; JavaScript; SQLite |
-
-[Overview](https://github.com/logicencoder/elec-prices-bridge-overview) · [Live](https://logicencoder.com/european-electricity-monitor/)
-
-### CVE Exploit Tracker
-
-![CVE Exploit Tracker overview: KEV catalogue counters, the vulnerabilities to patch first, overdue KEV deadlines and KEV additions per week](https://raw.githubusercontent.com/logicencoder/cve-exploit-tracker-overview/59eb47b8022d767c37ac566acfdd311c752373b9/assets/cve-exploit-tracker-desktop.png)
-
-Exploited vulnerabilities from public records in a searchable digest, being developed into a professional security search application.
-
-| Layer | Technologies |
-|---|---|
-| Type | WordPress plugin |
-| Collection | Python worker that downloads the CISA KEV catalogue and recent NVD publications every six hours |
-| Relevance filter | Keyword list for common server and developer stacks (operating systems, web servers, PHP and WordPress, Python, Node, Java, containers, databases,… |
-| History and de-duplication | SQLite log of what was already published |
-
-[Overview](https://github.com/logicencoder/cve-exploit-tracker-overview) · [Live](https://logicencoder.com/cve-exploit-tracker/)
-
-### Military Flights Monitor
-
-![Military Flights Monitor live ADS-B map with aircraft details](https://raw.githubusercontent.com/logicencoder/military-flights-monitor-bridge-overview/0ef937dbbb46c5e01f8b1545684977df13e098c1/assets/military-flights-monitor-live-map-aircraft-details.png)
-
-Public ADS-B observations of military aircraft on a live map, a searchable board and activity and intel views.
-
-A Python worker keeps a 14-day sighting log and posts snapshots to a WordPress plugin. The page has a live map with trails and a density layer, a contact card with a 1 to 10 interest score and its reasons, a board that sorts, filters and exports to CSV, 48-hour activity charts and an intel view with aircraft on station, close pairs and new airframes. It is placed with one shortcode.
-
-| Layer | Technologies |
-|---|---|
-| Type | WordPress plugin |
-| Worker | Python, SQLite sighting log |
-| Plugin | PHP and WordPress, REST ingest, shortcode |
-| Interface | JavaScript, Leaflet, SVG charts |
-
-[Overview](https://github.com/logicencoder/military-flights-monitor-bridge-overview) · [Live](https://logicencoder.com/military-flight-tracker/)
 
 ### Application boilerplates
 

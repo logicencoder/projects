@@ -131,7 +131,7 @@ It is one web application with ten workspaces: Studio (transcribe, edit lines, s
 
 ### Security Orchestrator
 
-![Security Orchestrator vulnerabilities table with lab data: critical Apache path traversal findings and high nghttp2 and sudo findings on lab servers](https://raw.githubusercontent.com/logicencoder/security-orchestrator-overview/5a4205958a350d30efb71464c1d7b91183d74b93/assets/security-orchestrator-vulnerability-list.png)
+![Security Orchestrator overview with threat posture, open findings by severity, devices to look at first, event ticker and intel feeds (demo data)](https://raw.githubusercontent.com/logicencoder/security-orchestrator-overview/5c9a368cc20eabc575294fd4f16a207e60ad6a00/assets/security-orchestrator-overview-desktop.png)
 
 A self-hosted, defensive vulnerability-management console for my own network and websites. It finds the devices on the networks it is allowed to scan, lists their services and installed packages, matches them against a local copy of public vulnerability databases (NVD, CISA KEV, EPSS, OSV, Exploit-DB, Ubuntu and Debian trackers), confirms findings with safe checks only (Metasploit runs just a module's `check`), and plans package upgrades that run only after two approvals, with a dry run and rollback. Websites get passive header and TLS checks, and active checks only with an authorisation. Every screenshot comes from a built-in test lab of deliberately vulnerable machines; the earlier Red-Team Lite project was merged into it.
 

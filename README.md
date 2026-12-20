@@ -195,11 +195,11 @@ Nine live modules and a Space overview page share one workspace. Earth observati
 
 ### System Monitor App
 
-![System Monitor App terminal dashboard with status line, CPU and RAM, processes, network, disks, firewall, services and alerts](https://raw.githubusercontent.com/logicencoder/system-monitor-app-overview/40a2ebdca574754d9fffd34767ed093b0abd120a/assets/system-monitor-app-desktop.png)
+![System Monitor App terminal dashboard with status line, CPU and RAM, processes, network, disks, firewall, services and alerts](https://raw.githubusercontent.com/logicencoder/system-monitor-app-overview/c9da8a82e7d94638fdda2921d73af50e829217a2/assets/system-monitor-app-desktop.png)
 
 I did not want seven terminals open just to watch the hardware, so I put everything in one place and can keep working.
 
-A single terminal program (Textual and psutil, also built as one Linux x86_64 executable) with panels for CPU with per-core load, memory and swap, network with ping latency, disk, NVIDIA GPU, temperature sensors and battery. Processes can be sorted by CPU or memory with one key, 17 important systemd services show their state, a firewall panel counts blocked connections (needs root), and an alerts panel shows the latest warnings from configurable thresholds.
+A single terminal program (Textual and psutil, also built as one Linux x86_64 executable) with a one-line status bar and panels for CPU with per-core load, memory and swap, processes, network rates and connections, every mounted disk with its I/O, the firewall, systemd services and alerts from configurable thresholds; an NVIDIA GPU, temperature sensors with the battery and the app's own usage can be switched on. Slow sources are read in a background thread, so the screen never freezes, and a Settings window turns panels on or off and moves them between the two columns while the program runs.
 
 | Layer | Technologies |
 |---|---|

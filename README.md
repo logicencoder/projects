@@ -12,7 +12,7 @@ The technology listed with each project is not a limit; I use whatever a project
 
 ### Universal Service Manager
 
-![Universal Service Manager service card with status, CPU, memory, uptime and start, stop and restart buttons](https://raw.githubusercontent.com/logicencoder/universal-service-manager-overview/889a93c2730b439ec90706b89aaa22f56be520dc/assets/universal-service-manager-service-card.png)
+![Universal Service Manager services grid with live CPU and memory charts per service](https://raw.githubusercontent.com/logicencoder/universal-service-manager-overview/69911dc6b38ee5e5ab071ca3b6847aa15666f0e0/assets/universal-service-manager-services-grid.png)
 
 Running a growing set of applications meant a terminal for each of them, separate tools for logs, Docker and systemd, and an SSH session for every small change. I wanted to work efficiently with everything in one place and found nothing that fitted my requirements, so I built my own.
 
@@ -31,7 +31,7 @@ Python apps, Node.js tools, shell jobs, containers and native services appear to
 
 ### Logic Encoder Crypto App Store
 
-![Logic Encoder Crypto App Store catalogue with versions, prices and Add buttons](https://raw.githubusercontent.com/logicencoder/le-crypto-app-store-overview/8877dee9b9e3ed853be71a9c1e9799e1d5806340/assets/crypto-app-store-catalogue.png)
+![Logic Encoder Crypto App Store catalogue, basket, payment and delivery](https://raw.githubusercontent.com/logicencoder/le-crypto-app-store-overview/a273c0866b31eca342d3e34f0c1d2db2358c27f8/assets/crypto-app-store-catalogue-basket-payment-delivery.png)
 
 I did not set out to sell things; I wanted to try what it takes to sell digital products at all. Accepting crypto payments means solving a lot of different problems, from the security around payments to reliable delivery, and it was demanding and instructive. I could not find anything like it, so I designed the whole architecture myself. It was also a test bed for security: I used it to try protections and to see how well a payment and delivery flow holds up against abuse.
 
@@ -51,7 +51,7 @@ Everything happens inside Telegram: the buyer browses applications with images, 
 
 ### Logic Encoder Work Brain
 
-![Logic Encoder Work Brain 3D knowledge graph with notes, projects, skills and sources as coloured points](https://raw.githubusercontent.com/logicencoder/second-brain-overview/269dc28590f6434a13559eb10779716ee9e6517d/assets/work-brain-3d-graph.png)
+![Logic Encoder Work Brain 3D knowledge graph](https://raw.githubusercontent.com/logicencoder/second-brain-overview/ade90436790d039dca7ef10b3221989c35a76dea/assets/logic-encoder-work-brain-3d-knowledge-graph.png)
 
 My work is spread over dozens of projects, notes and decisions. Based on Andrej Karpathy's idea of an LLM-maintained wiki and the 3D brain application from Nate Herk's AIS-OS, I built a personal knowledge system so that I can work more efficiently. It really does improve my work; I have checked that myself.
 
@@ -69,7 +69,7 @@ Notes become points of an explorable 3D graph, coloured by kind (work knowledge,
 
 ### MEXC Trading App
 
-![MEXC Trading App order book with asks, bids, quantities and cumulative depth](https://raw.githubusercontent.com/logicencoder/mexc_trading_app-overview/211a9eb696aa0b2bdb8dddb7ee0efdfcb2f3a4dd/assets/mexc-trading-app-order-book.png)
+![MEXC Trading App dashboard with bot panel, chart, order book and trading panel](https://raw.githubusercontent.com/logicencoder/mexc_trading_app-overview/1df7043dbc8c22cc41f2b6a4b53b74faf1cc4900/assets/mexc-trading-app-trading-dashboard-order-book.png)
 
 Building my own trading interface with bots, completely from the ground up, was a dream of mine for many years. I wanted full control over how I trade, with manual trading and automation in one workstation that I understand to the last detail.
 
@@ -84,7 +84,7 @@ It is a configurable trading desk: panels can be moved, resized and collapsed, a
 
 ### Ethereum Gas Tracker
 
-![Ethereum Gas Tracker fee cards with price in Gwei, tip, wait time and transfer cost](https://raw.githubusercontent.com/logicencoder/ethereum-gas-tracker-plugin-overview/87a01af8028011d8150d8d793b063d0119f53533/assets/ethereum-gas-tracker-tiers.png)
+![Ethereum Gas Tracker dashboard with network statistics and gas price chart](https://raw.githubusercontent.com/logicencoder/ethereum-gas-tracker-plugin-overview/c59c20632fdc165eb3660463dbedc02c0319bb52/assets/ethereum-gas-tracker-dashboard-gas-price-chart.png)
 
 Other gas trackers did not have everything I wanted, so I built my own. It runs publicly on my site and was also a test bed for server-side rendering and search-engine optimisation.
 
@@ -100,7 +100,7 @@ Every new block becomes three send tiers (economical, standard and faster inclus
 
 ### MEXC Live Trading Stats
 
-![MEXC Live Trading Stats pair overview with price, 24 h change, volume and bot score](https://raw.githubusercontent.com/logicencoder/mexc-live-stats-plugin-overview/1bb7ea191b46851cd9298c875dd117369cdbe928/assets/mexc-live-trading-stats-coin-overview.png)
+![MEXC Live Trading Stats dashboard with chart, market overview and trades](https://raw.githubusercontent.com/logicencoder/mexc-live-stats-plugin-overview/f6dcf708abb56af0f24a134d11fda7ed140583f7/assets/mexc-live-statistics-live-dashboard-market-trades.png)
 
 A test of optimisation: processing a lot of real-time data, aggregating it and drawing it for many visitors at once without wasting resources. The same thing exists for the Gate exchange.
 
@@ -116,7 +116,7 @@ A visitor picks one of about 1,100 MEXC USDT spot pairs and sees its price, 24-h
 
 ### LE Karaoke Studio
 
-![LE Karaoke Studio Audio Effects Lab grid of animated music visualizers](https://raw.githubusercontent.com/logicencoder/le-karaoke-studio-overview/4575b2f4c76e479ae802f4d82119fbec9983e91d/assets/le-karaoke-studio-afx-effect-grid.png)
+![LE Karaoke Studio work screen with transcription, editor and timeline](https://raw.githubusercontent.com/logicencoder/le-karaoke-studio-overview/2ed33c86e42aa9774c3cfee7a482f40597e4e0c6/assets/le-karaoke-studio-work-transcription-editor-timeline.png)
 
 I was curious how the applications that add subtitles to a video are made, so I started to take the idea apart. That was reverse engineering, and step by step I kept adding more multimedia features. The audio-effects lab came from something I had wanted for years: building effects for music myself.
 
@@ -144,7 +144,7 @@ A self-hosted, defensive vulnerability-management console for my own network and
 
 ### LE HSCR
 
-![LE HSCR Bluetooth radar with nearby devices placed on close, near and far rings](https://raw.githubusercontent.com/logicencoder/le-hscr-overview/017d98483fef07376e93697889d3b08ba1881587/assets/le-hscr-bluetooth-radar.png)
+![LE HSCR radio monitoring workspace](https://raw.githubusercontent.com/logicencoder/le-hscr-overview/ecc316a34b8ab323091a217fe2306862291ceba9/assets/le-hscr-radio-monitoring-workspace.png)
 
 A single browser console for Bluetooth, Wi-Fi, satellite reception and USB, meant for authorised radio research on equipment and networks I own or may test.
 
@@ -162,7 +162,7 @@ It shows what the connected adapters and the tuner can see, keeps the history of
 
 ### WP Visitor Stats
 
-![WP Visitor Stats visitor trends chart with total visits and unique browsers per day, sample data](https://raw.githubusercontent.com/logicencoder/wp-visitor-stats-plugin-overview/882ebb8dec567f496a263989dd68ceb5a36d4392/assets/wp-visitor-stats-visitor-trends.png)
+![WP Visitor Stats dashboard with visits, content and audience panels](https://raw.githubusercontent.com/logicencoder/wp-visitor-stats-plugin-overview/1391951e659e16f26496fa557f8191555169d206/assets/wp-visitor-stats-dashboard-dark.png)
 
 The existing website-analytics solutions did not suit me, so I built my own the way I want to look at my site. It has the reports I wanted and did not find in them.
 
@@ -178,7 +178,7 @@ Inside WordPress it shows how visitors reach the site and what they use: an over
 
 ### Celestial Lab
 
-![Celestial Lab live 3D globe with every tracked satellite, the ISS selected with its orbit](https://raw.githubusercontent.com/logicencoder/celestial-lab-plugin-overview/ac7df4a3c5c0e351a93de6892daa8544065b5eac/assets/live-globe.png)
+![Celestial Lab satellite map with a 3D globe of orbiting objects](https://raw.githubusercontent.com/logicencoder/celestial-lab-plugin-overview/75f0c881bf7ccb1e8403e5c7ca94fd8cdb3036f3/assets/celestial-lab-satellite-map-3d-globe-orbits.png)
 
 Mostly a fun project: I am an astronomy fan, and I wanted one place where I can look at space instead of many separate archives.
 
@@ -195,7 +195,7 @@ Nine live modules and a Space overview page share one workspace. Earth observati
 
 ### System Monitor App
 
-![System Monitor App CPU panel with total load, per-core bars, frequency, load average and uptime](https://raw.githubusercontent.com/logicencoder/system-monitor-app-overview/4868d3e22076aa43c86b81ac879b78ea468a2bec/assets/system-monitor-app-cpu-panel.png)
+![System Monitor App terminal dashboard](https://raw.githubusercontent.com/logicencoder/system-monitor-app-overview/19e6596029c28a648752cbd065aaf5e58164cb9f/system-monitor-app-terminal-dashboard.png)
 
 I did not want seven terminals open just to watch the hardware, so I put everything in one place and can keep working.
 
@@ -213,7 +213,7 @@ A single terminal program (Textual and psutil, also built as one Linux x86_64 ex
 
 ### Rocinante
 
-![Rocinante deck header above the 3D solar system tactical map](https://raw.githubusercontent.com/logicencoder/roci-command-center-overview/e25de682d5e56d9cdddd2d5d49f5e676ed555501/assets/rocinante-solar-system-tactical-map.png)
+![Rocinante command deck with the solar system tactical map](https://raw.githubusercontent.com/logicencoder/roci-command-center-overview/76d1af1701427683a75136a5c288d2611a859333/assets/rocinante-command-center-solar-system-tactical-deck.png)
 
 A fictional ship command deck that I built to show a visual style I can deploy to other applications: dense, instrument-like panels, 3D scenes and live-moving data.
 

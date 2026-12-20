@@ -114,6 +114,22 @@ A visitor picks one of about 1,100 MEXC USDT spot pairs and sees its price, 24-h
 
 [Overview](https://github.com/logicencoder/mexc-live-stats-plugin-overview) · [Live](https://logicencoder.com/mexc-app/) · [Same thing for the Gate exchange](https://logicencoder.com/gate-app/)
 
+### Gate Live Stats
+
+![Gate Live Stats app with the markets table, prices, volume and buy share](https://raw.githubusercontent.com/logicencoder/gate-live-stats-plugin-overview/4862135534a6f48b63d85353c3aed3e6fe25ff09/assets/gate-live-stats-desktop.png)
+
+The same trade-flow app as MEXC Live Trading Stats, built for the Gate.io spot market: who is buying and who is selling, pair by pair, across about 1,500 USDT pairs.
+
+Besides the markets table and favourites it has market-wide views of unusual volume and buying breadth, and per pair an overview, chart, order flow, flow history, liquidity, bot activity, hourly and typical-day patterns, a MEXC against Gate price comparison and live trades. The page switches to a second data server when the first stops answering.
+
+| Layer | Technologies |
+|---|---|
+| Type | WordPress plugin with a Python data service |
+| Application | PHP, WordPress; Python, FastAPI, PostgreSQL |
+| Supporting technologies | JavaScript with own SVG charts; Gate.io public market streams; WebSockets, MessagePack |
+
+[Overview](https://github.com/logicencoder/gate-live-stats-plugin-overview) · [Live](https://logicencoder.com/gate-app/)
+
 ### LE Karaoke Studio
 
 ![LE Karaoke Studio desktop view with a finished demo job, pipeline steps, project log and live karaoke subtitle preview](https://raw.githubusercontent.com/logicencoder/le-karaoke-studio-overview/4762ef4c579d231c5f14ceaebbb2f613d913cba8/assets/le-karaoke-studio-desktop-demo.png)
@@ -342,6 +358,22 @@ The console has eight tabs. Status shows every feature and alert as an ON or OFF
 | Supporting technologies | HTML, CSS, JavaScript; Telegram Bot API; DB-IP Lite |
 
 [Overview](https://github.com/logicencoder/le-settings-plugin-overview)
+
+### LE SEO
+
+![LE SEO console overview with counters, pages to look at first, findings by type and data freshness (local test site)](https://raw.githubusercontent.com/logicencoder/le-seo-plugin-overview/759a5e72dd17637bae30dfae9c5dbf0a6ab042cf/assets/le-seo-overview.png)
+
+The SEO plugin of my own site, written to replace Rank Math: titles and descriptions, robots and canonical tags, Open Graph and JSON-LD, redirects, a 404 monitor, XML sitemaps and `llms.txt`, with a console that shows what search engines and AI assistants actually see.
+
+The console has thirteen views. Besides fixing titles, descriptions and redirects page by page, it shows Google Search Console and Bing numbers with pages and queries losing traffic, visits from AI assistants, content weak spots such as orphan pages and images without alt text, and a scheduled check of every page; Python workers collect the outside data and push it to the plugin.
+
+| Layer | Technologies |
+|---|---|
+| Type | WordPress plugin with Python workers |
+| Application | PHP, WordPress; Python |
+| Supporting technologies | JavaScript, CSS; Google Search Console and Bing Webmaster APIs; JSON-LD, IndexNow |
+
+[Overview](https://github.com/logicencoder/le-seo-plugin-overview)
 
 ### Logic Encoder Enhanced Theme
 

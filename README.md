@@ -162,7 +162,7 @@ It shows what the connected adapters and the tuner can see, keeps the history of
 
 ### WP Visitor Stats
 
-![WP Visitor Stats dashboard with visits, content and audience panels](https://raw.githubusercontent.com/logicencoder/wp-visitor-stats-plugin-overview/1391951e659e16f26496fa557f8191555169d206/assets/wp-visitor-stats-dashboard-dark.png)
+![WP Visitor Stats dashboard in the dark admin theme with visit KPIs, visitor trends, new vs returning and VPN and bot traffic (synthetic data)](https://raw.githubusercontent.com/logicencoder/wp-visitor-stats-plugin-overview/f5f48af6f16ec750c9a9cfb5c902ffdb96c71826/assets/wp-visitor-stats-dashboard-desktop.png)
 
 The existing website-analytics solutions did not suit me, so I built my own the way I want to look at my site. It has the reports I wanted and did not find in them.
 
@@ -311,7 +311,7 @@ A stream can look unstable because of reception, tuning, transport errors or the
 
 ### LE Settings
 
-![LE Settings administration console](https://raw.githubusercontent.com/logicencoder/le-settings-plugin-overview/e0d3f13f18488f4ef793333b15006f0e42bd6d7e/assets/le-settings-admin-console-overview.png)
+![LE Settings status tab with site feature and Telegram alert toggles and site information (local test site)](https://raw.githubusercontent.com/logicencoder/le-settings-plugin-overview/7e7a54968b6c8d335b687e94e3b6a1aa860c1167/assets/le-settings-status-desktop.png)
 
 A test bed for managing my own WordPress site from one console: protection and security features, and notifications to me when something happens.
 

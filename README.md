@@ -521,7 +521,7 @@ The fork fixes the NEXUS demultiplexer handling (source selection, mid-stream PI
 | Build | ARM cross-toolchain, statically linked (-static -static-libstdc++ -static-libgcc) |
 | Verified on | OpenPLi 9.2, DVBViewer clients, Enigma2 running alongside |
 
-[Overview](https://github.com/logicencoder/satpi)
+[Overview](https://github.com/logicencoder/satpi) · [Article](https://logicencoder.com/satpi-vu-plus-duo-4k-se-fbc-diseqc-dvbviewer/)
 
 ### TechniSat SkyStar USB 2 HD CI — Linux driver and SAT>IP
 

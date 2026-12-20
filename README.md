@@ -398,21 +398,6 @@ Eight views show where the air is clean, where it is not and how that changed. T
 
 [Overview](https://github.com/logicencoder/air-quality-slovakia-bridge-overview) · [Live](https://logicencoder.com/air-quality-slovakia/)
 
-### React + Vite Architecture Guide
-
-![React and Vite project architecture diagram](https://raw.githubusercontent.com/logicencoder/react-vite-architecture-for-dummies/4f156135dfad47f9517db68415e481718a8361b0/react-vite-architecture-diagram.png)
-
-A plain-English guide to how a React and Vite project fits together. It is also a demonstration: I can produce this kind of architecture overview for any project, so that other people understand quickly what it consists of and how it works.
-
-It walks through every file and folder, including what is safe to ignore, then follows how index.html, main.jsx and App.jsx lead to rendered components, and ends with a diagram of the whole structure and the five things worth remembering.
-
-| Layer | Technologies |
-|---|---|
-| Subject | React, Vite, JavaScript, npm project structure |
-| Format | Long-form Markdown guide with an architecture diagram |
-
-[Overview](https://github.com/logicencoder/react-vite-architecture-for-dummies)
-
 ### SatPI — SAT>IP server for the Vu+ Duo 4K SE
 
 I wanted the open-source SatPI SAT>IP server to work on my Vu+ Duo 4K SE, a receiver with dual FBC tuners where the upstream version delivered nothing on the second tuner bank. I fixed it and wrote down the investigation.
@@ -447,32 +432,6 @@ The repository ships one out-of-tree kernel module, the stb0899 driver patched f
 ## Prototypes, skeletons and unfinished work
 
 These are skeletons, prototypes and work in progress. They are listed so it is clear what is unfinished; some of them run publicly, none is a finished product.
-
-### XEX Spread Monitor
-
-Price gaps between two exchanges for the same coin, with fees and liquidity taken into account.
-
-| Layer | Technologies |
-|---|---|
-| Type | WordPress plugin |
-| Collection | Python worker fetching the all-pairs public tickers of MEXC and Gate every 30 seconds |
-| Computation | Shared USDT pairs only, combined 24-hour volume floor, gap as MEXC last price over Gate last price, plausibility cut-off for broken or mismatched… |
-| History | SQLite log of every snapshot (prices, bids and asks on both sides, gap, direction, both volumes) |
-
-[Overview](https://github.com/logicencoder/xex-spread-bridge-overview) · [Live](https://logicencoder.com/mexc-gate-price-spreads/)
-
-### Crypto Perp Board
-
-Funding, open interest and volume of perpetual futures from several venues in one workspace.
-
-| Layer | Technologies |
-|---|---|
-| Type | WordPress plugin |
-| Collection | Python worker polling the public APIs of Binance USD-M, Bybit linear, Hyperliquid, Aster and Lighter every two minutes, with no API keys |
-| History | SQLite snapshots per venue, symbol and time |
-| Delivery | Authenticated REST ingest into a WordPress plugin written in PHP, with page caching switched off for the live view |
-
-[Overview](https://github.com/logicencoder/crypto-perp-board-bridge-overview) · [Live](https://logicencoder.com/crypto-perp-funding/)
 
 ### LE Auto Record
 

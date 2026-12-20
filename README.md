@@ -84,7 +84,7 @@ It is a configurable trading desk: panels can be moved, resized and collapsed, a
 
 ### Ethereum Gas Tracker
 
-![Ethereum Gas Tracker dashboard with network statistics and gas price chart](https://raw.githubusercontent.com/logicencoder/ethereum-gas-tracker-plugin-overview/c59c20632fdc165eb3660463dbedc02c0319bb52/assets/ethereum-gas-tracker-dashboard-gas-price-chart.png)
+![Ethereum Gas Tracker live app with gas price history, network statistics, fee calculator and hourly heatmap](https://raw.githubusercontent.com/logicencoder/ethereum-gas-tracker-plugin-overview/4fa85be3ac4cf37ef47a3e7e4c0d2802ffeb71d4/assets/ethereum-gas-tracker-desktop.png)
 
 Other gas trackers did not have everything I wanted, so I built my own. It runs publicly on my site and was also a test bed for server-side rendering and search-engine optimisation.
 
@@ -100,7 +100,7 @@ Every new block becomes three send tiers (economical, standard and faster inclus
 
 ### MEXC Live Trading Stats
 
-![MEXC Live Trading Stats dashboard with chart, market overview and trades](https://raw.githubusercontent.com/logicencoder/mexc-live-stats-plugin-overview/f6dcf708abb56af0f24a134d11fda7ed140583f7/assets/mexc-live-statistics-live-dashboard-market-trades.png)
+![MEXC Live Trading Stats live app with the markets table, prices, volume and buy share](https://raw.githubusercontent.com/logicencoder/mexc-live-stats-plugin-overview/127e2b9501d4a417aa99989de5dc4db756df285b/assets/mexc-live-stats-desktop.png)
 
 A test of optimisation: processing a lot of real-time data, aggregating it and drawing it for many visitors at once without wasting resources. The same thing exists for the Gate exchange.
 
@@ -178,7 +178,7 @@ Inside WordPress it shows how visitors reach the site and what they use: an over
 
 ### Celestial Lab
 
-![Celestial Lab satellite map with a 3D globe of orbiting objects](https://raw.githubusercontent.com/logicencoder/celestial-lab-plugin-overview/75f0c881bf7ccb1e8403e5c7ca94fd8cdb3036f3/assets/celestial-lab-satellite-map-3d-globe-orbits.png)
+![Celestial Lab space overview with the station model, world map, instruments and space data panels](https://raw.githubusercontent.com/logicencoder/celestial-lab-plugin-overview/8179b33efb1da0b1eb6e5a637dcaefa1ac2d8a85/assets/celestial-lab-desktop.png)
 
 Mostly a fun project: I am an astronomy fan, and I wanted one place where I can look at space instead of many separate archives.
 
@@ -213,7 +213,7 @@ A single terminal program (Textual and psutil, also built as one Linux x86_64 ex
 
 ### Rocinante
 
-![Rocinante command deck with the solar system tactical map](https://raw.githubusercontent.com/logicencoder/roci-command-center-overview/76d1af1701427683a75136a5c288d2611a859333/assets/rocinante-command-center-solar-system-tactical-deck.png)
+![Rocinante command deck with sensor grid, solar system navigation, contacts and system log](https://raw.githubusercontent.com/logicencoder/roci-command-center-overview/2336970636da5cad57e1ed0dab28866dae925da5/assets/rocinante-desktop.png)
 
 A fictional ship command deck that I built to show a visual style I can deploy to other applications: dense, instrument-like panels, 3D scenes and live-moving data.
 
@@ -250,7 +250,7 @@ You choose a loudness ceiling and how firmly loud material is pulled toward quie
 
 ### Ethereum Chain Swap Monitor
 
-![Ethereum Chain Swap Monitor swap detail with pool liquidity breakdown](https://raw.githubusercontent.com/logicencoder/eth-chain-swaps-monitor-overview/136b07fb4d78a351b71c37adfbeb5a862923a72b/assets/eth-chain-swap-monitor-pool-liquidity-breakdown-swap-detail.png)
+![Ethereum Chain Swap Monitor with live swap alerts and saved quote tables](https://raw.githubusercontent.com/logicencoder/eth-chain-swaps-monitor-overview/941ae80b9445acc6dd348f52bd28c6e7a15efa36/assets/ethereum-chain-swap-monitor-desktop.png)
 
 Another data-heavy build: following swaps on Ethereum as they happen means processing a large amount of data reliably in real time.
 
@@ -364,7 +364,7 @@ A dark technical design with a homepage built from sections whose text, colours 
 
 ### Russian DC Observatory
 
-![Russian DC Observatory populated public overview](https://raw.githubusercontent.com/logicencoder/russian-dc-observatory-monitor-overview/88bf8d1848689b86cee482368055ae2bd4d00f9f/assets/russian-dc-observatory-connectivity-overview.png)
+![Russian DC Observatory overview of blocked services inside Russia with provider and test data](https://raw.githubusercontent.com/logicencoder/russian-dc-observatory-monitor-overview/b13f510048e1418056114cde45a4c5ee8f0f23e5/assets/russian-dc-observatory-desktop.png)
 
 A research workspace for comparing evidence about Russian Internet connectivity, where sources and uncertainty stay visible and a missing observation is never treated as proof of an outage.
 
@@ -397,7 +397,7 @@ A score gauge and cards for temperature, humidity and the other air-quality valu
 
 ### Air Quality Slovakia
 
-![Air Quality Slovakia history of hourly readings and station changes](https://raw.githubusercontent.com/logicencoder/air-quality-slovakia-bridge-overview/9095ef15edcb3da6e9ab9af025ec21095e60f4d5/assets/air-quality-slovakia-history-hourly-source-index.png)
+![Air Quality Slovakia overview with the national median index, stations and regions](https://raw.githubusercontent.com/logicencoder/air-quality-slovakia-bridge-overview/78d5727d558e9018f49254b616ccc490a85f4819/assets/air-quality-slovakia-desktop.png)
 
 Air quality in Slovakia from the national monitoring network, with the source and the age of each number visible.
 

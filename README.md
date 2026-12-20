@@ -144,7 +144,7 @@ A self-hosted, defensive vulnerability-management console for my own network and
 
 ### LE HSCR
 
-![LE HSCR radio monitoring workspace](https://raw.githubusercontent.com/logicencoder/le-hscr-overview/ecc316a34b8ab323091a217fe2306862291ceba9/assets/le-hscr-radio-monitoring-workspace.png)
+![LE HSCR Bluetooth view with radar, signal legend, heatmap and event log](https://raw.githubusercontent.com/logicencoder/le-hscr-overview/13aa35b95ff02acbccf4387820a06f7a58dbdc2e/assets/le-hscr-bt-radar-desktop.png)
 
 A single browser console for Bluetooth, Wi-Fi, satellite reception and USB, meant for authorised radio research on equipment and networks I own or may test.
 

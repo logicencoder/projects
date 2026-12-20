@@ -51,7 +51,7 @@ Everything happens inside Telegram: the buyer browses applications with images, 
 
 ### Logic Encoder Work Brain
 
-![Logic Encoder Work Brain 3D knowledge graph](https://raw.githubusercontent.com/logicencoder/second-brain-overview/ade90436790d039dca7ef10b3221989c35a76dea/assets/logic-encoder-work-brain-3d-knowledge-graph.png)
+![Logic Encoder Work Brain 3D knowledge graph with notes, sources and connections](https://raw.githubusercontent.com/logicencoder/second-brain-overview/0d975b388537eccda66ca0056041da33262c7382/assets/work-brain-3d-desktop.png)
 
 My work is spread over dozens of projects, notes and decisions. Based on Andrej Karpathy's idea of an LLM-maintained wiki and the 3D brain application from Nate Herk's AIS-OS, I built a personal knowledge system so that I can work more efficiently. It really does improve my work; I have checked that myself.
 
@@ -265,7 +265,7 @@ A Python process reads new Ethereum blocks and logs from a node, recognises swap
 
 ### CEX/DEX Arbitrage App
 
-![CEX/DEX Arbitrage App with pool discovery, arbitrage scanner and trading rules](https://raw.githubusercontent.com/logicencoder/cex-dex-arb-overview/b04b60fa7d2b537ce72aa6dbab6cd8c2eea7921a/assets/cex-dex-arbitrage-app-pool-discovery-arb-scanner-trading-rules.png)
+![MEXC-DEX Arb Monitor with live arbitrage spreads per token](https://raw.githubusercontent.com/logicencoder/cex-dex-arb-overview/893b92892933b73cc90b4f50c392613059e0a118/assets/cex-dex-arb-monitor-desktop.png)
 
 One of my first big applications, a monolith of roughly twenty thousand lines. I used it to test how such a project can be taken apart into microservices, how to display a lot of different real-time data at once and how to automate trades by market criteria.
 
@@ -297,7 +297,7 @@ A fast native Linux player for local audio and video and for URLs such as YouTub
 
 ### TS Analyzer
 
-![TS Analyzer inspecting an actual receiver transport stream](https://raw.githubusercontent.com/logicencoder/ts-analyzer-overview/c9b248b3e382655fd34e7b92128abf9f2534243e/assets/ts-analyzer-transport-analysis.png)
+![TS Analyzer transponder scanner with scan progress and locked transponders with their channels](https://raw.githubusercontent.com/logicencoder/ts-analyzer-overview/ff60cd77f38c4ef9bb27838e4a8caf0a16168e53/assets/ts-analyzer-scanner-desktop.png)
 
 I am interested in satellite feeds and in analysing streams, not in watching television. I wanted an application for looking inside transport streams.
 
@@ -361,7 +361,7 @@ The overview brings service observations, network incidents, traffic context and
 
 ### Awair Monitor Dashboard
 
-![Awair environmental metrics and measurement history](https://raw.githubusercontent.com/logicencoder/le-awair-monitor-dashboard-overview/8fab091ceb0a4c334feb85773589cf1244b5f4d1/assets/awair-monitor-dashboard-air-quality-score-trend-history.png)
+![Awair Monitor Dashboard with the air score, main metrics and 24-hour trend](https://raw.githubusercontent.com/logicencoder/le-awair-monitor-dashboard-overview/4b69b741b7e333f9fbc91d19d6261c186a77c1bf/assets/awair-monitor-dashboard-desktop.png)
 
 Nothing like this existed: the manufacturer only offers a complicated cloud route. I found that the device has a local API, so I built my own dashboard in the browser.
 

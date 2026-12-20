@@ -315,13 +315,13 @@ A stream can look unstable because of reception, tuning, transport errors or the
 
 A test bed for managing my own WordPress site from one console: protection and security features, and notifications to me when something happens.
 
-The console has nine tabs. Status shows which protections and trackers are on; Telegram handles notifications with throttling and a test message; Protection covers brute-force lockouts that grow with repeated failures, IP whitelist and blacklist, security headers, maintenance mode and update control; SEO and Redirects manage descriptions, robots rules and path redirects (or 410 Gone); and the bot, visitor and security logs and a debug tab show what happened.
+The console has eight tabs. Status shows every feature and alert as an ON or OFF switch; Telegram picks which security, content and system events reach me, and Telegram Log shows every delivery with local DB-IP geolocation; Protection covers brute-force lockouts that grow with repeated failures, IP whitelist and blacklist, a honeypot field, security headers, sessions, maintenance mode and update control; SEO & Bots and Redirects manage the homepage description, crawler allow rules in robots.txt and path redirects (or 410 Gone); the Security Log and a Debug tab show what happened.
 
 | Layer | Technologies |
 |---|---|
 | Type | WordPress plugin |
 | Application | PHP, WordPress |
-| Supporting technologies | HTML, CSS, JavaScript; Telegram |
+| Supporting technologies | HTML, CSS, JavaScript; Telegram Bot API; DB-IP Lite |
 
 [Overview](https://github.com/logicencoder/le-settings-plugin-overview)
 

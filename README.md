@@ -254,6 +254,22 @@ Nine live modules and a Space overview page share one workspace. Earth observati
 
 [Overview](https://github.com/logicencoder/celestial-lab-plugin-overview) · [Live](https://logicencoder.com/celestial-lab/)
 
+### LE Pulse
+
+![LE Pulse console with summary tiles, the monitor list, open incidents, response times and recent alerts (demo data)](https://raw.githubusercontent.com/logicencoder/le-pulse-overview/48c04a02ef83e82011628a5658330e0e5b0d33a4/assets/le-pulse-overview.png)
+
+My own monitoring system: one tool that answers both "is it down" and "why" for my services and a handful of hosts.
+
+It checks websites, ports, DNS names, certificates, domains, mail servers, databases, cron jobs and pages in a headless browser, opens an incident when a check keeps failing, alerts me on Telegram, a webhook or e-mail and publishes a status page. A small agent adds host metrics, logs, containers and processes, and the same console shows traces, application errors, real-user page speed and dashboards with SQL panels.
+
+| Layer | Technologies |
+|---|---|
+| Type | Server and host agent with a web console |
+| Application | Rust, axum, tokio |
+| Supporting technologies | SQLite, ClickHouse; HTML, CSS, JavaScript; eBPF, OpenTelemetry |
+
+[Overview](https://github.com/logicencoder/le-pulse-overview)
+
 ### System Monitor App
 
 ![System Monitor App terminal dashboard with status line, CPU and RAM, processes, network, disks, firewall, services and alerts](https://raw.githubusercontent.com/logicencoder/system-monitor-app-overview/c9da8a82e7d94638fdda2921d73af50e829217a2/assets/system-monitor-app-desktop.png)

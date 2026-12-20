@@ -382,18 +382,17 @@ A score gauge and cards for temperature, humidity and the other air-quality valu
 
 Air quality in Slovakia from the national monitoring network, with the source and the age of each number visible.
 
-One board and one map show where the air is clean, where it is not and how that changed over recent hours and days. The overview summarises the latest snapshot, the map colours every station by quality class, a searchable directory lists stations with observation times, pollutants (PM10, PM2.5, nitrogen dioxide, ozone, sulphur dioxide) are separated, and history charts and day comparisons look beyond the last reading. Data refreshes every hour.
+Eight views show where the air is clean, where it is not and how that changed. The overview compares the national median with the last 7 and 30 days, the map colours all 52 SHMU stations by class on the outline of Slovakia, the station table filters by class and region, the pollutant view sets each station against the WHO guideline, a four-day CAMS model forecast covers every region, history looks back 30 days, and a health view turns the class into advice. Citizen sensors and the model are labelled and kept apart from the official data. Data refreshes every hour.
 
 | Layer | Technologies |
 |---|---|
 | Type | WordPress plugin |
-| Data collection | Python worker that polls the public API of the Slovak national monitoring network (SHMU) once an hour |
+| Data collection | Python worker that polls the public SHMU data once an hour, plus the CAMS model forecast (Open-Meteo) and Sensor.Community citizen sensors |
 | History | SQLite with one reading per station and hour, source revisions merged into the existing record |
 | Delivery | REST ingest with an API key into a WordPress plugin written in PHP |
-| Interface | Server-rendered table with delegated JavaScript for sorting, filtering and paging; AJAX refresh |
-| Map | Leaflet with station markers and fullscreen mode |
-| Charts | Lightweight in-house chart script (distribution, history and comparison charts) |
-| Quality bands | Official SHMU air-quality classes from very good to very poor |
+| Interface | JavaScript single-page board with eight views, Slovak and English |
+| Map | SVG outline of Slovakia with region borders (Natural Earth) and an optional terrain layer |
+| Charts | Lightweight in-house chart script |
 
 [Overview](https://github.com/logicencoder/air-quality-slovakia-bridge-overview) · [Live](https://logicencoder.com/air-quality-slovakia/)
 

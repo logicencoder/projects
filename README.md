@@ -164,7 +164,7 @@ It shows what the connected adapters and the tuner can see, keeps the history of
 
 ![WP Visitor Stats visitor trends chart with total visits and unique browsers per day, sample data](https://raw.githubusercontent.com/logicencoder/wp-visitor-stats-plugin-overview/882ebb8dec567f496a263989dd68ceb5a36d4392/assets/wp-visitor-stats-visitor-trends.png)
 
-The existing website-analytics solutions did not suit me, so I built my own the way I want to look at my site. It has functions that other plugins usually keep behind a paywall, and the things I wanted that they lack.
+The existing website-analytics solutions did not suit me, so I built my own the way I want to look at my site. It has the reports I wanted and did not find in them.
 
 Inside WordPress it shows how visitors reach the site and what they use: an overview of traffic, content reports, geographic and technology reports, campaigns, custom events, interaction heatmaps, live visitors, AI crawler and AI referral reports, a URL shortener, bot activity and ban management. Retention (180 days by default), excluded addresses and tracking options are configurable.
 

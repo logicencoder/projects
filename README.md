@@ -211,20 +211,20 @@ A single terminal program (Textual and psutil, also built as one Linux x86_64 ex
 
 [Overview](https://github.com/logicencoder/system-monitor-app-overview)
 
-### Rocinante Command Center
+### Rocinante
 
-![Rocinante Command Center simulated navigation](https://raw.githubusercontent.com/logicencoder/roci-command-center-overview/983d6a8cc0400ff482f483e47b2445fd95e073f0/assets/rocinante-command-center-solar-system-tactical-deck.png)
+![Rocinante deck header above the 3D solar system tactical map](https://raw.githubusercontent.com/logicencoder/roci-command-center-overview/e25de682d5e56d9cdddd2d5d49f5e676ed555501/assets/rocinante-solar-system-tactical-map.png)
 
 A fictional ship command deck that I built to show a visual style I can deploy to other applications: dense, instrument-like panels, 3D scenes and live-moving data.
 
-You can operate it: a command deck for a light frigate with three sections and four scenarios (Cruise, High-G Burn, Emergency, Comms Interference). One section shows a moving contact picture, another the vessel with drive, power distribution and six shield sectors, the third five radio channels. The solar system and hull schematic are 3D, and panels are resizable with remembered sizes. Every reading is simulated in the browser; nothing is real telemetry.
+You can operate it: a command deck for a fictional light frigate with three sections (Nav & Tactical, Ship & Crew, Comms & Sensors) and four scenarios (Cruise, High-G Burn, Emergency, Comms Interference) that pull thrust, heat, power shares and signal quality toward new targets. Nav & Tactical has a 3D solar system with nine bodies, a sensor grid with 18 contacts in three threat levels and an encounter forecast with closest-approach warnings. Ship & Crew shows the 3D hull with a deck-plan cutaway, six shield sectors and a five-branch power network that always totals 100 %. Comms & Sensors has five radio channels, six antennas and an advanced sensor view with EM, thermal and gravity bands. Panels are resizable and remember their sizes. Every reading is simulated in the browser; nothing is real telemetry.
 
 | Layer | Technologies |
 |---|---|
 | Interface | React 18, JavaScript, HTML and CSS with Tailwind utility classes |
-| 3D and charts | Three.js for the solar system, hull, antenna and signal-field scenes; Recharts for the history plots |
-| Simulation | A local step simulation that advances velocity, fuel, drive temperature, shield strength and signal interference over time |
-| Build | Vite |
+| 3D and charts | Three.js for the solar system, hull and power scenes; canvas history plots; SVG antenna and signal field; Recharts for the sensor radar |
+| Simulation | A local step simulation that eases velocity, fuel, drive temperature, shield strength, power shares and signal interference toward the scenario targets |
+| Build | Vite, served as a WordPress page |
 
 [Overview](https://github.com/logicencoder/roci-command-center-overview) · [Live](https://logicencoder.com/rocinante/)
 

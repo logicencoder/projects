@@ -230,18 +230,18 @@ You can operate it: a command deck for a fictional light frigate with three sect
 
 ### Le Sound Normalizer
 
-![Le Sound Normalizer with compressor knobs and 15-band equalizer](https://raw.githubusercontent.com/logicencoder/le-sound-normalizer-overview/c40effc08a0812facde8e47b77a6f7ee1bde4448/assets/le-sound-normalizer-15-band-equalizer-compressor.png)
+![Le Sound Normalizer 5.9.50 main window in the dark theme with compressor knobs, speakers, spectrum, oscilloscope and 17-band equalizer](https://raw.githubusercontent.com/logicencoder/le-sound-normalizer-overview/d8b09fc79eae0b664954f0dd2ffd487b8fa6daa2/assets/le-sound-normalizer-main-window-dark.png)
 
 Watching films, the jump from quiet dialogue to a loud action scene meant reaching for the volume again and again, which is annoying. I built a normalizer for that. It was also my test of building, compiling and packaging an application for Windows, because most of what I write targets Linux.
 
-You choose a loudness ceiling and how firmly loud material is pulled toward quiet material (Soft, Balanced and other characters), and films, series and games stay at one comfortable level. A controller window sits beside a native audio component in the Windows audio path, so it works with whatever player you use. It offers LED meters, a live spectrum and oscilloscope, a simple bass, middle and treble control, a 15-band graphic equalizer, presets for film, evening or music, and green and cyan palettes.
+You choose a loudness ceiling and how firmly loud material is pulled toward quiet material, with a full compressor (threshold, ratio, attack, release, output) or the quick Soft, Balanced and NMS buttons, and films, series and games stay at one comfortable level. A controller window sits beside a native audio component in the Windows shared-mode audio path, so it works with ordinary players (exclusive-mode and passthrough audio bypass it). It offers LED meters, per-speaker trims, a live spectrum and oscilloscope, either a simple bass, middle and treble control or a 17-band graphic equalizer, presets you save yourself, and green and cyan palettes in light or dark.
 
 | Layer | Technologies |
 |---|---|
 | Controller | C#, Windows Forms, .NET Framework 4.8, x64 |
 | Audio component | C++ Windows audio processing object (APO) loaded by the Windows shared-mode audio engine |
 | Compatibility engine | WASAPI capture and playback with NAudio (MIT licence) and an existing VB-CABLE installation |
-| DSP | 32-bit floating-point processing for 1, 2, 6 and 8 channels, sample-peak limiter, compression, tone and graphic equalizer |
+| DSP | 32-bit floating-point processing for 1 to 8 channels, sample-peak limiter, compression, tone and graphic equalizer |
 | Controller to component link | Shared settings block with revision and sequence ownership, bounded telemetry ring |
 | Packaging | Single setup executable with controller, audio component and runtime files |
 | Verification | Native processing scenario suite, controller and UI checks, installer checks |

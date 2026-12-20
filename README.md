@@ -195,7 +195,7 @@ Nine live modules and a Space overview page share one workspace. Earth observati
 
 ### System Monitor App
 
-![System Monitor App terminal dashboard with per-core CPU, GPU, memory, disk, network and process panels](https://raw.githubusercontent.com/logicencoder/system-monitor-app-overview/15c700841971ad0c368ae49fac6bf170f3782f5f/assets/system-monitor-app-desktop.png)
+![System Monitor App terminal dashboard with status line, CPU and RAM, processes, network, disks, firewall, services and alerts](https://raw.githubusercontent.com/logicencoder/system-monitor-app-overview/40a2ebdca574754d9fffd34767ed093b0abd120a/assets/system-monitor-app-desktop.png)
 
 I did not want seven terminals open just to watch the hardware, so I put everything in one place and can keep working.
 

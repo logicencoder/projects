@@ -295,25 +295,6 @@ A fast native Linux player for local audio and video and for URLs such as YouTub
 
 [Overview](https://github.com/logicencoder/le-media-player-overview)
 
-### Dynex MEXC Balance Monitor
-
-![Dynex MEXC Balance Monitor dashboard with balance, in and out charts and transaction feed](https://raw.githubusercontent.com/logicencoder/dynex-mexc-balance-monitor-plugin-overview/136f68ab744afa27c141f9b0d04c49a645427ab2/assets/dynex-mexc-balance-monitor-live-dashboard-in-out-charts.png)
-
-The data about how much DNX the exchange wallet holds and moves was not published anywhere; only I had it. I wanted to make those flows visible to everyone, so I built this monitor and put it on my site.
-
-A Python worker scans the chain and posts summaries to a WordPress plugin. The dashboard shows the DNX balance of the monitored wallet, total incoming and outgoing amounts and the progress of the scan, a live feed of deposits and withdrawals that can be filtered, searched and exported as CSV, and four charts (net flow, incoming against outgoing volume, transaction count and balance over time) with hourly, daily or weekly steps.
-
-| Layer | Technologies |
-|---|---|
-| Type | WordPress plugin |
-| Plugin | PHP and WordPress with a shortcode, a REST API and an admin settings page |
-| Data worker | A Python worker that scans every confirmed block and posts summaries to the plugin |
-| Interface | JavaScript and CSS, Chart.js charts |
-| Live updates | WebSocket push with an AJAX polling fallback |
-| Storage | WordPress database tables trimmed by an hourly job |
-
-[Overview](https://github.com/logicencoder/dynex-mexc-balance-monitor-plugin-overview) · [Live](https://logicencoder.com/dynex-mexc-balance-monitor/)
-
 ### TS Analyzer
 
 ![TS Analyzer inspecting an actual receiver transport stream](https://raw.githubusercontent.com/logicencoder/ts-analyzer-overview/c9b248b3e382655fd34e7b92128abf9f2534243e/assets/ts-analyzer-transport-analysis.png)
@@ -416,22 +397,6 @@ One board and one map show where the air is clean, where it is not and how that 
 
 [Overview](https://github.com/logicencoder/air-quality-slovakia-bridge-overview) · [Live](https://logicencoder.com/air-quality-slovakia/)
 
-### Dynex Large Transactions
-
-![Dynex Large Transactions live transaction feed](https://raw.githubusercontent.com/logicencoder/dynex-large-transactions-plugin-overview/8eba1676d3f097dc0a0af389a1ca014a116c2048/assets/dynex-large-transactions-live-transactions-expanded.png)
-
-Large transfers disappear in a busy chain feed, so this view keeps them apart.
-
-The feed lists large Dynex transfers with time, block, transaction hash, direction and amount; a statistics panel gives totals, the sent and received split, counts for today, 24 hours, 7 and 30 days, velocity and volume; and a search box returns the transactions of any wallet address. It is embedded with a shortcode whose settings control size, refresh interval and which panels appear.
-
-| Layer | Technologies |
-|---|---|
-| Type | WordPress plugin |
-| Application | PHP, WordPress |
-| Supporting technologies | HTML, CSS, JavaScript; Dynex |
-
-[Overview](https://github.com/logicencoder/dynex-large-transactions-plugin-overview) · [Live](https://logicencoder.com/dynex-large-transactions-monitor/)
-
 ### React + Vite Architecture Guide
 
 ![React and Vite project architecture diagram](https://raw.githubusercontent.com/logicencoder/react-vite-architecture-for-dummies/4f156135dfad47f9517db68415e481718a8361b0/react-vite-architecture-diagram.png)
@@ -519,18 +484,6 @@ A plugin for an OpenPLi receiver that keeps programmes I watched long enough as 
 | Recording and storage | MPEG transport stream files, local disk or CIFS network share |
 
 [Overview](https://github.com/logicencoder/le-auto-record-overview)
-
-### 0xDNX DHIP Richlist
-
-Holder rankings, balances and transactions of wrapped Dynex with their chain context.
-
-| Layer | Technologies |
-|---|---|
-| Type | WordPress plugin |
-| Application | PHP, WordPress |
-| Supporting technologies | HTML, CSS, JavaScript; Dynex |
-
-[Overview](https://github.com/logicencoder/dynex-0xdnx-dhip-richlist-plugin-overview) · [Live](https://logicencoder.com/0xdnx-dhip-v2-richlist/)
 
 ### Logic Encoder Login System
 

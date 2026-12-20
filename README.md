@@ -69,7 +69,7 @@ Notes become points of an explorable 3D graph, coloured by kind (work knowledge,
 
 ### MEXC Trading App
 
-![MEXC Trading App dashboard with bot panel, chart, order book and trading panel](https://raw.githubusercontent.com/logicencoder/mexc_trading_app-overview/1df7043dbc8c22cc41f2b6a4b53b74faf1cc4900/assets/mexc-trading-app-trading-dashboard-order-book.png)
+![MEXC Trading App desktop view with bot panel, BTCUSDT chart, order book, balances and live trades (demo data)](https://raw.githubusercontent.com/logicencoder/mexc_trading_app-overview/79b5e1c580a378455a357b32bb97cb4b6c84a740/assets/mexc-trading-app-desktop-demo.png)
 
 Building my own trading interface with bots, completely from the ground up, was a dream of mine for many years. I wanted full control over how I trade, with manual trading and automation in one workstation that I understand to the last detail.
 

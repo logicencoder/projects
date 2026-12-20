@@ -488,6 +488,8 @@ A plugin for an OpenPLi receiver that keeps programmes I watched long enough as 
 
 ### Logic Encoder Login System
 
+![Logic Encoder Login System sign-in page with Sign in and Create account tabs next to the site's brand panel](https://raw.githubusercontent.com/logicencoder/logicencoder-login-system-plugin-overview/e57a198b2838e8d7bed5cff739a71c082d14e477/assets/logicencoder-login-system-desktop.png)
+
 Registration, email verification, login, account recovery and access administration for the site.
 
 | Layer | Technologies |
@@ -500,6 +502,8 @@ Registration, email verification, login, account recovery and access administrat
 
 ### European Electricity Monitor
 
+![European Electricity Monitor overview: European day-ahead mean price, hourly price across Europe, cheapest and most expensive market and markets ranked by daily average](https://raw.githubusercontent.com/logicencoder/elec-prices-bridge-overview/d470f7a297439a18925ac3543ff9c277d63f9c1b/assets/european-electricity-monitor-desktop.png)
+
 European electricity prices set against demand, generation and cross-border activity.
 
 | Layer | Technologies |
@@ -510,6 +514,8 @@ European electricity prices set against demand, generation and cross-border acti
 [Overview](https://github.com/logicencoder/elec-prices-bridge-overview) · [Live](https://logicencoder.com/european-electricity-monitor/)
 
 ### CVE Exploit Tracker
+
+![CVE Exploit Tracker overview: KEV catalogue counters, the vulnerabilities to patch first, overdue KEV deadlines and KEV additions per week](https://raw.githubusercontent.com/logicencoder/cve-exploit-tracker-overview/59eb47b8022d767c37ac566acfdd311c752373b9/assets/cve-exploit-tracker-desktop.png)
 
 Exploited vulnerabilities from public records in a searchable digest, being developed into a professional security search application.
 
@@ -523,6 +529,8 @@ Exploited vulnerabilities from public records in a searchable digest, being deve
 [Overview](https://github.com/logicencoder/cve-exploit-tracker-overview) · [Live](https://logicencoder.com/cve-exploit-tracker/)
 
 ### Military Flights Monitor
+
+![Military Flights Monitor live ADS-B map with aircraft details](https://raw.githubusercontent.com/logicencoder/military-flights-monitor-bridge-overview/0ef937dbbb46c5e01f8b1545684977df13e098c1/assets/military-flights-monitor-live-map-aircraft-details.png)
 
 Public ADS-B observations of military aircraft on a live map, a searchable board and activity and intel views.
 

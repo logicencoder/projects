@@ -327,7 +327,7 @@ The console has nine tabs. Status shows which protections and trackers are on; T
 
 ### Logic Encoder Enhanced Theme
 
-![Logic Encoder Enhanced WordPress theme front page](https://raw.githubusercontent.com/logicencoder/logic-encoder-theme-overview/253d3f1badbd6d0e595330a10a0dd1c0014b26f0/logic-encoder-theme-wordpress-front-page.png)
+![Logic Encoder Enhanced Theme on the live home page in the dark scheme](https://raw.githubusercontent.com/logicencoder/logic-encoder-theme-overview/27bf92965028f433878b11a21bcbffbce4691700/assets/logic-encoder-theme-home-desktop.png)
 
 The WordPress theme behind logicencoder.com.
 

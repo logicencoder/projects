@@ -254,12 +254,12 @@ You choose a loudness ceiling and how firmly loud material is pulled toward quie
 
 Another data-heavy build: following swaps on Ethereum as they happen means processing a large amount of data reliably in real time.
 
-A Python process reads new Ethereum blocks and logs from a node, recognises swaps in known liquidity pools and values them in dollars. The dashboard shows a live feed of the latest 250 swaps with expandable detail, the 20 most active addresses with address search, saved quote tables per pool and a live terminal. Four monitoring modes choose what is read, and three themes and collapsible panels suit a long session.
+A Python process reads new Ethereum blocks and logs from a node, recognises swaps in 1,475 known pools (Uniswap V2 and V3, SushiSwap, ShibaSwap, DODO) and values them in dollars. The public page shows a live feed of the latest 60 swaps with expandable detail, saved buy and sell quote tables per pool, volume, buy and sell, top tokens, the biggest swaps and the 20 most active addresses with address search. Panels fold away and can be dragged into a new order, and a 3D Flow view draws the busiest routes.
 
 | Layer | Technologies |
 |---|---|
-| Application | Python |
-| Supporting technologies | HTML, CSS, JavaScript; Ethereum; WebSockets |
+| Scanner | Python, SQLite, FastAPI, push-only WebSocket |
+| Page | WordPress plugin (PHP), JavaScript, Chart.js, three.js |
 
 [Overview](https://github.com/logicencoder/eth-chain-swaps-monitor-overview) · [Live](https://logicencoder.com/ethereum-chain-swap-monitor/)
 

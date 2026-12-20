@@ -280,6 +280,8 @@ Comparing an exchange price with a decentralised market is only the start of jud
 
 ### LE Media Player
 
+![LE Media Player playing a synthetic demo track: Event horizon visualizer, waveform, transport, 20-band equalizer, playlist, visualizer gallery and the tuning panel](https://raw.githubusercontent.com/logicencoder/le-media-player-overview/70caf0528e10d7599efbcb0a1e89955c2d9f3def/assets/le-media-player-desktop.png)
+
 A test project: porting my browser-based audio-effects lab to Rust. I wanted to learn Rust, development, building and compiling, so I picked something I already understood.
 
 A fast native Linux player for local audio and video and for URLs such as YouTube, with a Winamp-style playlist where files and whole folders can be dropped in. The effects rack has a 20-band equalizer with presets (Flat, Rock, Metal, Techno, Bass boost, Pop, Vocal, Classical), a pre-amp and loudness control, and the visualizers react to the live spectrum and a beat detector: bars, waveforms, particles, circular spectrum, a bass-driven orb, frequency rings and a cymatics plate.

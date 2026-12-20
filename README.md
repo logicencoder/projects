@@ -311,6 +311,22 @@ A stream can look unstable because of reception, tuning, transport errors or the
 
 [Overview](https://github.com/logicencoder/ts-analyzer-overview)
 
+### CFMS
+
+![CFMS overview with tunnel status and the per-hostname table (hostnames and addresses anonymised)](https://raw.githubusercontent.com/logicencoder/cfms-overview/402c4e2410098afbe1fa37df2f8fa6bea05c998c/assets/cfms-desktop.png)
+
+My Cloudflare console: one dashboard for the tunnel that publishes my services and for the zone around it, so an access problem is checked and fixed in one place.
+
+The Overview shows every hostname the tunnel serves with a live check, HTTP code and connections; endpoints are added through a YAML preview and every config write is backed up first. The zone side covers DNS records, all rule types on one Rules & Firewall screen, security events, a live test and trace, cache purge, traffic analytics and SSL/TLS settings, and the tunnel service can be started, stopped and reloaded from the header.
+
+| Layer | Technologies |
+|---|---|
+| Type | Web application |
+| Application | Python, FastAPI |
+| Supporting technologies | HTML, CSS, JavaScript; Cloudflare API; WebSockets |
+
+[Overview](https://github.com/logicencoder/cfms-overview)
+
 ### LE Settings
 
 ![LE Settings status tab with site feature and Telegram alert toggles and site information (local test site)](https://raw.githubusercontent.com/logicencoder/le-settings-plugin-overview/7e7a54968b6c8d335b687e94e3b6a1aa860c1167/assets/le-settings-status-desktop.png)

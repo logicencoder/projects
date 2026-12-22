@@ -177,11 +177,11 @@ European electricity prices set against demand, generation and cross-border acti
 
 ### LE Karaoke Studio
 
-![LE Karaoke Studio desktop view with a finished demo job, pipeline steps, project log and live karaoke subtitle preview](https://raw.githubusercontent.com/logicencoder/le-karaoke-studio-overview/4762ef4c579d231c5f14ceaebbb2f613d913cba8/assets/le-karaoke-studio-desktop-demo.png)
+![LE Karaoke Studio, Studio tab: a finished job with its six steps, video and hardware details, project log, 13 finished clips, subtitle style settings and the subtitle preview (lab copy, invented data)](https://raw.githubusercontent.com/logicencoder/le-karaoke-studio-overview/b4c7e6ea900742fbf301ee787468b830c0e8fd3f/assets/le-karaoke-studio-desktop.png)
 
 I was curious how the applications that add subtitles to a video are made, so I started to take the idea apart. That was reverse engineering, and step by step I kept adding more multimedia features. The audio-effects lab came from something I had wanted for years: building effects for music myself.
 
-It is one web application with ten workspaces: Studio (transcribe, edit lines, style and render), an audio effects lab with 68 visualizers, a video effects lab with 87 overlays, context prompts, a video editor, a downloader, vocal and stem separation with 14 models, a hardware panel, an automation workflow that posts to X, Telegram and Rumble (by default only after approval), and settings. Clips can be processed one by one or in batches, from source file to finished video. It runs on my own computer; transcription uses the CPU or an optional GPU render node.
+It is one web application with ten workspaces: Studio (transcribe, edit lines, style and render), an audio effects lab with 68 visualizers, a video effects lab with 87 overlays, context prompts, a video editor, a downloader, vocal and stem separation with 14 models, a hardware panel, an automation workflow that posts to X, Telegram and Rumble (by default only after approval), and settings. Clips can be processed one by one or in batches, from source file to finished video. It runs on my own computer; transcription uses the CPU or an optional GPU render node. It is fully working and deployed there; the screenshots come from a lab copy with invented data, because the real data is private.
 
 | Layer | Technologies |
 |---|---|

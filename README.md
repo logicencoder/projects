@@ -164,9 +164,9 @@ Exploited vulnerabilities from public records (the CISA KEV catalogue and recent
 
 ### European Electricity Monitor
 
-![European Electricity Monitor overview: European day-ahead mean price, hourly price across Europe, cheapest and most expensive market and markets ranked by daily average](https://raw.githubusercontent.com/logicencoder/elec-prices-bridge-overview/d470f7a297439a18925ac3543ff9c277d63f9c1b/assets/european-electricity-monitor-desktop.png)
+![European Electricity Monitor overview: European day-ahead mean price, hourly price across Europe, cheapest and most expensive market and markets ranked by daily average](https://raw.githubusercontent.com/logicencoder/elec-prices-bridge-overview/a83bcf39673270932e0ba0b16dcaa28918597c40/assets/european-electricity-monitor-desktop.png)
 
-European electricity prices set against demand, generation and cross-border activity.
+A public web page with the electricity market of Europe zone by zone: hourly day-ahead prices, demand, generation by fuel, cross-border flows, installed capacity and imbalance prices, from the ENTSO-E Transparency Platform. Heatmaps show the cheapest hours of a day and up to 60 days of history.
 
 | Layer | Technologies |
 |---|---|
@@ -342,11 +342,11 @@ A Python process reads new Ethereum blocks and logs from a node, recognises swap
 
 ### CEX/DEX Arbitrage App
 
-![MEXC-DEX Arb Monitor with live arbitrage spreads per token](https://raw.githubusercontent.com/logicencoder/cex-dex-arb-overview/893b92892933b73cc90b4f50c392613059e0a118/assets/cex-dex-arb-monitor-desktop.png)
+![MEXC-DEX Arb Monitor with live arbitrage spreads per token](https://raw.githubusercontent.com/logicencoder/cex-dex-arb-overview/2f91bbf0ee9f1f2984b27ba9baf6a49c6900d979/assets/cex-dex-arb-monitor-desktop.png)
 
 One of my first big applications, a monolith of roughly twenty thousand lines. I used it to test how such a project can be taken apart into microservices, how to display a lot of different real-time data at once and how to automate trades by market criteria.
 
-Comparing an exchange price with a decentralised market is only the start of judging an opportunity, so screening, trade-size comparison and execution controls share one workspace. Arbitrage tables show buying on the exchange and selling on the DEX and the reverse for several trade sizes, a scanner discovers candidate pairs and tests their pools, and live order books for MEXC and Gate.io, own and all trades and a TradingView chart sit beside the comparison. A manual swap panel trades through an MEV-protected route, with a readout of whether swapping is currently allowed.
+It compares the price of a token on MEXC and Gate with its price in Uniswap pools. Arbitrage tables show buying on the exchange and selling on the DEX and the reverse for several trade sizes, a scanner discovers candidate pairs and tests their pools, and live order books for MEXC and Gate.io, own and all trades and a TradingView chart sit beside the comparison. A manual swap panel trades through an MEV-protected route, with a readout of whether swapping is currently allowed.
 
 | Layer | Technologies |
 |---|---|
@@ -357,11 +357,11 @@ Comparing an exchange price with a decentralised market is only the start of jud
 
 ### LE Media Player
 
-![LE Media Player playing a synthetic demo track: Event horizon visualizer, waveform, transport, 20-band equalizer, playlist, visualizer gallery and the tuning panel](https://raw.githubusercontent.com/logicencoder/le-media-player-overview/70caf0528e10d7599efbcb0a1e89955c2d9f3def/assets/le-media-player-desktop.png)
+![LE Media Player playing a synthetic demo track: Event horizon visualizer, waveform, transport, 20-band equalizer, playlist, visualizer gallery and the tuning panel](https://raw.githubusercontent.com/logicencoder/le-media-player-overview/9dc0ac95a3d7da946efe20a7ba3bb0cd2cc99ec3/assets/le-media-player-desktop.png)
 
 A test project: porting my browser-based audio-effects lab to Rust. I wanted to learn Rust, development, building and compiling, so I picked something I already understood.
 
-A fast native Linux player for local audio and video and for URLs such as YouTube, with a Winamp-style playlist where files and whole folders can be dropped in. The effects rack has a 20-band equalizer with presets (Flat, Rock, Metal, Techno, Bass boost, Pop, Vocal, Classical), a pre-amp and loudness control, and the visualizers react to the live spectrum and a beat detector: bars, waveforms, particles, circular spectrum, a bass-driven orb, frequency rings and a cymatics plate.
+A fast native Linux player for local audio and video and for URLs such as YouTube, with a Winamp-style playlist where files and whole folders can be dropped in. The effects rack has a 20-band equalizer with presets (Flat, Rock, Metal, Techno, Bass boost, Pop, Vocal, Classical), a pre-amp and loudness control, and the visualizers react to the live spectrum and a beat detector: bars, waveforms, particles, circular spectrum, a bass-driven orb, frequency rings and a cymatics plate. The screenshot shows a generated demo track; the player itself is fully working and installed on my own Linux desktop.
 
 | Layer | Technologies |
 |---|---|
@@ -552,9 +552,9 @@ These are skeletons, prototypes and work in progress. They are listed so it is c
 
 ### LE Auto Record
 
-![LE Auto Record setup screen on an OpenPLi receiver (lab render from the plugin's skin and defaults)](https://raw.githubusercontent.com/logicencoder/le-auto-record-overview/6fa362d28c64b7f55c3110b5500aa0f5a2b053d2/assets/le-auto-record-setup.png)
+![LE Auto Record setup screen on an OpenPLi receiver (lab render from the plugin's skin and defaults)](https://raw.githubusercontent.com/logicencoder/le-auto-record-overview/f74bb78c8523af7c2bb943d33f590fb44695ddc6/assets/le-auto-record-setup.png)
 
-A plugin for satellite and cable receivers running OpenPLi (Enigma2): every programme watched for at least 10 minutes is saved as a normal recording in the movie folder, one file per programme, without setting a timer.
+A plugin for satellite and cable receivers running OpenPLi (Enigma2): every programme watched for at least 10 minutes is saved as a normal recording in the movie folder, one file per programme, without setting a timer. The screenshot is a lab render; the plugin itself is fully working and was tested on a real VU+ Duo4K SE.
 
 | Layer | Technologies |
 |---|---|
@@ -566,9 +566,9 @@ A plugin for satellite and cable receivers running OpenPLi (Enigma2): every prog
 
 ### Logic Encoder Login System
 
-![Logic Encoder Login System sign-in page with Sign in and Create account tabs next to the site's brand panel](https://raw.githubusercontent.com/logicencoder/logicencoder-login-system-plugin-overview/e57a198b2838e8d7bed5cff739a71c082d14e477/assets/logicencoder-login-system-desktop.png)
+![Logic Encoder Login System sign-in page with Sign in and Create account tabs next to the site's brand panel](https://raw.githubusercontent.com/logicencoder/logicencoder-login-system-plugin-overview/2ce17cad179e5d9900195839eb92b4d6570ba630/assets/logicencoder-login-system-desktop.png)
 
-Registration, email verification, login, account recovery and access administration for the site.
+The plugin behind the member accounts of logicencoder.com: its own pages for sign-in, registration, email verification and password reset, limits on login attempts, articles and downloads for members only, and a member list, email templates and an email log for the administrator.
 
 | Layer | Technologies |
 |---|---|

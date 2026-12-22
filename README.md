@@ -525,9 +525,9 @@ The fork fixes the NEXUS demultiplexer handling (source selection, mid-stream PI
 
 ### Le DVBS Viewer
 
-![Le DVBS Viewer main window with sample data: infobar with SNR, level, BER and stream badges, descrambling panel, timeshift slider](https://raw.githubusercontent.com/logicencoder/le-dvbs-viewer-overview/47604f1d5c1d152c6f2e37665f37d0115500c3b5/assets/le-dvbs-viewer-player.png)
+![Le DVBS Viewer playing a TV channel: channel list of 59 stations with satellite and frequency, live picture, infobar with now and next programme, transponder, signal bars and stream badges, timeshift slider and info bar (lab copy, invented data)](https://raw.githubusercontent.com/logicencoder/le-dvbs-viewer-overview/8af7a232bc9a63fcb4bf5da7a95dbc582aef0cc9/assets/le-dvbs-viewer-player.png)
 
-A Linux desktop program for satellite TV and radio over DVB-S and DVB-S2, from a USB tuner or a SAT>IP server: live TV and radio, timeshift, recording, EPG, teletext, a transponder analyzer, signal analysis and a web interface in one window.
+A Linux desktop program for satellite TV and radio over DVB-S and DVB-S2, from a USB tuner or a SAT>IP server: live TV and radio, timeshift, recording, EPG, teletext, a transponder analyzer, signal analysis and a web interface in one window. The screenshot comes from a lab copy with invented stations; the program itself is fully working and in use on my own Linux receiver computer.
 
 [Overview](https://github.com/logicencoder/le-dvbs-viewer-overview)
 

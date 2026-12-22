@@ -239,7 +239,7 @@ Inside WordPress it shows how visitors reach the site and what they use: an over
 
 ### Celestial Lab
 
-![Celestial Lab space overview with the station model, world map, instruments and space data panels](https://raw.githubusercontent.com/logicencoder/celestial-lab-plugin-overview/8179b33efb1da0b1eb6e5a637dcaefa1ac2d8a85/assets/celestial-lab-desktop.png)
+![Celestial Lab space overview with the station model, world map, instruments and space data panels](https://raw.githubusercontent.com/logicencoder/celestial-lab-plugin-overview/1749aff2009695140aabb492c73202fe8d2b1963/assets/celestial-lab-desktop.png)
 
 Mostly a fun project: I am an astronomy fan, and I wanted one place where I can look at space instead of many separate archives.
 

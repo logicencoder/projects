@@ -149,7 +149,7 @@ A Python worker keeps a 14-day sighting log and posts snapshots to a WordPress p
 
 ### CVE Exploit Tracker
 
-![CVE Exploit Tracker overview: KEV catalogue counters, the vulnerabilities to patch first, overdue KEV deadlines and KEV additions per week](https://raw.githubusercontent.com/logicencoder/cve-exploit-tracker-overview/59eb47b8022d767c37ac566acfdd311c752373b9/assets/cve-exploit-tracker-desktop.png)
+![CVE Exploit Tracker overview: KEV catalogue counters, the vulnerabilities to patch first, overdue KEV deadlines and KEV additions per week](https://raw.githubusercontent.com/logicencoder/cve-exploit-tracker-overview/c114993636feae603d08a646dacf60296b57fee1/assets/cve-exploit-tracker-desktop.png)
 
 Exploited vulnerabilities from public records (the CISA KEV catalogue and recent NVD publications) in a searchable digest, with the vulnerabilities to patch first and overdue KEV deadlines.
 

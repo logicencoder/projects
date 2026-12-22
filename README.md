@@ -422,9 +422,9 @@ The console has eight tabs. Status shows every feature and alert as an ON or OFF
 
 ### LE SEO
 
-![LE SEO console overview with counters, pages to look at first, findings by type and data freshness (local test site)](https://raw.githubusercontent.com/logicencoder/le-seo-plugin-overview/759a5e72dd17637bae30dfae9c5dbf0a6ab042cf/assets/le-seo-overview.png)
+![LE SEO console overview with counters, pages to look at first, findings by type and data freshness (lab copy, invented data)](https://raw.githubusercontent.com/logicencoder/le-seo-plugin-overview/9c28a750ce131ea0ccb38180c980d204eeae6084/assets/le-seo-overview.png)
 
-The SEO plugin of my own site, written to replace Rank Math: titles and descriptions, robots and canonical tags, Open Graph and JSON-LD, redirects, a 404 monitor, XML sitemaps and `llms.txt`, with a console that shows what search engines and AI assistants actually see.
+The SEO plugin of my own site, written to replace Rank Math: titles and descriptions, robots and canonical tags, Open Graph and JSON-LD, redirects, a 404 monitor, XML sitemaps and `llms.txt`, with a console that shows what search engines and AI assistants actually see. It runs on logicencoder.com; the screenshots come from a lab copy with invented data, because the real data is private.
 
 The console has thirteen views. Besides fixing titles, descriptions and redirects page by page, it shows Google Search Console and Bing numbers with pages and queries losing traffic, visits from AI assistants, content weak spots such as orphan pages and images without alt text, and a scheduled check of every page; Python workers collect the outside data and push it to the plugin.
 

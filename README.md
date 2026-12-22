@@ -12,11 +12,11 @@ The technology listed with each project is not a limit; I use whatever a project
 
 ### Universal Service Manager
 
-![Universal Service Manager services view in the data style with live CPU and memory per service](https://raw.githubusercontent.com/logicencoder/universal-service-manager-overview/0fe0a4e2890ad23f6cfc1e14ae1262db3df846b8/assets/universal-service-manager-services-data-style.png)
+![Universal Service Manager services as cards with CPU and memory curves, ports, restarts and controls (lab copy, invented data)](https://raw.githubusercontent.com/logicencoder/universal-service-manager-overview/5692041295263712d58e6dbc2de59134a0150f2e/assets/universal-service-manager-services.png)
 
 Running a growing set of applications meant a terminal for each of them, separate tools for logs, Docker and systemd, and an SSH session for every small change. I wanted to work efficiently with everything in one place and found nothing that fitted my requirements, so I built my own.
 
-Python apps, Node.js tools, shell jobs, containers and native services appear together as one fleet, as cards or in a dense table, with their running state, resource use and controls. Beside them sit host resources, a view of every process (including ones outside the managed fleet) and logs that can be narrowed to warnings and errors, so I can tell whether one application is struggling or the whole machine is under pressure and act on it right there.
+Python apps, Node.js tools, shell jobs, containers and native services appear together as one fleet, as cards or in a dense table, with their running state, resource use and controls. Beside them sit host resources, a view of every process (including ones outside the managed fleet) and logs that can be narrowed to warnings and errors, so I can tell whether one application is struggling or the whole machine is under pressure and act on it right there. It runs around the clock on several of my own Linux machines; the screenshots come from a lab copy with invented data, because the real data is private.
 
 | Layer | Technologies |
 |---|---|

@@ -523,6 +523,14 @@ The fork fixes the NEXUS demultiplexer handling (source selection, mid-stream PI
 
 [Overview](https://github.com/logicencoder/satpi) · [Article](https://logicencoder.com/satpi-vu-plus-duo-4k-se-fbc-diseqc-dvbviewer/)
 
+### Le DVBS Viewer
+
+![Le DVBS Viewer main window with sample data: infobar with SNR, level, BER and stream badges, descrambling panel, timeshift slider](https://raw.githubusercontent.com/logicencoder/le-dvbs-viewer-overview/47604f1d5c1d152c6f2e37665f37d0115500c3b5/assets/le-dvbs-viewer-player.png)
+
+A Linux desktop program for satellite TV and radio over DVB-S and DVB-S2, from a USB tuner or a SAT>IP server: live TV and radio, timeshift, recording, EPG, teletext, a transponder analyzer, signal analysis and a web interface in one window.
+
+[Overview](https://github.com/logicencoder/le-dvbs-viewer-overview)
+
 ### TechniSat SkyStar USB 2 HD CI — Linux driver and SAT>IP
 
 The Windows drivers for this card stopped at Windows 7, there were none for Windows 11, and plugging it into USB 3 crashed the machine with a blue screen. I did not want to throw the hardware away, so I tried to make it usable another way. Then I found that the Linux drivers were wrong too and never locked DVB-S2, so I fixed that as well, and the card is rescued and back in use.

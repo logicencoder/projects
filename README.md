@@ -69,11 +69,11 @@ Notes become points of an explorable 3D graph, coloured by kind (work knowledge,
 
 ### MEXC Trading App
 
-![MEXC Trading App desktop view with bot panel, BTCUSDT chart, order book, balances and live trades (demo data)](https://raw.githubusercontent.com/logicencoder/mexc_trading_app-overview/79b5e1c580a378455a357b32bb97cb4b6c84a740/assets/mexc-trading-app-desktop-demo.png)
+![MEXC Trading App trading desk: bot panel with five modes, BTCUSDT chart, order book, deposits, balances of nine assets and the live trade tape (lab copy, invented data)](https://raw.githubusercontent.com/logicencoder/mexc_trading_app-overview/e489c9ab8c44c4a2c5c0ccec44a918fca84dac2a/assets/mexc-trading-app-desktop-demo.png)
 
 Building my own trading interface with bots, completely from the ground up, was a dream of mine for many years. I wanted full control over how I trade, with manual trading and automation in one workstation that I understand to the last detail.
 
-It is a configurable trading desk: panels can be moved, resized and collapsed, and the layout saved and reset, around a chart, the order book with depth, a live trades tape, balances and a trading panel with size shortcuts. The bot panel offers five modes: Mode 1 Instant Execution trades against book levels inside a price range with immediate-or-cancel limit orders or briefly held limit orders (styles TAKE, PING, 50/50 or RANDOM); Mode 2 keeps one limit order in the range and places the next one after a fill, cancel or expiry; Mode 3 Step Re-entry Ladder places one order and moves the price by a percentage after each full fill until a stop rule or the budget is reached; Mode 4 Front of Book keeps one order at the best bid or ask and re-quotes one tick ahead when displaced; Mode 5 Scheduled Exact places one exact limit order at a set time. A multi-bot workspace, performance information, system statistics and debug logs help me follow and investigate what the bots do.
+It is a configurable trading desk: panels can be moved, resized and collapsed, and the layout saved and reset, around a chart, the order book with depth, a live trades tape, balances and a trading panel with size shortcuts. The bot panel offers five modes: Mode 1 Instant Execution trades against book levels inside a price range with immediate-or-cancel limit orders or briefly held limit orders (styles TAKE, PING, 50/50 or RANDOM); Mode 2 keeps one limit order in the range and places the next one after a fill, cancel or expiry; Mode 3 Step Re-entry Ladder places one order and moves the price by a percentage after each full fill until a stop rule or the budget is reached; Mode 4 Front of Book keeps one order at the best bid or ask and re-quotes one tick ahead when displaced; Mode 5 Scheduled Exact places one exact limit order at a set time. A multi-bot workspace, performance information, system statistics and debug logs help me follow and investigate what the bots do. It is fully working and deployed on my own server; the screenshots come from a lab copy with invented account data, because the real data is private.
 
 | Layer | Technologies |
 |---|---|
@@ -290,7 +290,7 @@ A single terminal program (Textual and psutil, also built as one Linux x86_64 ex
 
 ### Rocinante
 
-![Rocinante command deck with sensor grid, solar system navigation, contacts and system log](https://raw.githubusercontent.com/logicencoder/roci-command-center-overview/2336970636da5cad57e1ed0dab28866dae925da5/assets/rocinante-desktop.png)
+![Rocinante, Nav and Tactical: sensor grid with 18 contacts, encounter forecast, 3D solar system map, contact list, velocity, acceleration and drive histories, sensor array and system log](https://raw.githubusercontent.com/logicencoder/roci-command-center-overview/4f395f5fbf456125c1c5f17aa20ad3c6119ca7f6/assets/rocinante-desktop.png)
 
 A fictional ship command deck that I built to show a visual style I can deploy to other applications: dense, instrument-like panels, 3D scenes and live-moving data.
 

@@ -192,9 +192,9 @@ It is one web application with ten workspaces: Studio (transcribe, edit lines, s
 
 ### Security Orchestrator
 
-![Security Orchestrator overview with threat posture, open findings by severity, devices to look at first, event ticker and intel feeds (demo data)](https://raw.githubusercontent.com/logicencoder/security-orchestrator-overview/507a48409417b01dc90a6b7387b8dce5bc1c5dcf/assets/security-orchestrator-overview.png)
+![Security Orchestrator overview with threat posture, open findings by severity, devices to look at first, event ticker and intel feeds (lab copy, invented data)](https://raw.githubusercontent.com/logicencoder/security-orchestrator-overview/96dde876bb8b63aef6dda0d21bb83c1329fb820d/assets/security-orchestrator-overview.png)
 
-A self-hosted, defensive vulnerability-management console for my own network and websites. It finds the devices on the networks it is allowed to scan, lists their services and installed packages, matches them against a local copy of public vulnerability databases (NVD, CISA KEV, EPSS, OSV, Exploit-DB, Ubuntu and Debian trackers), confirms findings with safe checks only (Metasploit runs just a module's `check`), and plans package upgrades that run only after two approvals, with a dry run and rollback. Websites get passive header and TLS checks, and active checks only with an authorisation. Every screenshot comes from a built-in test lab of deliberately vulnerable machines; the earlier Red-Team Lite project was merged into it.
+A self-hosted, defensive vulnerability-management console for my own network and websites. It finds the devices on the networks it is allowed to scan, lists their services and installed packages, matches them against a local copy of public vulnerability databases (NVD, CISA KEV, EPSS, OSV, Exploit-DB, Ubuntu and Debian trackers), confirms findings with safe checks only (Metasploit runs just a module's `check`), and plans package upgrades that run only after two approvals, with a dry run and rollback. Websites get passive header and TLS checks, and active checks only with an authorisation. It runs around the clock on my own server; the screenshots come from a lab copy with invented data, because the real data is private; the earlier Red-Team Lite project was merged into it.
 
 | Layer | Technologies |
 |---|---|
@@ -223,9 +223,9 @@ It shows what the connected adapters and the tuner can see, keeps the history of
 
 ### WP Visitor Stats
 
-![WP Visitor Stats dashboard in the dark admin theme with visit KPIs, visitor trends, new vs returning and VPN and bot traffic (synthetic data)](https://raw.githubusercontent.com/logicencoder/wp-visitor-stats-plugin-overview/646f89c42c8cc45f8050ef1a5ccbf399326e1738/assets/wp-visitor-stats-dashboard-desktop.png)
+![WP Visitor Stats dashboard in the dark admin theme with visit KPIs, visitor trends, new vs returning and VPN and bot traffic (lab copy, invented data)](https://raw.githubusercontent.com/logicencoder/wp-visitor-stats-plugin-overview/39249bb0783c5f5599af11e87c2fde6671da4051/assets/wp-visitor-stats-dashboard-desktop.png)
 
-The existing website-analytics solutions did not suit me, so I built my own the way I want to look at my site. It has the reports I wanted and did not find in them.
+The existing website-analytics solutions did not suit me, so I built my own the way I want to look at my site. It has the reports I wanted and did not find in them. It runs in production on logicencoder.com; the screenshot comes from a lab copy with invented data, because the real statistics are private.
 
 Inside WordPress it shows how visitors reach the site and what they use: an overview of traffic, content reports, geographic and technology reports, campaigns, custom events, interaction heatmaps, live visitors, AI crawler and AI referral reports, a URL shortener, bot activity and ban management. Retention (180 days by default), excluded addresses and tracking options are configurable.
 
@@ -256,9 +256,9 @@ Nine live modules and a Space overview page share one workspace. Earth observati
 
 ### LE Pulse
 
-![LE Pulse console, Overview screen: summary tiles above 52 monitors, next to open incidents, response times and recent alerts (demo data)](https://raw.githubusercontent.com/logicencoder/le-pulse-overview/5eb1fde2e1e270227793572d9e5e3390da8d54d3/assets/le-pulse-overview.png)
+![LE Pulse console, Overview screen: summary tiles above 52 monitors, next to open incidents, response times and recent alerts (lab copy, invented data)](https://raw.githubusercontent.com/logicencoder/le-pulse-overview/0a12c24a1e6c7e73bb5afbe8e85f9e6b83c4c02b/assets/le-pulse-overview.png)
 
-My own monitoring system: one tool that answers both "is it down" and "why" for my services and a handful of hosts.
+My own monitoring system: one tool that answers both "is it down" and "why" for my services and a handful of hosts. It runs around the clock on my own server; the screenshots come from a lab copy with invented data, because the real data is private.
 
 It checks websites, ports, DNS names, certificates, domains, mail servers, databases, cron jobs and pages in a headless browser, opens an incident when a check keeps failing, alerts me on Telegram, a webhook or e-mail and publishes a status page. A small agent adds host metrics, logs, containers and processes, and the same console shows traces, application errors, real-user page speed and dashboards with SQL panels.
 

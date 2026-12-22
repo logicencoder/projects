@@ -544,7 +544,9 @@ These are skeletons, prototypes and work in progress. They are listed so it is c
 
 ### LE Auto Record
 
-A plugin for an OpenPLi receiver that keeps programmes I watched long enough as normal recordings.
+![LE Auto Record setup screen on an OpenPLi receiver (lab render from the plugin's skin and defaults)](https://raw.githubusercontent.com/logicencoder/le-auto-record-overview/6fa362d28c64b7f55c3110b5500aa0f5a2b053d2/assets/le-auto-record-setup.png)
+
+A plugin for satellite and cable receivers running OpenPLi (Enigma2): every programme watched for at least 10 minutes is saved as a normal recording in the movie folder, one file per programme, without setting a timer.
 
 | Layer | Technologies |
 |---|---|

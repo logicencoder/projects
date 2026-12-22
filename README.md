@@ -100,7 +100,7 @@ Every new block becomes three send tiers (economical, standard and faster inclus
 
 ### MEXC Live Trading Stats
 
-![MEXC Live Trading Stats live app with the markets table, prices, volume and buy share](https://raw.githubusercontent.com/logicencoder/mexc-live-stats-plugin-overview/127e2b9501d4a417aa99989de5dc4db756df285b/assets/mexc-live-stats-desktop.png)
+![MEXC Live Trading Stats live app with the markets table, prices, volume and buy share](https://raw.githubusercontent.com/logicencoder/mexc-live-stats-plugin-overview/23ce88d58f57584fff047a5a95c18264f2756488/assets/mexc-live-stats-desktop.png)
 
 A test of optimisation: processing a lot of real-time data, aggregating it and drawing it for many visitors at once without wasting resources. The same thing exists for the Gate exchange.
 

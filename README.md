@@ -390,9 +390,9 @@ A stream can look unstable because of reception, tuning, transport errors or the
 
 ### CFMS
 
-![CFMS overview with tunnel status and the per-hostname table (hostnames and addresses anonymised)](https://raw.githubusercontent.com/logicencoder/cfms-overview/402c4e2410098afbe1fa37df2f8fa6bea05c998c/assets/cfms-desktop.png)
+![CFMS Overview: tunnel status above the hostname table with live state, HTTP code, connections, requests and errors (lab copy, invented data)](https://raw.githubusercontent.com/logicencoder/cfms-overview/06377d86f7b16d0644e64edc033cf00827dc86a4/assets/cfms-desktop.png)
 
-My Cloudflare console: one dashboard for the tunnel that publishes my services and for the zone around it, so an access problem is checked and fixed in one place.
+My Cloudflare console: one dashboard for the tunnel that publishes my services and for the zone around it, so an access problem is checked and fixed in one place. It runs around the clock on my own server; the screenshots come from a lab copy with invented data, because the real data is private.
 
 The Overview shows every hostname the tunnel serves with a live check, HTTP code and connections; endpoints are added through a YAML preview and every config write is backed up first. The zone side covers DNS records, all rule types on one Rules & Firewall screen, security events, a live test and trace, cache purge, traffic analytics and SSL/TLS settings, and the tunnel service can be started, stopped and reloaded from the header.
 

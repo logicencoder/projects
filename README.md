@@ -256,7 +256,7 @@ Nine live modules and a Space overview page share one workspace. Earth observati
 
 ### LE Pulse
 
-![LE Pulse console, whole Overview page: summary tiles above 52 monitors, next to open incidents, response times and recent alerts (demo data)](https://raw.githubusercontent.com/logicencoder/le-pulse-overview/ecfc785ea90549901b771bb1346b89d1e241e692/assets/le-pulse-overview.png)
+![LE Pulse console, Overview screen: summary tiles above 52 monitors, next to open incidents, response times and recent alerts (demo data)](https://raw.githubusercontent.com/logicencoder/le-pulse-overview/5eb1fde2e1e270227793572d9e5e3390da8d54d3/assets/le-pulse-overview.png)
 
 My own monitoring system: one tool that answers both "is it down" and "why" for my services and a handful of hosts.
 

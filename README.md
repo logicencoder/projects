@@ -205,11 +205,11 @@ A self-hosted, defensive vulnerability-management console for my own network and
 
 ### LE HSCR
 
-![LE HSCR Bluetooth view with demo devices on the radar, heatmap, device list and event log](https://raw.githubusercontent.com/logicencoder/le-hscr-overview/9b03848535cb818b1b36e8c83fe01b372432a519/assets/le-hscr-bt-radar-desktop.png)
+![LE HSCR Bluetooth tab with 24 devices on the radar, heatmap, event log and device list (lab copy, invented data)](https://raw.githubusercontent.com/logicencoder/le-hscr-overview/074b0e57b09bb34b7d55ca02a8e81716bdc6b667/assets/le-hscr-bluetooth-desktop.png)
 
 A single browser console for Bluetooth, Wi-Fi, satellite reception and USB, meant for authorised radio research on equipment and networks I own or may test.
 
-It shows what the connected adapters and the tuner can see, keeps the history of what was seen and merges the logs of all radios into one stream. Bluetooth LE scans actively or passively and parses iBeacon and Eddystone advertisements; Wi-Fi scans in managed or monitor mode with a spectrum trace and waterfall; Wi-Fi capture saves handshakes as .pcap and hc22000 for my own networks; the satellite tuner scans transponders into a channel list, plays and records channels and analyses the transport stream; the USB view shows the device tree and can rescan or reset the host controllers when an adapter disappears. It runs in a Docker container with the adapters passed through, on my own network, without a login.
+It shows what the connected adapters and the tuner can see, keeps the history of what was seen and merges the logs of all radios into one stream. Bluetooth LE scans actively or passively and parses iBeacon and Eddystone advertisements; Wi-Fi scans in managed or monitor mode with a spectrum trace and waterfall; Wi-Fi capture saves handshakes as .pcap and hc22000 for my own networks; the satellite tuner scans transponders into a channel list, plays and records channels and analyses the transport stream; the USB view shows the device tree and can rescan or reset the host controllers when an adapter disappears. It runs in a Docker container with the adapters passed through, on my own network, without a login. The app is fully working and in use; the screenshot comes from a lab run with invented devices, because what my radios really hear is private.
 
 | Layer | Technologies |
 |---|---|

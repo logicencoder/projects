@@ -223,7 +223,7 @@ It shows what the connected adapters and the tuner can see, keeps the history of
 
 ### WP Visitor Stats
 
-![WP Visitor Stats dashboard in the dark admin theme with visit KPIs, visitor trends, new vs returning and VPN and bot traffic (synthetic data)](https://raw.githubusercontent.com/logicencoder/wp-visitor-stats-plugin-overview/f5f48af6f16ec750c9a9cfb5c902ffdb96c71826/assets/wp-visitor-stats-dashboard-desktop.png)
+![WP Visitor Stats dashboard in the dark admin theme with visit KPIs, visitor trends, new vs returning and VPN and bot traffic (synthetic data)](https://raw.githubusercontent.com/logicencoder/wp-visitor-stats-plugin-overview/646f89c42c8cc45f8050ef1a5ccbf399326e1738/assets/wp-visitor-stats-dashboard-desktop.png)
 
 The existing website-analytics solutions did not suit me, so I built my own the way I want to look at my site. It has the reports I wanted and did not find in them.
 

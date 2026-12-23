@@ -31,7 +31,7 @@ Python apps, Node.js tools, shell jobs, containers and native services appear to
 
 ### Logic Encoder Crypto App Store
 
-![Logic Encoder Crypto App Store catalogue, basket, payment and delivery](https://raw.githubusercontent.com/logicencoder/le-crypto-app-store-overview/a273c0866b31eca342d3e34f0c1d2db2358c27f8/assets/crypto-app-store-catalogue-basket-payment-delivery.png)
+![Logic Encoder Crypto App Store catalogue, basket, payment and delivery](assets/crypto-app-store-catalogue-basket-payment-delivery.png)
 
 I did not set out to sell things; I wanted to try what it takes to sell digital products at all. Accepting crypto payments means solving a lot of different problems, from the security around payments to reliable delivery, and it was demanding and instructive. I could not find anything like it, so I designed the whole architecture myself. It was also a test bed for security: I used it to try protections and to see how well a payment and delivery flow holds up against abuse.
 

@@ -390,7 +390,7 @@ It compares the price of a token on MEXC and Gate with its price in Uniswap pool
 
 ### Ethereum Chain Swap Monitor
 
-![Ethereum Chain Swap Monitor with live swap alerts and saved quote tables](https://raw.githubusercontent.com/logicencoder/eth-chain-swaps-monitor-overview/941ae80b9445acc6dd348f52bd28c6e7a15efa36/assets/ethereum-chain-swap-monitor-desktop.png)
+![Ethereum Chain Swap Monitor with live swap alerts and saved quote tables](https://raw.githubusercontent.com/logicencoder/eth-chain-swaps-monitor-overview/582bdb6815d7f555757dfbf1ffa6766b5f8f7e25/assets/ethereum-chain-swap-monitor-desktop.png)
 
 Another data-heavy build: following swaps on Ethereum as they happen means processing a large amount of data reliably in real time.
 
@@ -439,7 +439,7 @@ The Overview shows every hostname the tunnel serves with a live check, HTTP code
 
 ### Russian DC Observatory
 
-![Russian DC Observatory overview of blocked services inside Russia with provider and test data](https://raw.githubusercontent.com/logicencoder/russian-dc-observatory-monitor-overview/b13f510048e1418056114cde45a4c5ee8f0f23e5/assets/russian-dc-observatory-desktop.png)
+![Russian DC Observatory overview of blocked services inside Russia with provider and test data](https://raw.githubusercontent.com/logicencoder/russian-dc-observatory-monitor-overview/0fea6100755defa17788bfe7446e08f3a5106630/assets/russian-dc-observatory-desktop.png)
 
 A research workspace for comparing evidence about Russian Internet connectivity, where sources and uncertainty stay visible and a missing observation is never treated as proof of an outage.
 
@@ -455,7 +455,7 @@ The overview brings service observations, network incidents, traffic context and
 
 ### Air Quality Slovakia
 
-![Air Quality Slovakia overview with the national median index, stations and regions](https://raw.githubusercontent.com/logicencoder/air-quality-slovakia-bridge-overview/78d5727d558e9018f49254b616ccc490a85f4819/assets/air-quality-slovakia-desktop.png)
+![Air Quality Slovakia overview with the national median index, stations and regions](https://raw.githubusercontent.com/logicencoder/air-quality-slovakia-bridge-overview/2321efcbef0bcf2e2b15cfc1fa066f8a3bd2d2d9/assets/air-quality-slovakia-desktop.png)
 
 Air quality in Slovakia from the national monitoring network, with the source and the age of each number visible.
 
@@ -508,7 +508,7 @@ The console has thirteen views. Besides fixing titles, descriptions and redirect
 
 ### LE Settings
 
-![LE Settings status tab with site feature and Telegram alert toggles and site information (local test site)](https://raw.githubusercontent.com/logicencoder/le-settings-plugin-overview/7e7a54968b6c8d335b687e94e3b6a1aa860c1167/assets/le-settings-status-desktop.png)
+![LE Settings status tab with site feature and Telegram alert toggles and site information (local test site)](https://raw.githubusercontent.com/logicencoder/le-settings-plugin-overview/d9dbbc1bf6944d3d0e2d57f1d37456d17c0251a3/assets/le-settings-status-desktop.png)
 
 A test bed for managing my own WordPress site from one console: protection and security features, and notifications to me when something happens.
 
@@ -524,7 +524,7 @@ The console has eight tabs. Status shows every feature and alert as an ON or OFF
 
 ### Logic Encoder Enhanced Theme
 
-![Logic Encoder Enhanced Theme on the live home page in the dark scheme](https://raw.githubusercontent.com/logicencoder/logic-encoder-theme-overview/27bf92965028f433878b11a21bcbffbce4691700/assets/logic-encoder-theme-home-desktop.png)
+![Logic Encoder Enhanced Theme on the live home page in the dark scheme](https://raw.githubusercontent.com/logicencoder/logic-encoder-theme-overview/c5462f7ba73b40ce3c39319f07035c884daa83c3/assets/logic-encoder-theme-home-desktop.png)
 
 The WordPress theme behind logicencoder.com.
 

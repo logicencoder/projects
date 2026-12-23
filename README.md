@@ -85,7 +85,7 @@ A Linux desktop program for satellite TV and radio over DVB-S and DVB-S2, from a
 
 ### Military Flights Monitor
 
-![Military Flights Monitor live ADS-B map with aircraft details](https://raw.githubusercontent.com/logicencoder/military-flights-monitor-bridge-overview/0ef937dbbb46c5e01f8b1545684977df13e098c1/assets/military-flights-monitor-live-map-aircraft-details.png)
+![Military Flights Monitor live ADS-B map with aircraft details](https://raw.githubusercontent.com/logicencoder/military-flights-monitor-bridge-overview/dd75132fa8dec664e83de985fa458cd58f338426/assets/military-flights-monitor-live-map-aircraft-details.png)
 
 Public ADS-B observations of military aircraft on a live map, a searchable board and activity and intel views.
 
@@ -193,7 +193,7 @@ It is one web application with ten workspaces: Studio (transcribe, edit lines, s
 
 ### Le Sound Normalizer
 
-![Le Sound Normalizer in three looks side by side: cyan dark, green dark and cyan light, with meters, compressor, speakers, spectrum, oscilloscope and 17-band equalizer (lab copy, invented signal)](https://raw.githubusercontent.com/logicencoder/le-sound-normalizer-overview/332260c352188e09eae45a142a0c28a2c3f00241/assets/le-sound-normalizer-three-themes.png)
+![Le Sound Normalizer in three looks side by side: cyan dark, green dark and cyan light, with meters, compressor, oscilloscope, spectrum and 17-band equalizer](https://raw.githubusercontent.com/logicencoder/le-sound-normalizer-overview/4594b2c0b53eb9477ff2ee0fc9884f2cb334f11b/assets/le-sound-normalizer-three-themes.png)
 
 Watching films, the jump from quiet dialogue to a loud action scene meant reaching for the volume again and again, which is annoying. I built a normalizer for that. It was also my test of building, compiling and packaging an application for Windows, because most of what I write targets Linux.
 
@@ -375,7 +375,7 @@ Inside WordPress it shows how visitors reach the site and what they use: an over
 
 ### CEX/DEX Arbitrage App
 
-![MEXC-DEX Arb Monitor with live arbitrage spreads per token](https://raw.githubusercontent.com/logicencoder/cex-dex-arb-overview/2f91bbf0ee9f1f2984b27ba9baf6a49c6900d979/assets/cex-dex-arb-monitor-desktop.png)
+![MEXC-DEX Arb Monitor with live arbitrage spreads per token](https://raw.githubusercontent.com/logicencoder/cex-dex-arb-overview/8a98f79288635cda5e1d18afb64c716dafd6668d/assets/cex-dex-arb-monitor-desktop.png)
 
 One of my first big applications, a monolith of roughly twenty thousand lines. I used it to test how such a project can be taken apart into microservices, how to display a lot of different real-time data at once and how to automate trades by market criteria.
 
@@ -405,7 +405,7 @@ A Python process reads new Ethereum blocks and logs from a node, recognises swap
 
 ### System Monitor App
 
-![System Monitor App terminal dashboard with status line, CPU and RAM, processes, network, disks, firewall, services and alerts](https://raw.githubusercontent.com/logicencoder/system-monitor-app-overview/c9da8a82e7d94638fdda2921d73af50e829217a2/assets/system-monitor-app-desktop.png)
+![System Monitor App terminal dashboard with status line, CPU and RAM, processes, network, disks, firewall, services and alerts](https://raw.githubusercontent.com/logicencoder/system-monitor-app-overview/5f5c22821834c5e7211ed596e67d8e03c67b44d1/assets/system-monitor-app-desktop.png)
 
 I did not want seven terminals open just to watch the hardware, so I put everything in one place and can keep working.
 
@@ -475,7 +475,7 @@ Eight views show where the air is clean, where it is not and how that changed. T
 
 ### Awair Monitor Dashboard
 
-![Awair Monitor Dashboard with the air score, main metrics and 24-hour trend](https://raw.githubusercontent.com/logicencoder/le-awair-monitor-dashboard-overview/4b69b741b7e333f9fbc91d19d6261c186a77c1bf/assets/awair-monitor-dashboard-desktop.png)
+![Awair Monitor Dashboard with the air score, main metrics and 24-hour trend](https://raw.githubusercontent.com/logicencoder/le-awair-monitor-dashboard-overview/1206c149b61341b052b99e0cd71ea7de59608c67/assets/awair-monitor-dashboard-desktop.png)
 
 Nothing like this existed: the manufacturer only offers a complicated cloud route. I found that the device has a local API, so I built my own dashboard in the browser.
 

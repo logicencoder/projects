@@ -376,11 +376,11 @@ A fast native Linux player for local audio and video and for URLs such as YouTub
 
 ### TS Analyzer
 
-![TS Analyzer transponder scanner with scan progress and locked transponders with their channels](https://raw.githubusercontent.com/logicencoder/ts-analyzer-overview/ff60cd77f38c4ef9bb27838e4a8caf0a16168e53/assets/ts-analyzer-scanner-desktop.png)
+![TS Analyzer transponder scanner with scan progress and locked transponders with their channels (lab copy, invented data)](https://raw.githubusercontent.com/logicencoder/ts-analyzer-overview/b309aae7a4446aec48f1705cb3496f39846fbe48/assets/ts-analyzer-scanner-desktop.png)
 
 I am interested in satellite feeds and in analysing streams, not in watching television. I wanted an application for looking inside transport streams.
 
-A stream can look unstable because of reception, tuning, transport errors or the content itself, so the browser workspace walks from choosing a satellite source (discovering a SAT>IP receiver or entering one) to inspecting the arriving stream. Findings on transponders, television and radio services are collected for later review; on an Enigma2 receiver the programme already being watched can be analysed without changing channel; signal strength, SNR and error readings appear when the receiver supplies them, and a constellation view accepts external I/Q samples from compatible equipment.
+A stream can look unstable because of reception, tuning, transport errors or the content itself, so the browser workspace walks from choosing a satellite source (discovering a SAT>IP receiver or entering one) to inspecting the arriving stream. Findings on transponders, television and radio services are collected for later review; on an Enigma2 receiver the programme already being watched can be analysed without changing channel; signal strength, SNR and error readings appear when the receiver supplies them, and a constellation view accepts external I/Q samples from compatible equipment. The screenshot comes from a lab copy with invented data; the app itself runs on my own server with a real receiver.
 
 | Layer | Technologies |
 |---|---|

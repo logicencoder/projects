@@ -375,7 +375,7 @@ A fast native Linux player for local audio and video and for URLs such as YouTub
 
 ### WP Visitor Stats
 
-![WP Visitor Stats dashboard in the dark admin theme with visit KPIs, visitor trends, new vs returning, traffic sources, top pages and a heat map of hours (lab copy, invented data)](https://raw.githubusercontent.com/logicencoder/wp-visitor-stats-plugin-overview/23d0ac933cc70eef131901c86fa3e76e2c415d3c/assets/wp-visitor-stats-dashboard-desktop.png)
+![WP Visitor Stats dashboard in the dark admin theme with visit KPIs, visitor trends, new vs returning, traffic sources, top pages and a heat map of hours (lab copy, invented data)](https://raw.githubusercontent.com/logicencoder/wp-visitor-stats-plugin-overview/0280cf60eca3d0117f79462ff577a7b8e77b8f54/assets/wp-visitor-stats-dashboard-desktop.png)
 
 The existing website-analytics solutions did not suit me, so I built my own the way I want to look at my site. It has the reports I wanted and did not find in them. It runs in production on logicencoder.com; the screenshot comes from a lab copy with invented data, because the real statistics are private.
 

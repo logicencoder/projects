@@ -260,6 +260,22 @@ It checks websites, ports, DNS names, certificates, domains, mail servers, datab
 
 [Overview](https://github.com/logicencoder/le-pulse-overview)
 
+### LE Failover Monitor
+
+![LE Failover Monitor: seven channels between the main and the backup machine, what each pair of workers does together, traffic, repairs and processor load (lab copy, invented data)](https://raw.githubusercontent.com/logicencoder/le-failover-monitor-overview/8981d332c66cd2f32549308e098a73e538a412c3/assets/le-failover-monitor-machines.png)
+
+I run the same applications on two machines, a main one and a backup, and this page tells me whether the backup would really take over. It runs around the clock on my own servers; the screenshots come from a lab copy with invented data, because the real data is private.
+
+For every pair of workers it shows whether the backup runs, whether it works all the time or only waits, how old its data is and whether it is carrying the application right now. It draws the channels between the machines with their traffic and round trip, lists every repair, copy and link cut, and keeps uptime, takeovers and response times for the last 7 days. The page is read-only: nothing on either machine can be started or stopped from it.
+
+| Layer | Technologies |
+|---|---|
+| Type | Monitoring server with a web page |
+| Application | Python, standard library only |
+| Supporting technologies | SQLite; HTML, CSS, JavaScript, SVG; systemd, SSH tunnels, WebSockets |
+
+[Overview](https://github.com/logicencoder/le-failover-monitor-overview)
+
 ### TS Analyzer
 
 ![TS Analyzer transponder scanner with scan progress and locked transponders with their channels (lab copy, invented data)](https://raw.githubusercontent.com/logicencoder/ts-analyzer-overview/b309aae7a4446aec48f1705cb3496f39846fbe48/assets/ts-analyzer-scanner-desktop.png)
@@ -359,7 +375,7 @@ A fast native Linux player for local audio and video and for URLs such as YouTub
 
 ### WP Visitor Stats
 
-![WP Visitor Stats dashboard in the dark admin theme with visit KPIs, visitor trends, new vs returning and VPN and bot traffic (lab copy, invented data)](https://raw.githubusercontent.com/logicencoder/wp-visitor-stats-plugin-overview/a0d7f8db8ba666d3c0f36d93c94f19751457552a/assets/wp-visitor-stats-dashboard-desktop.png)
+![WP Visitor Stats dashboard in the dark admin theme with visit KPIs, visitor trends, new vs returning, traffic sources, top pages and a heat map of hours (lab copy, invented data)](https://raw.githubusercontent.com/logicencoder/wp-visitor-stats-plugin-overview/23d0ac933cc70eef131901c86fa3e76e2c415d3c/assets/wp-visitor-stats-dashboard-desktop.png)
 
 The existing website-analytics solutions did not suit me, so I built my own the way I want to look at my site. It has the reports I wanted and did not find in them. It runs in production on logicencoder.com; the screenshot comes from a lab copy with invented data, because the real statistics are private.
 

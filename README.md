@@ -183,11 +183,11 @@ For every pair of workers it shows whether the backup runs, how old its data is 
 
 ### Le DVBS Viewer
 
-![Le DVBS Viewer main window: station list with logos, live picture with the infobar, timeshift slider and signal bars (lab copy, invented data)](https://raw.githubusercontent.com/logicencoder/le-dvbs-viewer-overview/c67f29b561ebb0a08ffa66378316e19f403cf283/assets/le-dvbs-viewer-main-picture.png)
+![Le DVBS Viewer with a free station from Astra 28.2E: station list, live picture with the infobar, timeshift slider and signal bars](https://raw.githubusercontent.com/logicencoder/le-dvbs-viewer-overview/b7c3de48d36a9e117946d2a9f1365fc400ce96b7/assets/le-dvbs-viewer-live-station.png)
 
 One of the projects I wanted to do for a long time. I found nothing like it for Linux, so I made it myself.
 
-It is a desktop program for satellite TV and radio over DVB-S and DVB-S2, from a USB tuner or a SAT>IP server: live TV and radio, timeshift, recording, EPG, teletext, a transponder analyzer, signal analysis and setup of a dish with a motor in one window. It also has a web interface and its own Android app. The screenshot comes from a lab copy with invented stations; the program itself is fully working and in use on my own Linux receiver computer.
+It is a desktop program for satellite TV and radio over DVB-S and DVB-S2, from a USB tuner or a SAT>IP server: live TV and radio, timeshift, recording, EPG, teletext, a transponder analyzer, signal analysis and setup of a dish with a motor in one window. It also has a web interface and its own Android app. It is fully working and in use on my own Linux receiver computer, where the screenshot comes from.
 
 | Layer | Technologies |
 |---|---|

@@ -85,9 +85,9 @@ A Linux desktop program for satellite TV and radio over DVB-S and DVB-S2, from a
 
 ### Military Flights Monitor
 
-![Military Flights Monitor live ADS-B map with aircraft details](https://raw.githubusercontent.com/logicencoder/military-flights-monitor-bridge-overview/dd75132fa8dec664e83de985fa458cd58f338426/assets/military-flights-monitor-live-map-aircraft-details.png)
+![Military Flights Monitor live map over Europe with military aircraft, flight paths and the contacts list](https://raw.githubusercontent.com/logicencoder/military-flights-monitor-bridge-overview/1f81bfc3cdef78566ede2a342f838b3f7b5f2855/assets/military-flights-monitor-live-map-europe-dark.png)
 
-Public ADS-B observations of military aircraft on a live map, a searchable board and activity and intel views.
+Public ADS-B observations of military aircraft on a live map with four basemaps and replay, a searchable board, and views for activity, regions, missions, signal, intel and history.
 
 A Python worker keeps a 14-day sighting log and posts snapshots to a WordPress plugin. The page has a live map with trails and a density layer, a contact card with a 1 to 10 interest score and its reasons, a board that sorts, filters and exports to CSV, 48-hour activity charts and an intel view with aircraft on station, close pairs and new airframes. It is placed with one shortcode.
 

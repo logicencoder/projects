@@ -178,11 +178,11 @@ A self-hosted, defensive vulnerability-management console for my own network and
 
 ### LE Karaoke Studio
 
-![LE Karaoke Studio, Studio tab: a finished job with its six steps, video and hardware details, project log, 13 finished clips, subtitle style settings and the subtitle preview (lab copy, invented data)](https://raw.githubusercontent.com/logicencoder/le-karaoke-studio-overview/13df315270fcff63f0fee33f2f7b76d3804acf77/assets/le-karaoke-studio-desktop.png)
+![LE Karaoke Studio, Audio Effects Lab playing a song from a playlist: the Circular mirror visualizer moves with the music above the waveform and the 20-band equalizer, beside the grid of effects and the settings of the chosen one](https://raw.githubusercontent.com/logicencoder/le-karaoke-studio-overview/4e6e46b2f34c519d8e2daf1d0ead620619dd3b06/assets/le-karaoke-studio-audio-effects.png)
 
 I was curious how the applications that add subtitles to a video are made, so I started to take the idea apart. That was reverse engineering, and step by step I kept adding more multimedia features. The audio-effects lab came from something I had wanted for years: building effects for music myself.
 
-It is one web application with ten workspaces: Studio (transcribe, edit lines, style and render), an audio effects lab with 68 visualizers, a video effects lab with 87 overlays, context prompts, a video editor, a downloader, vocal and stem separation with 14 models, a hardware panel, an automation workflow that posts to X, Telegram and Rumble (by default only after approval), and settings. Clips can be processed one by one or in batches, from source file to finished video. It runs on my own computer; transcription uses the CPU or an optional GPU render node. It is fully working and deployed there; the screenshots come from a lab copy with invented data, because the real data is private.
+It is one web application with separate workspaces: Studio (transcribe, edit lines, style and render), an audio effects lab with 68 visualizers, a video effects lab with 87 overlays, context prompts, a video editor, a downloader, vocal and stem separation with 14 models, a hardware panel and settings. Clips can be processed one by one or in batches, from source file to finished video. It runs on my own computer; transcription uses the CPU or an optional GPU render node. It is fully working and deployed there; the screenshot shows it in real use.
 
 | Layer | Technologies |
 |---|---|

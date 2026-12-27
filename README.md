@@ -51,7 +51,7 @@ Everything happens inside Telegram: the buyer browses applications with images, 
 
 ### Military Flights Monitor
 
-![Military Flights Monitor live map over Europe with military aircraft, flight paths and the contacts list](https://raw.githubusercontent.com/logicencoder/military-flights-monitor-bridge-overview/a352ae984bc3a1514c520bc2e9ea665a76ba5b60/assets/military-flights-monitor-live-map-europe-dark.png)
+![Military Flights Monitor live map over Europe with military aircraft, flight paths and the contacts list](https://raw.githubusercontent.com/logicencoder/military-flights-monitor-bridge-overview/d63e8497cc6a2620b4f5c4cc59da952a2c658332/assets/military-flights-monitor-live-map-europe-dark.png)
 
 Public ADS-B observations of military aircraft on a live map with four basemaps and replay, a searchable board, and views for activity, regions, missions, signal, intel and history.
 
@@ -81,7 +81,7 @@ A self-hosted, defensive vulnerability-management console for my own network and
 
 ### System Monitor App
 
-![System Monitor App terminal dashboard with nine tabs, status line, CPU and RAM, processes, alerts, network, disks, services, GPU and temperatures](https://raw.githubusercontent.com/logicencoder/system-monitor-app-overview/10a382b3a660fd9bc632128c83079f617ce5d086/assets/system-monitor-app-desktop.png)
+![System Monitor App terminal dashboard with nine tabs, status line, CPU and RAM, processes, alerts, network, disks, services, GPU and temperatures](https://raw.githubusercontent.com/logicencoder/system-monitor-app-overview/9dee5528bd423e275a3178e9c86c7c19884e88d5/assets/system-monitor-app-desktop.png)
 
 I did not want seven terminals open just to watch the hardware. I wanted to work more efficiently, so I put everything in one place.
 
@@ -131,7 +131,7 @@ Every new block becomes three send tiers (economical, standard and faster inclus
 
 ### LE HSCR
 
-![LE HSCR Bluetooth tab with 24 devices on the radar, heatmap, event log and device list (lab copy, invented data)](https://raw.githubusercontent.com/logicencoder/le-hscr-overview/b02b744f54ba6b88fa670e1c00151ef15da4b771/assets/le-hscr-bluetooth-desktop.png)
+![LE HSCR Bluetooth tab with 24 devices on the radar, heatmap, event log and device list (lab copy, invented data)](https://raw.githubusercontent.com/logicencoder/le-hscr-overview/a20f9a216917449aec809c462b4138ccc05134ae/assets/le-hscr-bluetooth-desktop.png)
 
 This one started from curiosity: I wanted to know what is around me. It is a single browser console for Bluetooth, Wi-Fi, satellite reception and USB, meant for authorised radio research on equipment and networks I own or may test.
 
@@ -183,7 +183,7 @@ For every pair of workers it shows whether the backup runs, how old its data is 
 
 ### Le DVBS Viewer
 
-![Le DVBS Viewer playing a TV channel: channel list of 59 stations with satellite and frequency, live picture, infobar with now and next programme, transponder, signal bars and stream badges, timeshift slider and info bar (lab copy, invented data)](https://raw.githubusercontent.com/logicencoder/le-dvbs-viewer-overview/a2a269fac8512fef2a6b8408aa65cdefc390e3f2/assets/le-dvbs-viewer-player.png)
+![Le DVBS Viewer playing a TV channel: channel list of 59 stations with satellite and frequency, live picture, infobar with now and next programme, transponder, signal bars and stream badges, timeshift slider and info bar (lab copy, invented data)](https://raw.githubusercontent.com/logicencoder/le-dvbs-viewer-overview/bcacdedd8984aff815f264a3d2b0b5ac2599c0bc/assets/le-dvbs-viewer-player.png)
 
 One of the projects I wanted to do for a long time. I found nothing like it for Linux, so I made it myself.
 
@@ -217,7 +217,7 @@ Inside WordPress it shows how visitors reach the site and what they use: an over
 
 ### European Electricity Monitor
 
-![European Electricity Monitor map: bidding zones of Europe coloured from cheap to expensive](https://raw.githubusercontent.com/logicencoder/elec-prices-bridge-overview/669215ee6970741037fa6300bf3554958438e48e/assets/european-electricity-monitor-map-desktop.png)
+![European Electricity Monitor map: bidding zones of Europe coloured from cheap to expensive](https://raw.githubusercontent.com/logicencoder/elec-prices-bridge-overview/b675d9a7356eb1e5822c818ca9c801cc3bf00e4d/assets/european-electricity-monitor-map-desktop.png)
 
 I was trying out how to build a wrapper around publicly available data, and this is one of the two I made: the electricity market of Europe, zone by zone. It has hourly day-ahead prices, demand, generation by fuel, cross-border flows, installed capacity and imbalance prices, from the ENTSO-E Transparency Platform. The map colours each zone from cheap to expensive, the heatmap finds the cheapest hours, and the statistics compare markets and months. Power system puts generation by fuel, consumption, export and price of one country together, and compares what each country runs on.
 
@@ -230,7 +230,7 @@ I was trying out how to build a wrapper around publicly available data, and this
 
 ### Russian DC Observatory
 
-![Russian DC Observatory overview of blocked services inside Russia with provider and test data](https://raw.githubusercontent.com/logicencoder/russian-dc-observatory-monitor-overview/42566b627adad5540441087ad3c04cb2b2312bde/assets/russian-dc-observatory-desktop.png)
+![Russian DC Observatory overview of blocked services inside Russia with provider and test data](https://raw.githubusercontent.com/logicencoder/russian-dc-observatory-monitor-overview/7821fdea1437dcc09380d77ee91d818a03246afc/assets/russian-dc-observatory-desktop.png)
 
 Is a service in Russia down, is it blocked, or is somebody only complaining? This is a research workspace for comparing what is known about it. The sources stay visible and a missing observation is never treated as proof of an outage.
 
@@ -276,7 +276,7 @@ Nine live modules and a Space overview page share one workspace. Earth observati
 
 ### LE Karaoke Studio
 
-![LE Karaoke Studio, Audio Effects Lab playing a song from a playlist: the Circular mirror visualizer moves with the music above the waveform and the 20-band equalizer, beside the grid of effects and the settings of the chosen one](https://raw.githubusercontent.com/logicencoder/le-karaoke-studio-overview/c4764ca7899412562286f3a402e532e6e6ce3382/assets/le-karaoke-studio-audio-effects.png)
+![LE Karaoke Studio, Audio Effects Lab playing a song from a playlist: the Circular mirror visualizer moves with the music above the waveform and the 20-band equalizer, beside the grid of effects and the settings of the chosen one](https://raw.githubusercontent.com/logicencoder/le-karaoke-studio-overview/fe839d6d6f6fe0f06aa94370bdb5bbabdf9e23ce/assets/le-karaoke-studio-audio-effects.png)
 
 I was curious how the applications that add subtitles to a video are made, so I started to take the idea apart. That was reverse engineering, and step by step I kept adding more multimedia features. The audio-effects lab came from something I had wanted for years: building effects for music myself.
 
@@ -325,7 +325,7 @@ You can operate it: a command deck for a fictional light frigate with three sect
 
 ### Air Quality Slovakia
 
-![Air Quality Slovakia map with the terrain of Slovakia and the stations coloured by class](https://raw.githubusercontent.com/logicencoder/air-quality-slovakia-bridge-overview/b1c7b147b6bc037861b79f9467f18194ac18279f/assets/air-quality-slovakia-terrain-map-desktop.png)
+![Air Quality Slovakia map with the terrain of Slovakia and the stations coloured by class](https://raw.githubusercontent.com/logicencoder/air-quality-slovakia-bridge-overview/e5783104fbbe30763cf355cb34b1222d94e167d9/assets/air-quality-slovakia-terrain-map-desktop.png)
 
 The second of my two wrappers around publicly available data: the air in Slovakia from the national monitoring network, with the source and the age of each number visible.
 
@@ -376,7 +376,7 @@ It is a configurable trading desk: panels can be moved, resized and collapsed, a
 
 ### CEX/DEX Arbitrage App
 
-![CEX/DEX Arbitrage App: load pools, live stats, pool info and active coins on top, automatic trading with wallet, MEXC and Gate balances and trading rules beside the arbitrage scanner, and the sell and buy tables for ten trade sizes (lab copy, invented data)](https://raw.githubusercontent.com/logicencoder/cex-dex-arb-overview/cfec5545a132601962bbd8974d092674de0313fa/assets/cex-dex-arbitrage-app-pool-discovery-arb-scanner-trading-rules.png)
+![CEX/DEX Arbitrage App: load pools, live stats, pool info and active coins on top, automatic trading with wallet, MEXC and Gate balances and trading rules beside the arbitrage scanner, and the sell and buy tables for ten trade sizes (lab copy, invented data)](https://raw.githubusercontent.com/logicencoder/cex-dex-arb-overview/f8172d8a2c64e82ad420d7e29b5cd3c1718b7099/assets/cex-dex-arbitrage-app-pool-discovery-arb-scanner-trading-rules.png)
 
 One of my first big applications, a monolith of roughly twenty thousand lines. I used it to test how such a project can be taken apart into microservices, how to display a lot of different real-time data at once and how to automate trades by market criteria.
 
@@ -424,7 +424,7 @@ The repository ships one out-of-tree kernel module, the stb0899 driver patched f
 
 ### LE SEO
 
-![LE SEO console overview with counters, pages to look at first, findings by type and data freshness (lab copy, invented data)](https://raw.githubusercontent.com/logicencoder/le-seo-plugin-overview/84644d04748520dbe2cf6054924f4e1da17dd9d8/assets/le-seo-overview.png)
+![LE SEO console overview with counters, pages to look at first, findings by type and data freshness (lab copy, invented data)](https://raw.githubusercontent.com/logicencoder/le-seo-plugin-overview/cdfb433c036eb253c398fe980c72eb151575fd27/assets/le-seo-overview.png)
 
 My SEO testing stuff, on my own site. It is a WordPress plugin written to replace Rank Math: titles and descriptions, robots and canonical tags, Open Graph and JSON-LD, redirects, a 404 monitor, XML sitemaps and `llms.txt`, with a console that shows what search engines and AI assistants actually see. It runs on logicencoder.com; the screenshots come from a lab copy with invented data, because the real data is private.
 
@@ -440,7 +440,7 @@ The console has thirteen views. Besides fixing titles, descriptions and redirect
 
 ### CFMS
 
-![CFMS Overview: tunnel status above the hostname table with live state, HTTP code, connections, requests and errors (lab copy, invented data)](https://raw.githubusercontent.com/logicencoder/cfms-overview/34430d23846f57e0a5c7a7ae88c2fa95ebc5271a/assets/cfms-desktop.png)
+![CFMS Overview: tunnel status above the hostname table with live state, HTTP code, connections, requests and errors (lab copy, invented data)](https://raw.githubusercontent.com/logicencoder/cfms-overview/605889126c4b777dbcebde03905de4e315e60905/assets/cfms-desktop.png)
 
 My connector to Cloudflare, so that I don't have to set things up by hand. For example, I do my tunnels through it automatically. It is one dashboard for the tunnel that publishes my services and for the zone around it, and it runs around the clock on my own server; the screenshots come from a lab copy with invented data, because the real data is private.
 

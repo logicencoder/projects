@@ -69,7 +69,7 @@ Notes become points of an explorable 3D graph, coloured by kind (work knowledge,
 
 ### Le DVBS Viewer
 
-![Le DVBS Viewer playing a TV channel: channel list of 59 stations with satellite and frequency, live picture, infobar with now and next programme, transponder, signal bars and stream badges, timeshift slider and info bar (lab copy, invented data)](https://raw.githubusercontent.com/logicencoder/le-dvbs-viewer-overview/7cd54327fa61c86efae4938167143d94aa47accf/assets/le-dvbs-viewer-player.png)
+![Le DVBS Viewer playing a TV channel: channel list of 59 stations with satellite and frequency, live picture, infobar with now and next programme, transponder, signal bars and stream badges, timeshift slider and info bar (lab copy, invented data)](https://raw.githubusercontent.com/logicencoder/le-dvbs-viewer-overview/a89bf4ed7112cfb4275a6e03ffcf847c246edf75/assets/le-dvbs-viewer-player.png)
 
 One of the projects I wanted to do for a long time. I found nothing like it for Linux, so I made it myself.
 
@@ -104,7 +104,7 @@ A Python worker keeps a 14-day sighting log and sends snapshots to a live servic
 
 ### Celestial Lab
 
-![Celestial Lab space overview with the station model, world map, instruments and space data panels](https://raw.githubusercontent.com/logicencoder/celestial-lab-plugin-overview/9b69d0c96346643194ef089e6e0190c4219b3a0f/assets/celestial-lab-desktop.jpg)
+![Celestial Lab space overview with the station model, world map, instruments and space data panels](https://raw.githubusercontent.com/logicencoder/celestial-lab-plugin-overview/d5456ebd9dd9e5c952ec256e78f9cd4904c7f248/assets/celestial-lab-desktop.jpg)
 
 Mostly a fun project: I am an astronomy fan, and I wanted one place where I can look at space instead of many separate archives.
 
@@ -136,7 +136,7 @@ It is a configurable trading desk: panels can be moved, resized and collapsed, a
 
 ### MEXC Live Trading Stats
 
-![MEXC Live Trading Stats live app with the markets table, prices, volume and buy share](https://raw.githubusercontent.com/logicencoder/mexc-live-stats-plugin-overview/f9ea9ea1f2b1161b9da21a9919bf8360551c4b96/assets/mexc-live-stats-desktop.png)
+![MEXC Live Trading Stats live app with the markets table, prices, volume and buy share](https://raw.githubusercontent.com/logicencoder/mexc-live-stats-plugin-overview/171b5a3c8e1b6aa4707777470f96f2a6fc9a105c/assets/mexc-live-stats-desktop.png)
 
 A test of optimisation: processing a lot of real-time data, aggregating it and drawing it for many visitors at once without wasting resources. There is also an app of the same kind for the Gate exchange: [Gate Live Stats](https://logicencoder.com/gate-app/).
 

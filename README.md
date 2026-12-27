@@ -49,6 +49,23 @@ Everything happens inside Telegram: the buyer browses applications with images, 
 
 [Overview](https://github.com/logicencoder/le-crypto-app-store-overview) · [Live](https://logicencoder.com/app/) · [In Telegram](https://t.me/v52cfgr5452dbot/cryptoshop)
 
+### Military Flights Monitor
+
+![Military Flights Monitor live map over Europe with military aircraft, flight paths and the contacts list](https://raw.githubusercontent.com/logicencoder/military-flights-monitor-bridge-overview/1aa46ce1f760a32cd968152667fe8ed5916d67ec/assets/military-flights-monitor-live-map-europe-dark.png)
+
+Public ADS-B observations of military aircraft on a live map with four basemaps and replay, a searchable board, and views for activity, regions, missions, signal, intel and history.
+
+A Python worker keeps a 14-day sighting log and feeds the page. The page has a live map with trails and a density layer, a contact card with a 1 to 10 interest score and its reasons, a board that sorts, filters and exports to CSV, 48-hour activity charts and an intel view with special missions, close pairs and new airframes. It is placed with one shortcode.
+
+| Layer | Technologies |
+|---|---|
+| Type | WordPress plugin |
+| Worker | Python, SQLite sighting log, ClickHouse archive |
+| Plugin | PHP and WordPress, shortcode |
+| Interface | JavaScript, MapLibre GL JS, SVG charts |
+
+[Overview](https://github.com/logicencoder/military-flights-monitor-bridge-overview) · [Live](https://logicencoder.com/military-flight-tracker/)
+
 ### Security Orchestrator
 
 ![Security Orchestrator overview with threat posture, open findings by severity, devices to look at first, event ticker and intel feeds (lab copy, invented data)](https://raw.githubusercontent.com/logicencoder/security-orchestrator-overview/197d5c8b5357decb9c971a8f87e9a58ea75fdcdf/assets/security-orchestrator-overview.png)
@@ -61,6 +78,24 @@ A self-hosted, defensive vulnerability-management console for my own network and
 | Supporting technologies | Nmap and other Kali tools; JavaScript single-page console with Server-Sent Events |
 
 [Overview](https://github.com/logicencoder/security-orchestrator-overview)
+
+### System Monitor App
+
+![System Monitor App terminal dashboard with nine tabs, status line, CPU and RAM, processes, alerts, network, disks, services, GPU and temperatures](https://raw.githubusercontent.com/logicencoder/system-monitor-app-overview/123d9b355d967381c337f34de4d03c127502358e/assets/system-monitor-app-desktop.png)
+
+I did not want seven terminals open just to watch the hardware. I wanted to work more efficiently, so I put everything in one place.
+
+A single terminal program (Textual and psutil) with a one-line status bar, nine tabs and panels for CPU with per-core load, memory and swap, processes, network rates and connections, every mounted disk with its I/O, systemd services, an NVIDIA GPU, temperature sensors and alerts from configurable thresholds. Slow sources are read in a background thread, so the screen never freezes, and a Settings window turns panels on or off and moves them between the two columns while the program runs.
+
+| Layer | Technologies |
+|---|---|
+| Application | Python |
+| Interface | Textual, Rich |
+| System data | psutil |
+| Configuration | YAML |
+| Packaging | Nuitka one-file build for Linux x86_64 |
+
+[Overview](https://github.com/logicencoder/system-monitor-app-overview)
 
 ### LE Pulse
 
@@ -209,23 +244,6 @@ You see which of 14 services are likely blocked inside Russia, what 13 providers
 | Public page | WordPress plugin in PHP; JavaScript; HTML; CSS; SVG |
 
 [Overview](https://github.com/logicencoder/russian-dc-observatory-monitor-overview) · [Live](https://logicencoder.com/russian-dc-observatory/)
-
-### Military Flights Monitor
-
-![Military Flights Monitor live map over Europe with military aircraft, flight paths and the contacts list](https://raw.githubusercontent.com/logicencoder/military-flights-monitor-bridge-overview/1aa46ce1f760a32cd968152667fe8ed5916d67ec/assets/military-flights-monitor-live-map-europe-dark.png)
-
-Public ADS-B observations of military aircraft on a live map with four basemaps and replay, a searchable board, and views for activity, regions, missions, signal, intel and history.
-
-A Python worker keeps a 14-day sighting log and feeds the page. The page has a live map with trails and a density layer, a contact card with a 1 to 10 interest score and its reasons, a board that sorts, filters and exports to CSV, 48-hour activity charts and an intel view with special missions, close pairs and new airframes. It is placed with one shortcode.
-
-| Layer | Technologies |
-|---|---|
-| Type | WordPress plugin |
-| Worker | Python, SQLite sighting log, ClickHouse archive |
-| Plugin | PHP and WordPress, shortcode |
-| Interface | JavaScript, MapLibre GL JS, SVG charts |
-
-[Overview](https://github.com/logicencoder/military-flights-monitor-bridge-overview) · [Live](https://logicencoder.com/military-flight-tracker/)
 
 ### CVE Exploit Tracker
 
@@ -439,24 +457,6 @@ The Overview shows every hostname the tunnel serves with a live check, HTTP code
 | Supporting technologies | HTML, CSS, JavaScript; Cloudflare API; WebSockets |
 
 [Overview](https://github.com/logicencoder/cfms-overview)
-
-### System Monitor App
-
-![System Monitor App terminal dashboard with nine tabs, status line, CPU and RAM, processes, alerts, network, disks, services, GPU and temperatures](https://raw.githubusercontent.com/logicencoder/system-monitor-app-overview/123d9b355d967381c337f34de4d03c127502358e/assets/system-monitor-app-desktop.png)
-
-I did not want seven terminals open just to watch the hardware. I wanted to work more efficiently, so I put everything in one place.
-
-A single terminal program (Textual and psutil) with a one-line status bar, nine tabs and panels for CPU with per-core load, memory and swap, processes, network rates and connections, every mounted disk with its I/O, systemd services, an NVIDIA GPU, temperature sensors and alerts from configurable thresholds. Slow sources are read in a background thread, so the screen never freezes, and a Settings window turns panels on or off and moves them between the two columns while the program runs.
-
-| Layer | Technologies |
-|---|---|
-| Application | Python |
-| Interface | Textual, Rich |
-| System data | psutil |
-| Configuration | YAML |
-| Packaging | Nuitka one-file build for Linux x86_64 |
-
-[Overview](https://github.com/logicencoder/system-monitor-app-overview)
 
 ## Smaller projects
 

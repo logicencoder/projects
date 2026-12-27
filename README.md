@@ -12,7 +12,7 @@ The technology listed with each project is not a limit; I use whatever a project
 
 ### Universal Service Manager
 
-![Universal Service Manager services as cards with CPU and memory curves, ports, restarts and controls (lab copy, invented data)](https://raw.githubusercontent.com/logicencoder/universal-service-manager-overview/4a31c4c575ff31baa793f74fb4f907ce419fb8a6/assets/universal-service-manager-services.png)
+![Universal Service Manager services as cards with CPU and memory curves, ports, restarts and controls (lab copy, invented data)](https://raw.githubusercontent.com/logicencoder/universal-service-manager-overview/05d159c09401c2d63f146aebadcc48692f16a10b/assets/universal-service-manager-services.png)
 
 Running a growing set of applications meant a terminal for each of them, separate tools for logs, Docker and systemd, and an SSH session for every small change. I wanted to work efficiently with everything in one place and found nothing that fitted my requirements, so I built my own. It saves the time I used to lose switching between tools, and it is the control point for most of what I run.
 
@@ -51,16 +51,16 @@ Everything happens inside Telegram: the buyer browses applications with images, 
 
 ### Military Flights Monitor
 
-![Military Flights Monitor live map over Europe with military aircraft, flight paths and the contacts list](https://raw.githubusercontent.com/logicencoder/military-flights-monitor-bridge-overview/1aa46ce1f760a32cd968152667fe8ed5916d67ec/assets/military-flights-monitor-live-map-europe-dark.png)
+![Military Flights Monitor live map over Europe with military aircraft, flight paths and the contacts list](https://raw.githubusercontent.com/logicencoder/military-flights-monitor-bridge-overview/a352ae984bc3a1514c520bc2e9ea665a76ba5b60/assets/military-flights-monitor-live-map-europe-dark.png)
 
 Public ADS-B observations of military aircraft on a live map with four basemaps and replay, a searchable board, and views for activity, regions, missions, signal, intel and history.
 
-A Python worker keeps a 14-day sighting log and feeds the page. The page has a live map with trails and a density layer, a contact card with a 1 to 10 interest score and its reasons, a board that sorts, filters and exports to CSV, 48-hour activity charts and an intel view with special missions, close pairs and new airframes. It is placed with one shortcode.
+The page has a live map with trails and a density layer, a contact card with a 1 to 10 interest score and its reasons, a board that sorts, filters and exports to CSV, 48-hour activity charts and an intel view with special missions, close pairs and new airframes. It is placed with one shortcode.
 
 | Layer | Technologies |
 |---|---|
 | Type | WordPress plugin |
-| Worker | Python, SQLite sighting log, ClickHouse archive |
+| Worker | Python, SQLite, ClickHouse |
 | Plugin | PHP and WordPress, shortcode |
 | Interface | JavaScript, MapLibre GL JS, SVG charts |
 
@@ -68,7 +68,7 @@ A Python worker keeps a 14-day sighting log and feeds the page. The page has a l
 
 ### Security Orchestrator
 
-![Security Orchestrator overview with threat posture, open findings by severity, devices to look at first, event ticker and intel feeds (lab copy, invented data)](https://raw.githubusercontent.com/logicencoder/security-orchestrator-overview/197d5c8b5357decb9c971a8f87e9a58ea75fdcdf/assets/security-orchestrator-overview.png)
+![Security Orchestrator overview with threat posture, open findings by severity, devices to look at first, event ticker and intel feeds (lab copy, invented data)](https://raw.githubusercontent.com/logicencoder/security-orchestrator-overview/5fa00a14a3b2a171d045c14f43a32755a8157b74/assets/security-orchestrator-overview.png)
 
 A self-hosted, defensive vulnerability-management console for my own network and websites. It finds the devices on the networks it is allowed to scan, lists their services and installed packages, matches them against a local copy of public vulnerability databases (NVD, CISA KEV, EPSS, OSV, Exploit-DB, Ubuntu and Debian trackers), and helps to fix what it finds. It checks my websites too. It runs around the clock on my own server; the screenshots come from a lab copy with invented data, because the real data is private; the earlier Red-Team Lite project was merged into it.
 
@@ -81,11 +81,11 @@ A self-hosted, defensive vulnerability-management console for my own network and
 
 ### System Monitor App
 
-![System Monitor App terminal dashboard with nine tabs, status line, CPU and RAM, processes, alerts, network, disks, services, GPU and temperatures](https://raw.githubusercontent.com/logicencoder/system-monitor-app-overview/123d9b355d967381c337f34de4d03c127502358e/assets/system-monitor-app-desktop.png)
+![System Monitor App terminal dashboard with nine tabs, status line, CPU and RAM, processes, alerts, network, disks, services, GPU and temperatures](https://raw.githubusercontent.com/logicencoder/system-monitor-app-overview/10a382b3a660fd9bc632128c83079f617ce5d086/assets/system-monitor-app-desktop.png)
 
 I did not want seven terminals open just to watch the hardware. I wanted to work more efficiently, so I put everything in one place.
 
-A single terminal program (Textual and psutil) with a one-line status bar, nine tabs and panels for CPU with per-core load, memory and swap, processes, network rates and connections, every mounted disk with its I/O, systemd services, an NVIDIA GPU, temperature sensors and alerts from configurable thresholds. Slow sources are read in a background thread, so the screen never freezes, and a Settings window turns panels on or off and moves them between the two columns while the program runs.
+A single terminal program (Textual and psutil) with a one-line status bar, nine tabs and panels for CPU with per-core load, memory and swap, processes, network rates and connections, every mounted disk with its I/O, systemd services, an NVIDIA GPU, temperature sensors and alerts from configurable thresholds. The screen never freezes, and a Settings window turns panels on or off and moves them between the two columns while the program runs.
 
 | Layer | Technologies |
 |---|---|
@@ -99,7 +99,7 @@ A single terminal program (Textual and psutil) with a one-line status bar, nine 
 
 ### LE Pulse
 
-![LE Pulse console, Overview screen: summary tiles above 52 monitors, next to open incidents, response times and recent alerts (lab copy, invented data)](https://raw.githubusercontent.com/logicencoder/le-pulse-overview/629bcb863ee6c0361c27f3a9258670c5bfcbc465/assets/le-pulse-overview.png)
+![LE Pulse console, Overview screen: summary tiles above 52 monitors, next to open incidents, response times and recent alerts (lab copy, invented data)](https://raw.githubusercontent.com/logicencoder/le-pulse-overview/8c2e2fcbd42566762ceece2aac8940d5d9603b5a/assets/le-pulse-overview.png)
 
 My own monitoring system: one tool that answers both "is it down" and "why" for my services and a handful of hosts. It runs around the clock on my own server; the screenshots come from a lab copy with invented data, because the real data is private.
 
@@ -115,7 +115,7 @@ It checks websites, ports, DNS names, certificates, domains, mail servers, datab
 
 ### Ethereum Gas Tracker
 
-![Ethereum Gas Tracker live app with gas price history, network statistics, fee calculator and hourly heatmap](https://raw.githubusercontent.com/logicencoder/ethereum-gas-tracker-plugin-overview/9b637eb69a1b67fdbffec0ee03a9a184337fd723/assets/ethereum-gas-tracker-desktop.png)
+![Ethereum Gas Tracker live app with gas price history, network statistics, fee calculator and hourly heatmap](https://raw.githubusercontent.com/logicencoder/ethereum-gas-tracker-plugin-overview/1170aa8d83c248d720ab047b8ba56fc193114d36/assets/ethereum-gas-tracker-desktop.png)
 
 Other gas trackers did not have everything I wanted, so I built my own. It runs publicly on my site and was also a test bed for server-side rendering and search-engine optimisation.
 
@@ -131,25 +131,25 @@ Every new block becomes three send tiers (economical, standard and faster inclus
 
 ### LE HSCR
 
-![LE HSCR Bluetooth tab with 24 devices on the radar, heatmap, event log and device list (lab copy, invented data)](https://raw.githubusercontent.com/logicencoder/le-hscr-overview/30699ea879c54ab1abe417b98d45b76972a94e53/assets/le-hscr-bluetooth-desktop.png)
+![LE HSCR Bluetooth tab with 24 devices on the radar, heatmap, event log and device list (lab copy, invented data)](https://raw.githubusercontent.com/logicencoder/le-hscr-overview/b02b744f54ba6b88fa670e1c00151ef15da4b771/assets/le-hscr-bluetooth-desktop.png)
 
 This one started from curiosity: I wanted to know what is around me. It is a single browser console for Bluetooth, Wi-Fi, satellite reception and USB, meant for authorised radio research on equipment and networks I own or may test.
 
-It shows what the connected adapters and the tuner can see, keeps the history of what was seen and merges the logs of all radios into one stream. Bluetooth LE scans actively or passively and parses iBeacon and Eddystone advertisements; Wi-Fi scans in managed or monitor mode with a spectrum trace and waterfall; Wi-Fi capture saves handshakes as .pcap and hc22000 for my own networks; the satellite tuner scans transponders into a channel list, plays and records channels and analyses the transport stream; the USB view shows the device tree and can rescan or reset the host controllers when an adapter disappears. It runs in a Docker container with the adapters passed through, on my own network. The app is real and runs with real adapters; the screenshot comes from a lab run with invented devices, because what my radios really hear is private.
+It shows what the connected adapters and the tuner can see, keeps the history of what was seen and merges the logs of all radios into one stream. Bluetooth LE scans actively or passively and parses iBeacon and Eddystone advertisements; Wi-Fi scans in managed or monitor mode with a spectrum trace and waterfall; Wi-Fi capture saves handshakes as .pcap and hc22000 for my own networks; the satellite tuner scans transponders into a channel list, plays and records channels and analyses the transport stream; the USB view shows the device tree and can rescan or reset the host controllers when an adapter disappears. The app is real and runs with real adapters; the screenshot comes from a lab run with invented devices, because what my radios really hear is private.
 
 | Layer | Technologies |
 |---|---|
-| Backend | Python with FastAPI, WebSocket and REST |
-| Interface | One HTML page with JavaScript, canvas charts and draggable panels |
-| Data | DuckDB session store |
+| Backend | Python, FastAPI, WebSocket |
+| Interface | JavaScript, canvas charts |
+| Data | DuckDB |
 | Radios | Bluetooth LE adapter, Wi-Fi adapter in managed or monitor mode, DVB-S tuner or SAT>IP |
-| Packaging | Docker image based on Kali Linux, or a direct install on Ubuntu |
+| Packaging | Docker, Kali Linux or Ubuntu |
 
 [Overview](https://github.com/logicencoder/le-hscr-overview)
 
 ### Le Sound Normalizer
 
-![Le Sound Normalizer in three looks side by side: cyan dark, green dark and cyan light, with meters, compressor, oscilloscope, spectrum and 17-band equalizer](https://raw.githubusercontent.com/logicencoder/le-sound-normalizer-overview/187a54bb540903bf3030576355e1a4c6af7d1516/assets/le-sound-normalizer-three-themes.png)
+![Le Sound Normalizer in three looks side by side: cyan dark, green dark and cyan light, with meters, compressor, oscilloscope, spectrum and 17-band equalizer](https://raw.githubusercontent.com/logicencoder/le-sound-normalizer-overview/fa6a08fbc420db5ead4943959f7c97361260b9d1/assets/le-sound-normalizer-three-themes.png)
 
 Watching films, the jump from quiet dialogue to a loud action scene meant reaching for the volume again and again, which is annoying. I built a normalizer for that. It was also my test of building, compiling and packaging an application for Windows, because most of what I write targets Linux.
 
@@ -157,35 +157,33 @@ You choose a loudness ceiling and how firmly loud material is pulled toward quie
 
 | Layer | Technologies |
 |---|---|
-| Controller | C#, Windows Forms, .NET Framework 4.8, x64 |
-| Audio component | C++ Windows audio processing object (APO) loaded by the Windows shared-mode audio engine |
-| Compatibility engine | WASAPI capture and playback with NAudio (MIT licence) and an existing VB-CABLE installation |
-| DSP | 32-bit floating-point processing for 1 to 8 channels, sample-peak limiter, compression, tone and graphic equalizer |
-| Controller to component link | Shared settings block with revision and sequence ownership, bounded telemetry ring |
-| Packaging | Single setup executable with controller, audio component and runtime files |
-| Verification | Native processing scenario suite, controller and UI checks, installer checks |
+| Controller | C#, Windows Forms, .NET Framework 4.8 |
+| Audio component | C++, Windows audio processing object (APO) |
+| Audio libraries | WASAPI, NAudio |
+| Sound processing | Limiter, compressor, tone and graphic equalizer, 1 to 8 channels |
+| Packaging | One setup program |
 
 [Overview](https://github.com/logicencoder/le-sound-normalizer-overview)
 
 ### LE Failover Monitor
 
-![LE Failover Monitor Stats: uptime strip of every worker, response times, machine load and the list of changes (lab copy, invented data)](https://raw.githubusercontent.com/logicencoder/le-failover-monitor-overview/d4be693a0e1cbc6a23a0bb702f132285e5141a25/assets/le-failover-monitor-stats.png)
+![LE Failover Monitor Stats: uptime strip of every worker, response times, machine load and the list of changes (lab copy, invented data)](https://raw.githubusercontent.com/logicencoder/le-failover-monitor-overview/076e473e864c4898681fa58765aea6aee5025142/assets/le-failover-monitor-stats.png)
 
 I run the same applications on two machines, a main one and a backup, and this page tells me whether the backup would really take over. It runs around the clock on my own servers; the screenshots come from a lab copy with invented data, because the real data is private.
 
-For every pair of workers it shows whether the backup runs, how old its data is and whether it is carrying the application right now. It lists every change and keeps uptime, takeovers and response times for the last 7 days. The page is read-only: nothing on either machine can be started or stopped from it.
+For every pair of workers it shows whether the backup runs, how old its data is and whether it is carrying the application right now. It lists every change and keeps uptime, takeovers and response times for the last 7 days.
 
 | Layer | Technologies |
 |---|---|
 | Type | Monitoring server with a web page |
-| Application | Python, standard library only |
+| Application | Python |
 | Supporting technologies | SQLite; HTML, CSS, JavaScript, SVG |
 
 [Overview](https://github.com/logicencoder/le-failover-monitor-overview)
 
 ### Le DVBS Viewer
 
-![Le DVBS Viewer playing a TV channel: channel list of 59 stations with satellite and frequency, live picture, infobar with now and next programme, transponder, signal bars and stream badges, timeshift slider and info bar (lab copy, invented data)](https://raw.githubusercontent.com/logicencoder/le-dvbs-viewer-overview/70e3507f4d88998d68e3a3d18eb13b5cb2e11fc6/assets/le-dvbs-viewer-player.png)
+![Le DVBS Viewer playing a TV channel: channel list of 59 stations with satellite and frequency, live picture, infobar with now and next programme, transponder, signal bars and stream badges, timeshift slider and info bar (lab copy, invented data)](https://raw.githubusercontent.com/logicencoder/le-dvbs-viewer-overview/a2a269fac8512fef2a6b8408aa65cdefc390e3f2/assets/le-dvbs-viewer-player.png)
 
 One of the projects I wanted to do for a long time. I found nothing like it for Linux, so I made it myself.
 
@@ -194,20 +192,20 @@ It is a desktop program for satellite TV and radio over DVB-S and DVB-S2, from a
 | Layer | Technologies |
 |---|---|
 | Application | Rust, GTK 4 |
-| Playback | GStreamer, NVIDIA hardware decoding with a processor fallback |
-| Tuner access | Linux DVB API v5, SAT>IP client over RTSP |
-| Stream parsing | Own MPEG-TS, PSI/SI, teletext and DVB subtitle decoders |
+| Playback | GStreamer, NVIDIA NVDEC |
+| Tuner access | Linux DVB API, SAT>IP |
+| Standards | MPEG-TS, DVB service information, teletext, DVB subtitles |
 | Platform | Linux |
 
 [Overview](https://github.com/logicencoder/le-dvbs-viewer-overview)
 
 ### WP Visitor Stats
 
-![WP Visitor Stats dashboard in the dark admin theme with visit KPIs, visitor trends, new vs returning, traffic sources, top pages and a heat map of hours (lab copy, invented data)](https://raw.githubusercontent.com/logicencoder/wp-visitor-stats-plugin-overview/21c396d70dc93ae83624a8fd4e5b60e2efa42c71/assets/wp-visitor-stats-dashboard-desktop.png)
+![WP Visitor Stats dashboard in the dark admin theme with visit KPIs, visitor trends, new vs returning, traffic sources, top pages and a heat map of hours (lab copy, invented data)](https://raw.githubusercontent.com/logicencoder/wp-visitor-stats-plugin-overview/0a6e8457c90697f4412023ee8490aa99802e64ea/assets/wp-visitor-stats-dashboard-desktop.png)
 
 The existing website-analytics solutions did not suit me, so I built my own the way I want to look at my site. It has things that are usually paid features elsewhere, and some that I wanted on top of that. It runs in production on logicencoder.com; the screenshot comes from a lab copy with invented data, because the real statistics are private.
 
-Inside WordPress it shows how visitors reach the site and what they use: an overview of traffic, content reports, geographic and technology reports, campaigns, custom events, interaction heatmaps, live visitors, AI crawler and AI referral reports, a URL shortener, bot activity and ban management. Retention (180 days by default), excluded addresses and tracking options are configurable.
+Inside WordPress it shows how visitors reach the site and what they use: an overview of traffic, content reports, geographic and technology reports, campaigns, custom events, interaction heatmaps, live visitors, AI crawler and AI referral reports, a URL shortener, bot activity and ban management. How long the data stay and what is counted is up to you.
 
 | Layer | Technologies |
 |---|---|
@@ -232,7 +230,7 @@ I was trying out how to build a wrapper around publicly available data, and this
 
 ### Russian DC Observatory
 
-![Russian DC Observatory overview of blocked services inside Russia with provider and test data](https://raw.githubusercontent.com/logicencoder/russian-dc-observatory-monitor-overview/0e8367e91213e12de6f2de3a123d9287b7610892/assets/russian-dc-observatory-desktop.png)
+![Russian DC Observatory overview of blocked services inside Russia with provider and test data](https://raw.githubusercontent.com/logicencoder/russian-dc-observatory-monitor-overview/42566b627adad5540441087ad3c04cb2b2312bde/assets/russian-dc-observatory-desktop.png)
 
 Is a service in Russia down, is it blocked, or is somebody only complaining? This is a research workspace for comparing what is known about it. The sources stay visible and a missing observation is never treated as proof of an outage.
 
@@ -247,22 +245,21 @@ You see which of 14 services are likely blocked inside Russia, what 13 providers
 
 ### CVE Exploit Tracker
 
-![CVE Exploit Tracker overview: KEV catalogue counters, the vulnerabilities to patch first, overdue KEV deadlines and KEV additions per week](https://raw.githubusercontent.com/logicencoder/cve-exploit-tracker-overview/ae6a35414e3046cc179ea3a15c6d4f3b53662116/assets/cve-exploit-tracker-desktop.png)
+![CVE Exploit Tracker overview: KEV catalogue counters, the vulnerabilities to patch first, overdue KEV deadlines and KEV additions per week](https://raw.githubusercontent.com/logicencoder/cve-exploit-tracker-overview/2c826e10cadb294b36516afbc4ffa23cddccd911/assets/cve-exploit-tracker-desktop.png)
 
 Exploited vulnerabilities from public records (the CISA KEV catalogue and recent NVD publications) in a searchable digest, with the vulnerabilities to patch first and overdue KEV deadlines.
 
 | Layer | Technologies |
 |---|---|
 | Type | WordPress plugin |
-| Collection | Python worker that downloads the CISA KEV catalogue and recent NVD publications every six hours |
-| Relevance filter | Keyword list for common server and developer stacks (operating systems, web servers, PHP and WordPress, Python, Node, Java, containers, databases,… |
-| History and de-duplication | SQLite log of what was already published |
+| Data | CISA KEV catalogue, NVD, FIRST EPSS |
+| Worker | Python, SQLite |
 
 [Overview](https://github.com/logicencoder/cve-exploit-tracker-overview) · [Live](https://logicencoder.com/cve-exploit-tracker/)
 
 ### Celestial Lab
 
-![Celestial Lab space overview with the station model, world map, instruments and space data panels](https://raw.githubusercontent.com/logicencoder/celestial-lab-plugin-overview/d5456ebd9dd9e5c952ec256e78f9cd4904c7f248/assets/celestial-lab-desktop.jpg)
+![Celestial Lab space overview with the station model, world map, instruments and space data panels](https://raw.githubusercontent.com/logicencoder/celestial-lab-plugin-overview/2dc3a220ca5bd622a0ddeae571e97b7bd883f95f/assets/celestial-lab-desktop.jpg)
 
 Mostly a fun project: I am an astronomy fan, and I wanted one place where I can look at space instead of many separate archives.
 
@@ -294,25 +291,25 @@ It is one web application with separate workspaces: Studio (transcribe, edit lin
 
 ### Logic Encoder Work Brain
 
-![Logic Encoder Work Brain 3D knowledge graph with notes, sources and connections](https://raw.githubusercontent.com/logicencoder/second-brain-overview/734d9d19764d47030948f74b6f15b2f50df7b25b/assets/work-brain-3d-desktop.png)
+![Logic Encoder Work Brain 3D knowledge graph with notes, sources and connections](https://raw.githubusercontent.com/logicencoder/second-brain-overview/7170531367ce793cfdf3414590497d7927f592e3/assets/work-brain-3d-desktop.png)
 
 My work is spread over dozens of projects, notes and decisions. Based on Andrej Karpathy's idea of an LLM-maintained wiki and the 3D brain application from Nate Herk's AIS-OS, I built a personal knowledge system so that I can work more efficiently. It really does improve my work; I have checked that myself.
 
-Notes become points of an explorable 3D graph, coloured by kind (work knowledge, projects, skills, source documents, drafts) with the links between them as lines. Source documents stay unchanged, and the assistant writes synthesis pages that cite them, record contradictions and keep a dated history. When I ask something, the workspace gathers the matching passages into a packet that I review before anything leaves my machine, so the AI answers from checked facts. Reusable working methods are kept as skills, and a control panel shows the health of the wiki and of the services behind it. It runs on my own server every day; the workspace screenshots in the overview come from a lab copy with invented data, because my notes are private.
+Notes become points of an explorable 3D graph, coloured by kind (work knowledge, projects, skills, source documents, drafts) with the links between them as lines. Source documents stay unchanged, and the assistant writes synthesis pages that cite them, record contradictions and keep a dated history. When I ask something, the AI answers from my own checked notes. Reusable working methods are kept as skills, and a control panel shows the health of the wiki and of the services behind it. It runs on my own server every day; the workspace screenshots in the overview come from a lab copy with invented data, because my notes are private.
 
 | Layer | Technologies |
 |---|---|
-| Knowledge store | Markdown wiki and immutable source files tracked in Git |
-| Tooling | Python command-line tools for validation, search, ingestion and audits |
-| 3D graph | Node.js server with a prebuilt WebGL renderer |
-| Workspace | A Python web workspace for search, review and model questions |
+| Knowledge store | Markdown, Git |
+| Tooling | Python |
+| 3D graph | Node.js, WebGL |
+| Workspace | Python, JavaScript |
 | Model access | OpenRouter, OpenAI and Anthropic APIs |
 
 [Overview](https://github.com/logicencoder/second-brain-overview)
 
 ### Rocinante
 
-![Rocinante, Nav and Tactical: sensor grid with 18 contacts, encounter forecast, 3D solar system map, contact list, velocity, acceleration and drive histories, sensor array and system log](https://raw.githubusercontent.com/logicencoder/roci-command-center-overview/c101792e6615aa2a554bf2aebcadaed080c8a485/assets/rocinante-desktop.png)
+![Rocinante, Nav and Tactical: sensor grid with 18 contacts, encounter forecast, 3D solar system map, contact list, velocity, acceleration and drive histories, sensor array and system log](https://raw.githubusercontent.com/logicencoder/roci-command-center-overview/beb51a543d7961e32911de7eb11f001361b30d76/assets/rocinante-desktop.png)
 
 A fictional ship command deck that I built to show a visual style I can deploy to other applications: dense, instrument-like panels, 3D scenes and live-moving data.
 
@@ -321,15 +318,14 @@ You can operate it: a command deck for a fictional light frigate with three sect
 | Layer | Technologies |
 |---|---|
 | Interface | React 18, JavaScript, HTML and CSS with Tailwind utility classes |
-| 3D and charts | Three.js for the solar system, hull and power scenes; canvas history plots; SVG antenna and signal field; Recharts for the sensor radar |
-| Simulation | A local step simulation that eases velocity, fuel, drive temperature, shield strength, power shares and signal interference toward the scenario targets |
-| Build | Vite, served as a WordPress page |
+| 3D and charts | Three.js, canvas, SVG, Recharts |
+| Build | Vite, WordPress |
 
 [Overview](https://github.com/logicencoder/roci-command-center-overview) · [Live](https://logicencoder.com/rocinante/)
 
 ### Air Quality Slovakia
 
-![Air Quality Slovakia map with the terrain of Slovakia and the stations coloured by class](https://raw.githubusercontent.com/logicencoder/air-quality-slovakia-bridge-overview/e4fb8d5562ccd88275e4b12e0b34f90b7f3acf18/assets/air-quality-slovakia-terrain-map-desktop.png)
+![Air Quality Slovakia map with the terrain of Slovakia and the stations coloured by class](https://raw.githubusercontent.com/logicencoder/air-quality-slovakia-bridge-overview/b1c7b147b6bc037861b79f9467f18194ac18279f/assets/air-quality-slovakia-terrain-map-desktop.png)
 
 The second of my two wrappers around publicly available data: the air in Slovakia from the national monitoring network, with the source and the age of each number visible.
 
@@ -338,22 +334,22 @@ In eight views you see where the air is clean, where it is not and how that chan
 | Layer | Technologies |
 |---|---|
 | Type | WordPress plugin |
-| Data collection | Python worker that polls the public SHMU data once an hour, plus the CAMS model forecast (Open-Meteo) and Sensor.Community citizen sensors |
-| History | SQLite with one reading per station and hour, source revisions merged into the existing record |
-| Delivery | WordPress plugin written in PHP |
-| Interface | JavaScript single-page board with eight views, Slovak and English |
-| Map | SVG outline of Slovakia with region borders (Natural Earth) and an optional terrain layer |
-| Charts | Lightweight in-house chart script |
+| Data | SHMU public data, CAMS model forecast (Open-Meteo), Sensor.Community citizen sensors |
+| Worker | Python, SQLite |
+| Delivery | WordPress plugin in PHP |
+| Interface | JavaScript, Slovak and English |
+| Map | SVG, Natural Earth, AWS Terrain Tiles |
+| Charts | JavaScript, SVG |
 
 [Overview](https://github.com/logicencoder/air-quality-slovakia-bridge-overview) · [Live](https://logicencoder.com/air-quality-slovakia/)
 
 ### MEXC Live Trading Stats
 
-![MEXC Live Trading Stats, Overview of BTC/USDT: last price, change, volume, trades, net flow and bot score, price range and volume split](https://raw.githubusercontent.com/logicencoder/mexc-live-stats-plugin-overview/62990e9532cd85e3222e68c90db655bd89919326/assets/mexc-live-stats-pair-overview.png)
+![MEXC Live Trading Stats, Overview of BTC/USDT: last price, change, volume, trades, net flow and bot score, price range and volume split](https://raw.githubusercontent.com/logicencoder/mexc-live-stats-plugin-overview/5c1b0c532421170ae0c9f774e9710ef67e06f6cb/assets/mexc-live-stats-pair-overview.png)
 
 A test of optimisation: processing a lot of real-time data, aggregating it and drawing it for many visitors at once without wasting resources. There is also an app of the same kind for the Gate exchange: [Gate Live Stats](https://logicencoder.com/gate-app/).
 
-A visitor picks one of about 1,100 MEXC USDT spot pairs and sees its price, 24-hour statistics, buy and sell order flow, trade sizes, liquidity (spread and the cost of a $10K or $100K market buy), a bot-activity score, the usual day by hour, how MEXC prices compare with Gate, and a live tape of trades with TXT, CSV and JSON export. Market-wide views list unusual volume against the last 7 days and the share of pairs that saw more buying than selling. Trades arrive over a WebSocket in MessagePack frames; each pair also has a server-rendered page with structured data, so search engines can read it without JavaScript.
+A visitor picks one of about 1,100 MEXC USDT spot pairs and sees its price, 24-hour statistics, buy and sell order flow, trade sizes, liquidity (spread and the cost of a $10K or $100K market buy), a bot-activity score, the usual day by hour, how MEXC prices compare with Gate, and a live tape of trades with TXT, CSV and JSON export. Market-wide views list unusual volume against the last 7 days and the share of pairs that saw more buying than selling. Trades arrive live, and each pair has a page of its own that search engines can read too.
 
 | Layer | Technologies |
 |---|---|
@@ -428,15 +424,15 @@ The repository ships one out-of-tree kernel module, the stb0899 driver patched f
 
 ### LE SEO
 
-![LE SEO console overview with counters, pages to look at first, findings by type and data freshness (lab copy, invented data)](https://raw.githubusercontent.com/logicencoder/le-seo-plugin-overview/f8031d2eefedfa9b7f8dcf072ecfbc293fa1d043/assets/le-seo-overview.png)
+![LE SEO console overview with counters, pages to look at first, findings by type and data freshness (lab copy, invented data)](https://raw.githubusercontent.com/logicencoder/le-seo-plugin-overview/84644d04748520dbe2cf6054924f4e1da17dd9d8/assets/le-seo-overview.png)
 
 My SEO testing stuff, on my own site. It is a WordPress plugin written to replace Rank Math: titles and descriptions, robots and canonical tags, Open Graph and JSON-LD, redirects, a 404 monitor, XML sitemaps and `llms.txt`, with a console that shows what search engines and AI assistants actually see. It runs on logicencoder.com; the screenshots come from a lab copy with invented data, because the real data is private.
 
-The console has thirteen views. Besides fixing titles, descriptions and redirects page by page, it shows Google Search Console and Bing numbers with pages and queries losing traffic, visits from AI assistants, content weak spots such as orphan pages and images without alt text, and a scheduled check of every page; Python workers collect the outside data and push it to the plugin.
+The console has thirteen views. Besides fixing titles, descriptions and redirects page by page, it shows Google Search Console and Bing numbers with pages and queries losing traffic, visits from AI assistants, content weak spots such as orphan pages and images without alt text, and a scheduled check of every page.
 
 | Layer | Technologies |
 |---|---|
-| Type | WordPress plugin with Python workers |
+| Type | WordPress plugin |
 | Application | PHP, WordPress; Python |
 | Supporting technologies | JavaScript, CSS; Google Search Console and Bing Webmaster APIs; JSON-LD, IndexNow |
 
@@ -444,7 +440,7 @@ The console has thirteen views. Besides fixing titles, descriptions and redirect
 
 ### CFMS
 
-![CFMS Overview: tunnel status above the hostname table with live state, HTTP code, connections, requests and errors (lab copy, invented data)](https://raw.githubusercontent.com/logicencoder/cfms-overview/91787f926f84b557da2f15f489718bb0b4cefd54/assets/cfms-desktop.png)
+![CFMS Overview: tunnel status above the hostname table with live state, HTTP code, connections, requests and errors (lab copy, invented data)](https://raw.githubusercontent.com/logicencoder/cfms-overview/34430d23846f57e0a5c7a7ae88c2fa95ebc5271a/assets/cfms-desktop.png)
 
 My connector to Cloudflare, so that I don't have to set things up by hand. For example, I do my tunnels through it automatically. It is one dashboard for the tunnel that publishes my services and for the zone around it, and it runs around the clock on my own server; the screenshots come from a lab copy with invented data, because the real data is private.
 

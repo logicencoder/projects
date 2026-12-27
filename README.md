@@ -1,6 +1,6 @@
 # Logic Encoder — Projects
 
-I am a hobbyist coder and software architect, curious how things work under the surface. This page collects what I have built: applications, WordPress plugins and a theme, dashboards, tools, experiments and engineering notes. They are in very different stages. The public ones are listed at https://logicencoder.com/applications/; others are tools I use myself, test projects to learn a technology, prototypes or unfinished work. The order is rough: the bigger and more interesting projects first, smaller pieces and unfinished work at the end.
+I am a hobbyist coder and software architect, curious how things work under the surface. This page collects what I have built: applications, WordPress plugins and a theme, dashboards, tools, experiments and engineering notes. They are in very different stages. The public ones are listed at https://logicencoder.com/applications/; others are tools I use myself, test projects to learn a technology, prototypes or unfinished work. The order is rough: the bigger and more interesting projects first, links to the smaller ones at the end.
 
 A lot of what I build exists because the tool I needed did not exist or did not fit the way I work, so I made it. I like to build something working from nothing, watch it handle real data and improve it from what I see. Much of it is data-intensive and real-time: ingesting live feeds, normalising, aggregating, caching and presenting them so that they are useful.
 
@@ -406,21 +406,6 @@ It compares the price of a token on MEXC and Gate with its price in Uniswap pool
 
 [Overview](https://github.com/logicencoder/cex-dex-arb-overview)
 
-### Ethereum Chain Swap Monitor
-
-![Ethereum Chain Swap Monitor with live swap alerts and saved quote tables](https://raw.githubusercontent.com/logicencoder/eth-chain-swaps-monitor-overview/d80cd5e26372a72edaf3ba752eb59a71bd98446e/assets/ethereum-chain-swap-monitor-desktop.png)
-
-Another data-heavy build: following swaps on Ethereum as they happen means processing a large amount of data reliably in real time.
-
-A Python process reads new Ethereum blocks and logs from a node, recognises swaps in 1,475 known pools (Uniswap V2 and V3, SushiSwap, ShibaSwap, DODO) and values them in dollars. The public page shows a live feed of the latest 60 swaps with expandable detail, saved buy and sell quote tables per pool, volume, buy and sell, top tokens, the biggest swaps and the 20 most active addresses with address search. Panels fold away and can be dragged into a new order, and a 3D Flow view draws the busiest routes.
-
-| Layer | Technologies |
-|---|---|
-| Scanner | Python, SQLite, FastAPI, push-only WebSocket |
-| Page | WordPress plugin (PHP), JavaScript, Chart.js, three.js |
-
-[Overview](https://github.com/logicencoder/eth-chain-swaps-monitor-overview) · [Live](https://logicencoder.com/ethereum-chain-swap-monitor/)
-
 ### System Monitor App
 
 ![System Monitor App terminal dashboard with nine tabs, status line, CPU and RAM, processes, alerts, network, disks, services, GPU and temperatures](https://raw.githubusercontent.com/logicencoder/system-monitor-app-overview/123d9b355d967381c337f34de4d03c127502358e/assets/system-monitor-app-desktop.png)
@@ -524,44 +509,6 @@ The console has thirteen views. Besides fixing titles, descriptions and redirect
 
 [Overview](https://github.com/logicencoder/le-seo-plugin-overview)
 
-### LE Settings
-
-![LE Settings status tab with site feature and Telegram alert toggles and site information (local test site)](https://raw.githubusercontent.com/logicencoder/le-settings-plugin-overview/cbefae3b267cb6d19f53974b5a73ff62f74f6356/assets/le-settings-status-desktop.png)
-
-A test bed for managing my own WordPress site from one console: protection and security features, and notifications to me when something happens.
-
-The console has eight tabs. Status shows every feature and alert as an ON or OFF switch; Telegram picks which security, content and system events reach me, and Telegram Log shows every delivery with local DB-IP geolocation; Protection covers brute-force lockouts that grow with repeated failures, IP whitelist and blacklist, a honeypot field, security headers, sessions, maintenance mode and update control; SEO & Bots and Redirects manage the homepage description, crawler allow rules in robots.txt and path redirects (or 410 Gone); the Security Log and a Debug tab show what happened.
-
-| Layer | Technologies |
-|---|---|
-| Type | WordPress plugin |
-| Application | PHP, WordPress |
-| Supporting technologies | HTML, CSS, JavaScript; Telegram Bot API; DB-IP Lite |
-
-[Overview](https://github.com/logicencoder/le-settings-plugin-overview)
-
-### Logic Encoder Enhanced Theme
-
-![Logic Encoder Enhanced Theme on the live home page in the dark scheme](https://raw.githubusercontent.com/logicencoder/logic-encoder-theme-overview/c5462f7ba73b40ce3c39319f07035c884daa83c3/assets/logic-encoder-theme-home-desktop.png)
-
-The WordPress theme behind logicencoder.com.
-
-A dark technical design with a homepage built from sections whose text, colours and fonts can all be changed in the WordPress Customizer instead of in template files: hero, approach, capabilities, applications, blog teaser, stack, about and call to action. An App Manager page maintains the application catalogue in place, templates cover sign-in, password reset, email verification and account pages, and shortcodes show content only to logged-in users, a role or a membership level.
-
-| Layer | Technologies |
-|---|---|
-| Type | WordPress theme |
-| Theme | PHP and WordPress template hierarchy with Customizer API settings |
-| Front end | HTML, CSS and JavaScript, with effects that can be switched off |
-| Administration | A custom application manager and custom list screens for pages and posts |
-| Verification | Playwright end-to-end tests |
-
-[Overview](https://github.com/logicencoder/logic-encoder-theme-overview) · [Live](https://logicencoder.com/)
-
-## Prototypes, skeletons and unfinished work
-
-These are skeletons, prototypes and work in progress. They are listed so it is clear what is unfinished; some of them run publicly, none is a finished product.
-
 ### LE Auto Record
 
 ![LE Auto Record setup screen on an OpenPLi receiver (lab render from the plugin's skin and defaults)](https://raw.githubusercontent.com/logicencoder/le-auto-record-overview/e887da84ab429895ee054186de739e7098ead197/assets/le-auto-record-setup.png)
@@ -576,28 +523,12 @@ A plugin for satellite and cable receivers running OpenPLi (Enigma2): every prog
 
 [Overview](https://github.com/logicencoder/le-auto-record-overview)
 
-### Logic Encoder Login System
+## Smaller projects
 
-![Logic Encoder Login System sign-in page with Sign in and Create account tabs next to the site's brand panel](https://raw.githubusercontent.com/logicencoder/logicencoder-login-system-plugin-overview/2ce17cad179e5d9900195839eb92b4d6570ba630/assets/logicencoder-login-system-desktop.png)
-
-The plugin behind the member accounts of logicencoder.com: its own pages for sign-in, registration, email verification and password reset, limits on login attempts, articles and downloads for members only, and a member list, email templates and an email log for the administrator.
-
-| Layer | Technologies |
-|---|---|
-| Type | WordPress plugin |
-| Application | PHP, WordPress |
-| Supporting technologies | HTML, CSS, JavaScript |
-
-[Overview](https://github.com/logicencoder/logicencoder-login-system-plugin-overview) · [Live](https://logicencoder.com/login/)
-
-### Application boilerplates
-
-Starting skeletons I reuse for new projects: chain monitors, FastAPI real-time services, operator web apps, product pairs, Telegram mini apps, terminal dashboards, service-manager services and WordPress plugins.
-
-| Layer | Technologies |
-|---|---|
-| Languages | Python, JavaScript, PHP |
-| Patterns | Chain monitors, FastAPI real-time services, operator web apps, product pairs, Telegram mini apps, terminal dashboards, service-manager services, WordPress plugins |
+- [Ethereum Chain Swap Monitor](https://github.com/logicencoder/eth-chain-swaps-monitor-overview)
+- [LE Settings](https://github.com/logicencoder/le-settings-plugin-overview)
+- [Logic Encoder Enhanced Theme](https://github.com/logicencoder/logic-encoder-theme-overview)
+- [Logic Encoder Login System](https://github.com/logicencoder/logicencoder-login-system-plugin-overview)
 
 ## In short
 

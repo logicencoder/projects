@@ -195,7 +195,7 @@ It is one web application with separate workspaces: Studio (transcribe, edit lin
 
 ### Le Sound Normalizer
 
-![Le Sound Normalizer in three looks side by side: cyan dark, green dark and cyan light, with meters, compressor, oscilloscope, spectrum and 17-band equalizer](https://raw.githubusercontent.com/logicencoder/le-sound-normalizer-overview/711f10114f0ed0f7efc5ee7ea4a2ce3a2d4d730e/assets/le-sound-normalizer-three-themes.png)
+![Le Sound Normalizer in three looks side by side: cyan dark, green dark and cyan light, with meters, compressor, oscilloscope, spectrum and 17-band equalizer](https://raw.githubusercontent.com/logicencoder/le-sound-normalizer-overview/e98b1085c7b79b886c5d3a5b737919b50368fe00/assets/le-sound-normalizer-three-themes.png)
 
 Watching films, the jump from quiet dialogue to a loud action scene meant reaching for the volume again and again, which is annoying. I built a normalizer for that. It was also my test of building, compiling and packaging an application for Windows, because most of what I write targets Linux.
 
@@ -264,7 +264,7 @@ It checks websites, ports, DNS names, certificates, domains, mail servers, datab
 
 ### LE Failover Monitor
 
-![LE Failover Monitor: seven channels between the main and the backup machine, what each pair of workers does together, traffic, repairs and processor load (lab copy, invented data)](https://raw.githubusercontent.com/logicencoder/le-failover-monitor-overview/19e7db09943c655eab95ff5635115111589c1b11/assets/le-failover-monitor-machines.png)
+![LE Failover Monitor: seven channels between the main and the backup machine, what each pair of workers does together, traffic, repairs and processor load (lab copy, invented data)](https://raw.githubusercontent.com/logicencoder/le-failover-monitor-overview/7f48c47c4ad1aa25de5c1b429854386c5dc9c82f/assets/le-failover-monitor-machines.png)
 
 I run the same applications on two machines, a main one and a backup, and this page tells me whether the backup would really take over. It runs around the clock on my own servers; the screenshots come from a lab copy with invented data, because the real data is private.
 
@@ -280,7 +280,7 @@ For every pair of workers it shows whether the backup runs, whether it works all
 
 ### TS Analyzer
 
-![TS Analyzer transponder scanner with scan progress and locked transponders with their channels (lab copy, invented data)](https://raw.githubusercontent.com/logicencoder/ts-analyzer-overview/2abe629335de01e656253fddf2fdca5ed5944c1d/assets/ts-analyzer-scanner-desktop.png)
+![TS Analyzer transponder scanner with scan progress and locked transponders with their channels (lab copy, invented data)](https://raw.githubusercontent.com/logicencoder/ts-analyzer-overview/66c412eea41f1bca99b63afecf7afc8b6212dd4c/assets/ts-analyzer-scanner-desktop.png)
 
 I am interested in satellite feeds and in analysing streams, not in watching television. I wanted an application for looking inside transport streams.
 
@@ -393,7 +393,7 @@ Inside WordPress it shows how visitors reach the site and what they use: an over
 
 ### CEX/DEX Arbitrage App
 
-![CEX/DEX Arbitrage App: load pools, live stats, pool info and active coins on top, automatic trading with wallet, MEXC and Gate balances and trading rules beside the arbitrage scanner, and the sell and buy tables for ten trade sizes (lab copy, invented data)](https://raw.githubusercontent.com/logicencoder/cex-dex-arb-overview/ab1122ddbe05dc47b3ddfe485f40cd741a9aa630/assets/cex-dex-arbitrage-app-pool-discovery-arb-scanner-trading-rules.png)
+![CEX/DEX Arbitrage App: load pools, live stats, pool info and active coins on top, automatic trading with wallet, MEXC and Gate balances and trading rules beside the arbitrage scanner, and the sell and buy tables for ten trade sizes (lab copy, invented data)](https://raw.githubusercontent.com/logicencoder/cex-dex-arb-overview/2173abaa9a840da5ef55867cfba352064da510b0/assets/cex-dex-arbitrage-app-pool-discovery-arb-scanner-trading-rules.png)
 
 One of my first big applications, a monolith of roughly twenty thousand lines. I used it to test how such a project can be taken apart into microservices, how to display a lot of different real-time data at once and how to automate trades by market criteria.
 
@@ -408,7 +408,7 @@ It compares the price of a token on MEXC and Gate with its price in Uniswap pool
 
 ### Ethereum Chain Swap Monitor
 
-![Ethereum Chain Swap Monitor with live swap alerts and saved quote tables](https://raw.githubusercontent.com/logicencoder/eth-chain-swaps-monitor-overview/27359c4758f914d63bcf6bf2811b0163f19e3d9a/assets/ethereum-chain-swap-monitor-desktop.png)
+![Ethereum Chain Swap Monitor with live swap alerts and saved quote tables](https://raw.githubusercontent.com/logicencoder/eth-chain-swaps-monitor-overview/d80cd5e26372a72edaf3ba752eb59a71bd98446e/assets/ethereum-chain-swap-monitor-desktop.png)
 
 Another data-heavy build: following swaps on Ethereum as they happen means processing a large amount of data reliably in real time.
 

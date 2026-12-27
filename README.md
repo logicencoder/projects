@@ -87,7 +87,7 @@ It is a desktop program for satellite TV and radio over DVB-S and DVB-S2, from a
 
 ### Military Flights Monitor
 
-![Military Flights Monitor live map over Europe with military aircraft, flight paths and the contacts list](https://raw.githubusercontent.com/logicencoder/military-flights-monitor-bridge-overview/1f81bfc3cdef78566ede2a342f838b3f7b5f2855/assets/military-flights-monitor-live-map-europe-dark.png)
+![Military Flights Monitor live map over Europe with military aircraft, flight paths and the contacts list](https://raw.githubusercontent.com/logicencoder/military-flights-monitor-bridge-overview/377160d617b261e9b756c2dde0432dd39e072e66/assets/military-flights-monitor-live-map-europe-dark.png)
 
 Public ADS-B observations of military aircraft on a live map with four basemaps and replay, a searchable board, and views for activity, regions, missions, signal, intel and history.
 
@@ -152,7 +152,7 @@ A visitor picks one of about 1,100 MEXC USDT spot pairs and sees its price, 24-h
 
 ### CVE Exploit Tracker
 
-![CVE Exploit Tracker overview: KEV catalogue counters, the vulnerabilities to patch first, overdue KEV deadlines and KEV additions per week](https://raw.githubusercontent.com/logicencoder/cve-exploit-tracker-overview/c114993636feae603d08a646dacf60296b57fee1/assets/cve-exploit-tracker-desktop.png)
+![CVE Exploit Tracker overview: KEV catalogue counters, the vulnerabilities to patch first, overdue KEV deadlines and KEV additions per week](https://raw.githubusercontent.com/logicencoder/cve-exploit-tracker-overview/8eddf56f90c1c5ac3692e07239579e08da3a3ec8/assets/cve-exploit-tracker-desktop.png)
 
 Exploited vulnerabilities from public records (the CISA KEV catalogue and recent NVD publications) in a searchable digest, with the vulnerabilities to patch first and overdue KEV deadlines.
 
@@ -167,7 +167,7 @@ Exploited vulnerabilities from public records (the CISA KEV catalogue and recent
 
 ### Security Orchestrator
 
-![Security Orchestrator overview with threat posture, open findings by severity, devices to look at first, event ticker and intel feeds (lab copy, invented data)](https://raw.githubusercontent.com/logicencoder/security-orchestrator-overview/27dc7beee32765d851b0bde0cc49dd2b64819e0f/assets/security-orchestrator-overview.png)
+![Security Orchestrator overview with threat posture, open findings by severity, devices to look at first, event ticker and intel feeds (lab copy, invented data)](https://raw.githubusercontent.com/logicencoder/security-orchestrator-overview/ea5afc31abea34a46a4e3b66cf29ee89c34fda72/assets/security-orchestrator-overview.png)
 
 A self-hosted, defensive vulnerability-management console for my own network and websites. It finds the devices on the networks it is allowed to scan, lists their services and installed packages, matches them against a local copy of public vulnerability databases (NVD, CISA KEV, EPSS, OSV, Exploit-DB, Ubuntu and Debian trackers), confirms findings with safe checks only (Metasploit runs just a module's `check`), and plans package upgrades that run only after two approvals, with a dry run and rollback. Websites get passive header and TLS checks, and active checks only with an authorisation. It runs around the clock on my own server; the screenshots come from a lab copy with invented data, because the real data is private; the earlier Red-Team Lite project was merged into it.
 
@@ -248,7 +248,7 @@ The repository ships one out-of-tree kernel module, the stb0899 driver patched f
 
 ### LE Pulse
 
-![LE Pulse console, Overview screen: summary tiles above 52 monitors, next to open incidents, response times and recent alerts (lab copy, invented data)](https://raw.githubusercontent.com/logicencoder/le-pulse-overview/0a12c24a1e6c7e73bb5afbe8e85f9e6b83c4c02b/assets/le-pulse-overview.png)
+![LE Pulse console, Overview screen: summary tiles above 52 monitors, next to open incidents, response times and recent alerts (lab copy, invented data)](https://raw.githubusercontent.com/logicencoder/le-pulse-overview/469be948fac7d55c177072a39bd7e8a21bf2f56b/assets/le-pulse-overview.png)
 
 My own monitoring system: one tool that answers both "is it down" and "why" for my services and a handful of hosts. It runs around the clock on my own server; the screenshots come from a lab copy with invented data, because the real data is private.
 

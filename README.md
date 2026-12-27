@@ -121,7 +121,7 @@ Nine live modules and a Space overview page share one workspace. Earth observati
 
 ### MEXC Trading App
 
-![MEXC Trading App trading desk: bot panel with five modes, BTCUSDT chart, order book, deposits, balances of nine assets and the live trade tape (lab copy, invented data)](https://raw.githubusercontent.com/logicencoder/mexc_trading_app-overview/8cfcf3795ddfb723442d5e177d35c4fb6d1d0345/assets/mexc-trading-app-desktop-demo.png)
+![MEXC Trading App trading desk: bot panel with five modes, BTCUSDT chart, order book, deposits, balances of nine assets and the live trade tape (lab copy, invented data)](https://raw.githubusercontent.com/logicencoder/mexc_trading_app-overview/56fd091bd32051eb2035ed66161c62ce3b166585/assets/mexc-trading-app-desktop-demo.png)
 
 Building my own trading interface with bots, completely from the ground up, was a dream of mine for many years. I wanted full control over how I trade, with manual trading and automation in one workstation that I understand to the last detail.
 
@@ -195,7 +195,7 @@ It is one web application with separate workspaces: Studio (transcribe, edit lin
 
 ### Le Sound Normalizer
 
-![Le Sound Normalizer in three looks side by side: cyan dark, green dark and cyan light, with meters, compressor, oscilloscope, spectrum and 17-band equalizer](https://raw.githubusercontent.com/logicencoder/le-sound-normalizer-overview/e98b1085c7b79b886c5d3a5b737919b50368fe00/assets/le-sound-normalizer-three-themes.png)
+![Le Sound Normalizer in three looks side by side: cyan dark, green dark and cyan light, with meters, compressor, oscilloscope, spectrum and 17-band equalizer](https://raw.githubusercontent.com/logicencoder/le-sound-normalizer-overview/ec4d6f62b7d6acea92032661e5b60e4caf4084d0/assets/le-sound-normalizer-three-themes.png)
 
 Watching films, the jump from quiet dialogue to a loud action scene meant reaching for the volume again and again, which is annoying. I built a normalizer for that. It was also my test of building, compiling and packaging an application for Windows, because most of what I write targets Linux.
 
@@ -311,7 +311,7 @@ You can operate it: a command deck for a fictional light frigate with three sect
 
 ### Ethereum Gas Tracker
 
-![Ethereum Gas Tracker live app with gas price history, network statistics, fee calculator and hourly heatmap](https://raw.githubusercontent.com/logicencoder/ethereum-gas-tracker-plugin-overview/88be7491f61e871819923c501517219f48b1b0a4/assets/ethereum-gas-tracker-desktop.png)
+![Ethereum Gas Tracker live app with gas price history, network statistics, fee calculator and hourly heatmap](https://raw.githubusercontent.com/logicencoder/ethereum-gas-tracker-plugin-overview/9b637eb69a1b67fdbffec0ee03a9a184337fd723/assets/ethereum-gas-tracker-desktop.png)
 
 Other gas trackers did not have everything I wanted, so I built my own. It runs publicly on my site and was also a test bed for server-side rendering and search-engine optimisation.
 
@@ -377,7 +377,7 @@ A fast native Linux player for local audio and video and for URLs such as YouTub
 
 ### WP Visitor Stats
 
-![WP Visitor Stats dashboard in the dark admin theme with visit KPIs, visitor trends, new vs returning, traffic sources, top pages and a heat map of hours (lab copy, invented data)](https://raw.githubusercontent.com/logicencoder/wp-visitor-stats-plugin-overview/ea76a25370ac805110774f8bd830bef2f3e025b9/assets/wp-visitor-stats-dashboard-desktop.png)
+![WP Visitor Stats dashboard in the dark admin theme with visit KPIs, visitor trends, new vs returning, traffic sources, top pages and a heat map of hours (lab copy, invented data)](https://raw.githubusercontent.com/logicencoder/wp-visitor-stats-plugin-overview/29678351771ac82fe49fd7972717cd0d393d24b7/assets/wp-visitor-stats-dashboard-desktop.png)
 
 The existing website-analytics solutions did not suit me, so I built my own the way I want to look at my site. It has things that are usually paid features elsewhere, and some that I wanted on top of that. It runs in production on logicencoder.com; the screenshot comes from a lab copy with invented data, because the real statistics are private.
 
@@ -493,7 +493,7 @@ Eight views show where the air is clean, where it is not and how that changed. T
 
 ### Awair Monitor Dashboard
 
-![Awair Monitor Dashboard with the air score, main metrics and 24-hour trend](https://raw.githubusercontent.com/logicencoder/le-awair-monitor-dashboard-overview/d5a614de123c245761f89db6dbcd25a4feb4d33e/assets/awair-monitor-dashboard-desktop.png)
+![Awair Monitor Dashboard with the air score, main metrics and 24-hour trend](https://raw.githubusercontent.com/logicencoder/le-awair-monitor-dashboard-overview/efbce5e3fda1388825791e562912baddbe159773/assets/awair-monitor-dashboard-desktop.png)
 
 Nothing like this existed: the manufacturer only offers a complicated cloud route. I found that the device has a local API, so I built my own dashboard in the browser.
 

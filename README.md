@@ -183,19 +183,20 @@ For every pair of workers it shows whether the backup runs, how old its data is 
 
 ### Le DVBS Viewer
 
-![Le DVBS Viewer playing a TV channel: channel list of 59 stations with satellite and frequency, live picture, infobar with now and next programme, transponder, signal bars and stream badges, timeshift slider and info bar (lab copy, invented data)](https://raw.githubusercontent.com/logicencoder/le-dvbs-viewer-overview/bcacdedd8984aff815f264a3d2b0b5ac2599c0bc/assets/le-dvbs-viewer-player.png)
+![Le DVBS Viewer main window: station list with logos, live picture with the infobar, timeshift slider and signal bars (lab copy, invented data)](https://raw.githubusercontent.com/logicencoder/le-dvbs-viewer-overview/c67f29b561ebb0a08ffa66378316e19f403cf283/assets/le-dvbs-viewer-main-picture.png)
 
 One of the projects I wanted to do for a long time. I found nothing like it for Linux, so I made it myself.
 
-It is a desktop program for satellite TV and radio over DVB-S and DVB-S2, from a USB tuner or a SAT>IP server: live TV and radio, timeshift, recording, EPG, teletext, a transponder analyzer, signal analysis and a web interface in one window. The screenshot comes from a lab copy with invented stations; the program itself is fully working and in use on my own Linux receiver computer.
+It is a desktop program for satellite TV and radio over DVB-S and DVB-S2, from a USB tuner or a SAT>IP server: live TV and radio, timeshift, recording, EPG, teletext, a transponder analyzer, signal analysis and setup of a dish with a motor in one window. It also has a web interface and its own Android app. The screenshot comes from a lab copy with invented stations; the program itself is fully working and in use on my own Linux receiver computer.
 
 | Layer | Technologies |
 |---|---|
 | Application | Rust, GTK 4 |
+| Phone app | Kotlin, Jetpack Compose |
 | Playback | GStreamer, NVIDIA NVDEC |
 | Tuner access | Linux DVB API, SAT>IP |
 | Standards | MPEG-TS, DVB service information, teletext, DVB subtitles |
-| Platform | Linux |
+| Platform | Linux, Android |
 
 [Overview](https://github.com/logicencoder/le-dvbs-viewer-overview)
 

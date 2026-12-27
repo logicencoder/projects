@@ -51,7 +51,7 @@ Everything happens inside Telegram: the buyer browses applications with images, 
 
 ### Logic Encoder Work Brain
 
-![Logic Encoder Work Brain 3D knowledge graph with notes, sources and connections](https://raw.githubusercontent.com/logicencoder/second-brain-overview/89c554a1591e77a0cb345fbbfa31c61339b31377/assets/work-brain-3d-desktop.png)
+![Logic Encoder Work Brain 3D knowledge graph with notes, sources and connections](https://raw.githubusercontent.com/logicencoder/second-brain-overview/329878a53be7ced2551c7fd7cace4bcf4d47f2bc/assets/work-brain-3d-desktop.png)
 
 My work is spread over dozens of projects, notes and decisions. Based on Andrej Karpathy's idea of an LLM-maintained wiki and the 3D brain application from Nate Herk's AIS-OS, I built a personal knowledge system so that I can work more efficiently. It really does improve my work; I have checked that myself.
 
@@ -195,7 +195,7 @@ It is one web application with separate workspaces: Studio (transcribe, edit lin
 
 ### Le Sound Normalizer
 
-![Le Sound Normalizer in three looks side by side: cyan dark, green dark and cyan light, with meters, compressor, oscilloscope, spectrum and 17-band equalizer](https://raw.githubusercontent.com/logicencoder/le-sound-normalizer-overview/2c55f569e4def41e1896f621749d67fa1523def1/assets/le-sound-normalizer-three-themes.png)
+![Le Sound Normalizer in three looks side by side: cyan dark, green dark and cyan light, with meters, compressor, oscilloscope, spectrum and 17-band equalizer](https://raw.githubusercontent.com/logicencoder/le-sound-normalizer-overview/711f10114f0ed0f7efc5ee7ea4a2ce3a2d4d730e/assets/le-sound-normalizer-three-themes.png)
 
 Watching films, the jump from quiet dialogue to a loud action scene meant reaching for the volume again and again, which is annoying. I built a normalizer for that. It was also my test of building, compiling and packaging an application for Windows, because most of what I write targets Linux.
 
@@ -423,7 +423,7 @@ A Python process reads new Ethereum blocks and logs from a node, recognises swap
 
 ### System Monitor App
 
-![System Monitor App terminal dashboard with nine tabs, status line, CPU and RAM, processes, alerts, network, disks, services, GPU and temperatures](https://raw.githubusercontent.com/logicencoder/system-monitor-app-overview/583554880720f7a1f644682ce0b35190d32a4dd7/assets/system-monitor-app-desktop.png)
+![System Monitor App terminal dashboard with nine tabs, status line, CPU and RAM, processes, alerts, network, disks, services, GPU and temperatures](https://raw.githubusercontent.com/logicencoder/system-monitor-app-overview/26739aca6145e5ef378deeb5171140ce32c834fd/assets/system-monitor-app-desktop.png)
 
 I did not want seven terminals open just to watch the hardware. I wanted to work more efficiently, so I put everything in one place.
 

@@ -12,9 +12,9 @@ The technology listed with each project is not a limit; I use whatever a project
 
 ### Universal Service Manager
 
-![Universal Service Manager services as cards with CPU and memory curves, ports, restarts and controls (lab copy, invented data)](https://raw.githubusercontent.com/logicencoder/universal-service-manager-overview/2fce86edf5593f65df9b0acdb5741d7b68d67b0c/assets/universal-service-manager-services.png)
+![Universal Service Manager services as cards with CPU and memory curves, ports, restarts and controls (lab copy, invented data)](https://raw.githubusercontent.com/logicencoder/universal-service-manager-overview/8752f60754d089a9e246dbbd167f412826d6cbf2/assets/universal-service-manager-services.png)
 
-Running a growing set of applications meant a terminal for each of them, separate tools for logs, Docker and systemd, and an SSH session for every small change. I wanted to work efficiently with everything in one place and found nothing that fitted my requirements, so I built my own.
+Running a growing set of applications meant a terminal for each of them, separate tools for logs, Docker and systemd, and an SSH session for every small change. I wanted to work efficiently with everything in one place and found nothing that fitted my requirements, so I built my own. It saves the time I used to lose switching between tools, and it is the control point for most of what I run.
 
 Python apps, Node.js tools, shell jobs, containers and native services appear together as one fleet, as cards or in a dense table, with their running state, resource use and controls. Beside them sit host resources, a view of every process (including ones outside the managed fleet) and logs that can be narrowed to warnings and errors, so I can tell whether one application is struggling or the whole machine is under pressure and act on it right there. It runs around the clock on several of my own Linux machines; the screenshots come from a lab copy with invented data, because the real data is private.
 
@@ -51,7 +51,7 @@ Everything happens inside Telegram: the buyer browses applications with images, 
 
 ### Logic Encoder Work Brain
 
-![Logic Encoder Work Brain 3D knowledge graph with notes, sources and connections](https://raw.githubusercontent.com/logicencoder/second-brain-overview/1e343275a7bc133c6f8562b7d76a79991957b4bd/assets/work-brain-3d-desktop.png)
+![Logic Encoder Work Brain 3D knowledge graph with notes, sources and connections](https://raw.githubusercontent.com/logicencoder/second-brain-overview/89c554a1591e77a0cb345fbbfa31c61339b31377/assets/work-brain-3d-desktop.png)
 
 My work is spread over dozens of projects, notes and decisions. Based on Andrej Karpathy's idea of an LLM-maintained wiki and the 3D brain application from Nate Herk's AIS-OS, I built a personal knowledge system so that I can work more efficiently. It really does improve my work; I have checked that myself.
 
@@ -69,9 +69,11 @@ Notes become points of an explorable 3D graph, coloured by kind (work knowledge,
 
 ### Le DVBS Viewer
 
-![Le DVBS Viewer playing a TV channel: channel list of 59 stations with satellite and frequency, live picture, infobar with now and next programme, transponder, signal bars and stream badges, timeshift slider and info bar (lab copy, invented data)](https://raw.githubusercontent.com/logicencoder/le-dvbs-viewer-overview/8af7a232bc9a63fcb4bf5da7a95dbc582aef0cc9/assets/le-dvbs-viewer-player.png)
+![Le DVBS Viewer playing a TV channel: channel list of 59 stations with satellite and frequency, live picture, infobar with now and next programme, transponder, signal bars and stream badges, timeshift slider and info bar (lab copy, invented data)](https://raw.githubusercontent.com/logicencoder/le-dvbs-viewer-overview/7cd54327fa61c86efae4938167143d94aa47accf/assets/le-dvbs-viewer-player.png)
 
-A Linux desktop program for satellite TV and radio over DVB-S and DVB-S2, from a USB tuner or a SAT>IP server: live TV and radio, timeshift, recording, EPG, teletext, a transponder analyzer, signal analysis and a web interface in one window. The screenshot comes from a lab copy with invented stations; the program itself is fully working and in use on my own Linux receiver computer.
+One of the projects I wanted to do for a long time. I found nothing like it for Linux, so I made it myself.
+
+It is a desktop program for satellite TV and radio over DVB-S and DVB-S2, from a USB tuner or a SAT>IP server: live TV and radio, timeshift, recording, EPG, teletext, a transponder analyzer, signal analysis and a web interface in one window. The screenshot comes from a lab copy with invented stations; the program itself is fully working and in use on my own Linux receiver computer.
 
 | Layer | Technologies |
 |---|---|
@@ -102,7 +104,7 @@ A Python worker keeps a 14-day sighting log and sends snapshots to a live servic
 
 ### Celestial Lab
 
-![Celestial Lab space overview with the station model, world map, instruments and space data panels](https://raw.githubusercontent.com/logicencoder/celestial-lab-plugin-overview/1749aff2009695140aabb492c73202fe8d2b1963/assets/celestial-lab-desktop.jpg)
+![Celestial Lab space overview with the station model, world map, instruments and space data panels](https://raw.githubusercontent.com/logicencoder/celestial-lab-plugin-overview/9b69d0c96346643194ef089e6e0190c4219b3a0f/assets/celestial-lab-desktop.jpg)
 
 Mostly a fun project: I am an astronomy fan, and I wanted one place where I can look at space instead of many separate archives.
 
@@ -119,7 +121,7 @@ Nine live modules and a Space overview page share one workspace. Earth observati
 
 ### MEXC Trading App
 
-![MEXC Trading App trading desk: bot panel with five modes, BTCUSDT chart, order book, deposits, balances of nine assets and the live trade tape (lab copy, invented data)](https://raw.githubusercontent.com/logicencoder/mexc_trading_app-overview/e489c9ab8c44c4a2c5c0ccec44a918fca84dac2a/assets/mexc-trading-app-desktop-demo.png)
+![MEXC Trading App trading desk: bot panel with five modes, BTCUSDT chart, order book, deposits, balances of nine assets and the live trade tape (lab copy, invented data)](https://raw.githubusercontent.com/logicencoder/mexc_trading_app-overview/8cfcf3795ddfb723442d5e177d35c4fb6d1d0345/assets/mexc-trading-app-desktop-demo.png)
 
 Building my own trading interface with bots, completely from the ground up, was a dream of mine for many years. I wanted full control over how I trade, with manual trading and automation in one workstation that I understand to the last detail.
 
@@ -134,7 +136,7 @@ It is a configurable trading desk: panels can be moved, resized and collapsed, a
 
 ### MEXC Live Trading Stats
 
-![MEXC Live Trading Stats live app with the markets table, prices, volume and buy share](https://raw.githubusercontent.com/logicencoder/mexc-live-stats-plugin-overview/23ce88d58f57584fff047a5a95c18264f2756488/assets/mexc-live-stats-desktop.png)
+![MEXC Live Trading Stats live app with the markets table, prices, volume and buy share](https://raw.githubusercontent.com/logicencoder/mexc-live-stats-plugin-overview/f9ea9ea1f2b1161b9da21a9919bf8360551c4b96/assets/mexc-live-stats-desktop.png)
 
 A test of optimisation: processing a lot of real-time data, aggregating it and drawing it for many visitors at once without wasting resources. There is also an app of the same kind for the Gate exchange: [Gate Live Stats](https://logicencoder.com/gate-app/).
 
@@ -178,7 +180,7 @@ A self-hosted, defensive vulnerability-management console for my own network and
 
 ### LE Karaoke Studio
 
-![LE Karaoke Studio, Audio Effects Lab playing a song from a playlist: the Circular mirror visualizer moves with the music above the waveform and the 20-band equalizer, beside the grid of effects and the settings of the chosen one](https://raw.githubusercontent.com/logicencoder/le-karaoke-studio-overview/4e6e46b2f34c519d8e2daf1d0ead620619dd3b06/assets/le-karaoke-studio-audio-effects.png)
+![LE Karaoke Studio, Audio Effects Lab playing a song from a playlist: the Circular mirror visualizer moves with the music above the waveform and the 20-band equalizer, beside the grid of effects and the settings of the chosen one](https://raw.githubusercontent.com/logicencoder/le-karaoke-studio-overview/5d4c1cc4798a570a373796d8b8e222b1dddbfd40/assets/le-karaoke-studio-audio-effects.png)
 
 I was curious how the applications that add subtitles to a video are made, so I started to take the idea apart. That was reverse engineering, and step by step I kept adding more multimedia features. The audio-effects lab came from something I had wanted for years: building effects for music myself.
 
@@ -193,7 +195,7 @@ It is one web application with separate workspaces: Studio (transcribe, edit lin
 
 ### Le Sound Normalizer
 
-![Le Sound Normalizer in three looks side by side: cyan dark, green dark and cyan light, with meters, compressor, oscilloscope, spectrum and 17-band equalizer](https://raw.githubusercontent.com/logicencoder/le-sound-normalizer-overview/228e9b764b56d0f879b0838bfbc1811d0fd3718c/assets/le-sound-normalizer-three-themes.png)
+![Le Sound Normalizer in three looks side by side: cyan dark, green dark and cyan light, with meters, compressor, oscilloscope, spectrum and 17-band equalizer](https://raw.githubusercontent.com/logicencoder/le-sound-normalizer-overview/2c55f569e4def41e1896f621749d67fa1523def1/assets/le-sound-normalizer-three-themes.png)
 
 Watching films, the jump from quiet dialogue to a loud action scene meant reaching for the volume again and again, which is annoying. I built a normalizer for that. It was also my test of building, compiling and packaging an application for Windows, because most of what I write targets Linux.
 
@@ -262,7 +264,7 @@ It checks websites, ports, DNS names, certificates, domains, mail servers, datab
 
 ### LE Failover Monitor
 
-![LE Failover Monitor: seven channels between the main and the backup machine, what each pair of workers does together, traffic, repairs and processor load (lab copy, invented data)](https://raw.githubusercontent.com/logicencoder/le-failover-monitor-overview/8981d332c66cd2f32549308e098a73e538a412c3/assets/le-failover-monitor-machines.png)
+![LE Failover Monitor: seven channels between the main and the backup machine, what each pair of workers does together, traffic, repairs and processor load (lab copy, invented data)](https://raw.githubusercontent.com/logicencoder/le-failover-monitor-overview/19e7db09943c655eab95ff5635115111589c1b11/assets/le-failover-monitor-machines.png)
 
 I run the same applications on two machines, a main one and a backup, and this page tells me whether the backup would really take over. It runs around the clock on my own servers; the screenshots come from a lab copy with invented data, because the real data is private.
 
@@ -278,7 +280,7 @@ For every pair of workers it shows whether the backup runs, whether it works all
 
 ### TS Analyzer
 
-![TS Analyzer transponder scanner with scan progress and locked transponders with their channels (lab copy, invented data)](https://raw.githubusercontent.com/logicencoder/ts-analyzer-overview/b309aae7a4446aec48f1705cb3496f39846fbe48/assets/ts-analyzer-scanner-desktop.png)
+![TS Analyzer transponder scanner with scan progress and locked transponders with their channels (lab copy, invented data)](https://raw.githubusercontent.com/logicencoder/ts-analyzer-overview/2abe629335de01e656253fddf2fdca5ed5944c1d/assets/ts-analyzer-scanner-desktop.png)
 
 I am interested in satellite feeds and in analysing streams, not in watching television. I wanted an application for looking inside transport streams.
 
@@ -292,7 +294,7 @@ A stream can look unstable because of reception, tuning, transport errors or the
 
 ### Rocinante
 
-![Rocinante, Nav and Tactical: sensor grid with 18 contacts, encounter forecast, 3D solar system map, contact list, velocity, acceleration and drive histories, sensor array and system log](https://raw.githubusercontent.com/logicencoder/roci-command-center-overview/4f395f5fbf456125c1c5f17aa20ad3c6119ca7f6/assets/rocinante-desktop.png)
+![Rocinante, Nav and Tactical: sensor grid with 18 contacts, encounter forecast, 3D solar system map, contact list, velocity, acceleration and drive histories, sensor array and system log](https://raw.githubusercontent.com/logicencoder/roci-command-center-overview/c5c999f9fdf6920867856149a98f61f7e2d01d55/assets/rocinante-desktop.png)
 
 A fictional ship command deck that I built to show a visual style I can deploy to other applications: dense, instrument-like panels, 3D scenes and live-moving data.
 
@@ -309,7 +311,7 @@ You can operate it: a command deck for a fictional light frigate with three sect
 
 ### Ethereum Gas Tracker
 
-![Ethereum Gas Tracker live app with gas price history, network statistics, fee calculator and hourly heatmap](https://raw.githubusercontent.com/logicencoder/ethereum-gas-tracker-plugin-overview/d364fd21d0e01bbc0883e632e37750bb392104aa/assets/ethereum-gas-tracker-desktop.png)
+![Ethereum Gas Tracker live app with gas price history, network statistics, fee calculator and hourly heatmap](https://raw.githubusercontent.com/logicencoder/ethereum-gas-tracker-plugin-overview/88be7491f61e871819923c501517219f48b1b0a4/assets/ethereum-gas-tracker-desktop.png)
 
 Other gas trackers did not have everything I wanted, so I built my own. It runs publicly on my site and was also a test bed for server-side rendering and search-engine optimisation.
 
@@ -356,7 +358,7 @@ It shows what the connected adapters and the tuner can see, keeps the history of
 
 ### LE Media Player
 
-![LE Media Player playing a synthetic demo track: Event horizon visualizer, waveform, transport, 20-band equalizer, playlist, visualizer gallery and the tuning panel](https://raw.githubusercontent.com/logicencoder/le-media-player-overview/9dc0ac95a3d7da946efe20a7ba3bb0cd2cc99ec3/assets/le-media-player-desktop.png)
+![LE Media Player playing a synthetic demo track: Event horizon visualizer, waveform, transport, 20-band equalizer, playlist, visualizer gallery and the tuning panel](https://raw.githubusercontent.com/logicencoder/le-media-player-overview/5be2a204a92187109fcdec7aba1365635b15aad7/assets/le-media-player-desktop.png)
 
 A test project: porting my browser-based audio-effects lab to Rust. I wanted to learn Rust, development, building and compiling, so I picked something I already understood.
 
@@ -375,9 +377,9 @@ A fast native Linux player for local audio and video and for URLs such as YouTub
 
 ### WP Visitor Stats
 
-![WP Visitor Stats dashboard in the dark admin theme with visit KPIs, visitor trends, new vs returning, traffic sources, top pages and a heat map of hours (lab copy, invented data)](https://raw.githubusercontent.com/logicencoder/wp-visitor-stats-plugin-overview/0280cf60eca3d0117f79462ff577a7b8e77b8f54/assets/wp-visitor-stats-dashboard-desktop.png)
+![WP Visitor Stats dashboard in the dark admin theme with visit KPIs, visitor trends, new vs returning, traffic sources, top pages and a heat map of hours (lab copy, invented data)](https://raw.githubusercontent.com/logicencoder/wp-visitor-stats-plugin-overview/ea76a25370ac805110774f8bd830bef2f3e025b9/assets/wp-visitor-stats-dashboard-desktop.png)
 
-The existing website-analytics solutions did not suit me, so I built my own the way I want to look at my site. It has the reports I wanted and did not find in them. It runs in production on logicencoder.com; the screenshot comes from a lab copy with invented data, because the real statistics are private.
+The existing website-analytics solutions did not suit me, so I built my own the way I want to look at my site. It has things that are usually paid features elsewhere, and some that I wanted on top of that. It runs in production on logicencoder.com; the screenshot comes from a lab copy with invented data, because the real statistics are private.
 
 Inside WordPress it shows how visitors reach the site and what they use: an overview of traffic, content reports, geographic and technology reports, campaigns, custom events, interaction heatmaps, live visitors, AI crawler and AI referral reports, a URL shortener, bot activity and ban management. Retention (180 days by default), excluded addresses and tracking options are configurable.
 
@@ -391,7 +393,7 @@ Inside WordPress it shows how visitors reach the site and what they use: an over
 
 ### CEX/DEX Arbitrage App
 
-![CEX/DEX Arbitrage App: load pools, live stats, pool info and active coins on top, automatic trading with wallet, MEXC and Gate balances and trading rules beside the arbitrage scanner, and the sell and buy tables for ten trade sizes (lab copy, invented data)](https://raw.githubusercontent.com/logicencoder/cex-dex-arb-overview/18a057948d7d95787259449bb434a9872780eb8b/assets/cex-dex-arbitrage-app-pool-discovery-arb-scanner-trading-rules.png)
+![CEX/DEX Arbitrage App: load pools, live stats, pool info and active coins on top, automatic trading with wallet, MEXC and Gate balances and trading rules beside the arbitrage scanner, and the sell and buy tables for ten trade sizes (lab copy, invented data)](https://raw.githubusercontent.com/logicencoder/cex-dex-arb-overview/ab1122ddbe05dc47b3ddfe485f40cd741a9aa630/assets/cex-dex-arbitrage-app-pool-discovery-arb-scanner-trading-rules.png)
 
 One of my first big applications, a monolith of roughly twenty thousand lines. I used it to test how such a project can be taken apart into microservices, how to display a lot of different real-time data at once and how to automate trades by market criteria.
 
@@ -406,7 +408,7 @@ It compares the price of a token on MEXC and Gate with its price in Uniswap pool
 
 ### Ethereum Chain Swap Monitor
 
-![Ethereum Chain Swap Monitor with live swap alerts and saved quote tables](https://raw.githubusercontent.com/logicencoder/eth-chain-swaps-monitor-overview/582bdb6815d7f555757dfbf1ffa6766b5f8f7e25/assets/ethereum-chain-swap-monitor-desktop.png)
+![Ethereum Chain Swap Monitor with live swap alerts and saved quote tables](https://raw.githubusercontent.com/logicencoder/eth-chain-swaps-monitor-overview/27359c4758f914d63bcf6bf2811b0163f19e3d9a/assets/ethereum-chain-swap-monitor-desktop.png)
 
 Another data-heavy build: following swaps on Ethereum as they happen means processing a large amount of data reliably in real time.
 
@@ -421,9 +423,9 @@ A Python process reads new Ethereum blocks and logs from a node, recognises swap
 
 ### System Monitor App
 
-![System Monitor App terminal dashboard with nine tabs, status line, CPU and RAM, processes, alerts, network, disks, services, GPU and temperatures](https://raw.githubusercontent.com/logicencoder/system-monitor-app-overview/35d17c6bb7fe0637126f57a076c8089adb460f78/assets/system-monitor-app-desktop.png)
+![System Monitor App terminal dashboard with nine tabs, status line, CPU and RAM, processes, alerts, network, disks, services, GPU and temperatures](https://raw.githubusercontent.com/logicencoder/system-monitor-app-overview/583554880720f7a1f644682ce0b35190d32a4dd7/assets/system-monitor-app-desktop.png)
 
-I did not want seven terminals open just to watch the hardware, so I put everything in one place and can keep working.
+I did not want seven terminals open just to watch the hardware. I wanted to work more efficiently, so I put everything in one place.
 
 A single terminal program (Textual and psutil) with a one-line status bar, nine tabs and panels for CPU with per-core load, memory and swap, processes, network rates and connections, every mounted disk with its I/O, systemd services, an NVIDIA GPU, temperature sensors and alerts from configurable thresholds. Slow sources are read in a background thread, so the screen never freezes, and a Settings window turns panels on or off and moves them between the two columns while the program runs.
 
@@ -491,7 +493,7 @@ Eight views show where the air is clean, where it is not and how that changed. T
 
 ### Awair Monitor Dashboard
 
-![Awair Monitor Dashboard with the air score, main metrics and 24-hour trend](https://raw.githubusercontent.com/logicencoder/le-awair-monitor-dashboard-overview/1206c149b61341b052b99e0cd71ea7de59608c67/assets/awair-monitor-dashboard-desktop.png)
+![Awair Monitor Dashboard with the air score, main metrics and 24-hour trend](https://raw.githubusercontent.com/logicencoder/le-awair-monitor-dashboard-overview/d5a614de123c245761f89db6dbcd25a4feb4d33e/assets/awair-monitor-dashboard-desktop.png)
 
 Nothing like this existed: the manufacturer only offers a complicated cloud route. I found that the device has a local API, so I built my own dashboard in the browser.
 
@@ -524,7 +526,7 @@ The console has thirteen views. Besides fixing titles, descriptions and redirect
 
 ### LE Settings
 
-![LE Settings status tab with site feature and Telegram alert toggles and site information (local test site)](https://raw.githubusercontent.com/logicencoder/le-settings-plugin-overview/d9dbbc1bf6944d3d0e2d57f1d37456d17c0251a3/assets/le-settings-status-desktop.png)
+![LE Settings status tab with site feature and Telegram alert toggles and site information (local test site)](https://raw.githubusercontent.com/logicencoder/le-settings-plugin-overview/2cd0a4cd2bb88d25f76a9198d7f85e90a81fe379/assets/le-settings-status-desktop.png)
 
 A test bed for managing my own WordPress site from one console: protection and security features, and notifications to me when something happens.
 

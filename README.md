@@ -51,7 +51,7 @@ Everything happens inside Telegram: the buyer browses applications with images, 
 
 ### Logic Encoder Work Brain
 
-![Logic Encoder Work Brain 3D knowledge graph with notes, sources and connections](https://raw.githubusercontent.com/logicencoder/second-brain-overview/329878a53be7ced2551c7fd7cace4bcf4d47f2bc/assets/work-brain-3d-desktop.png)
+![Logic Encoder Work Brain 3D knowledge graph with notes, sources and connections](https://raw.githubusercontent.com/logicencoder/second-brain-overview/88d1a63e31b5b9c6b6e276ac3fc6faf8c35672f6/assets/work-brain-3d-desktop.png)
 
 My work is spread over dozens of projects, notes and decisions. Based on Andrej Karpathy's idea of an LLM-maintained wiki and the 3D brain application from Nate Herk's AIS-OS, I built a personal knowledge system so that I can work more efficiently. It really does improve my work; I have checked that myself.
 
@@ -69,7 +69,7 @@ Notes become points of an explorable 3D graph, coloured by kind (work knowledge,
 
 ### Le DVBS Viewer
 
-![Le DVBS Viewer playing a TV channel: channel list of 59 stations with satellite and frequency, live picture, infobar with now and next programme, transponder, signal bars and stream badges, timeshift slider and info bar (lab copy, invented data)](https://raw.githubusercontent.com/logicencoder/le-dvbs-viewer-overview/a89bf4ed7112cfb4275a6e03ffcf847c246edf75/assets/le-dvbs-viewer-player.png)
+![Le DVBS Viewer playing a TV channel: channel list of 59 stations with satellite and frequency, live picture, infobar with now and next programme, transponder, signal bars and stream badges, timeshift slider and info bar (lab copy, invented data)](https://raw.githubusercontent.com/logicencoder/le-dvbs-viewer-overview/ab9294c9d573737c7fdcd6cfad473a792d825ea9/assets/le-dvbs-viewer-player.png)
 
 One of the projects I wanted to do for a long time. I found nothing like it for Linux, so I made it myself.
 
@@ -87,7 +87,7 @@ It is a desktop program for satellite TV and radio over DVB-S and DVB-S2, from a
 
 ### Military Flights Monitor
 
-![Military Flights Monitor live map over Europe with military aircraft, flight paths and the contacts list](https://raw.githubusercontent.com/logicencoder/military-flights-monitor-bridge-overview/377160d617b261e9b756c2dde0432dd39e072e66/assets/military-flights-monitor-live-map-europe-dark.png)
+![Military Flights Monitor live map over Europe with military aircraft, flight paths and the contacts list](https://raw.githubusercontent.com/logicencoder/military-flights-monitor-bridge-overview/cb032c863d82c4329c3266b5b2defc3cb8b2fed7/assets/military-flights-monitor-live-map-europe-dark.png)
 
 Public ADS-B observations of military aircraft on a live map with four basemaps and replay, a searchable board, and views for activity, regions, missions, signal, intel and history.
 
@@ -167,7 +167,7 @@ Exploited vulnerabilities from public records (the CISA KEV catalogue and recent
 
 ### Security Orchestrator
 
-![Security Orchestrator overview with threat posture, open findings by severity, devices to look at first, event ticker and intel feeds (lab copy, invented data)](https://raw.githubusercontent.com/logicencoder/security-orchestrator-overview/ea5afc31abea34a46a4e3b66cf29ee89c34fda72/assets/security-orchestrator-overview.png)
+![Security Orchestrator overview with threat posture, open findings by severity, devices to look at first, event ticker and intel feeds (lab copy, invented data)](https://raw.githubusercontent.com/logicencoder/security-orchestrator-overview/3f77df0769b55f2d24b1f9eb51ebcf7b64951e6f/assets/security-orchestrator-overview.png)
 
 A self-hosted, defensive vulnerability-management console for my own network and websites. It finds the devices on the networks it is allowed to scan, lists their services and installed packages, matches them against a local copy of public vulnerability databases (NVD, CISA KEV, EPSS, OSV, Exploit-DB, Ubuntu and Debian trackers), confirms findings with safe checks only (Metasploit runs just a module's `check`), and plans package upgrades that run only after two approvals, with a dry run and rollback. Websites get passive header and TLS checks, and active checks only with an authorisation. It runs around the clock on my own server; the screenshots come from a lab copy with invented data, because the real data is private; the earlier Red-Team Lite project was merged into it.
 
@@ -180,7 +180,7 @@ A self-hosted, defensive vulnerability-management console for my own network and
 
 ### LE Karaoke Studio
 
-![LE Karaoke Studio, Audio Effects Lab playing a song from a playlist: the Circular mirror visualizer moves with the music above the waveform and the 20-band equalizer, beside the grid of effects and the settings of the chosen one](https://raw.githubusercontent.com/logicencoder/le-karaoke-studio-overview/f7d7e28d54d3b99515f690ce703c5784e7a9bc55/assets/le-karaoke-studio-audio-effects.png)
+![LE Karaoke Studio, Audio Effects Lab playing a song from a playlist: the Circular mirror visualizer moves with the music above the waveform and the 20-band equalizer, beside the grid of effects and the settings of the chosen one](https://raw.githubusercontent.com/logicencoder/le-karaoke-studio-overview/c4764ca7899412562286f3a402e532e6e6ce3382/assets/le-karaoke-studio-audio-effects.png)
 
 I was curious how the applications that add subtitles to a video are made, so I started to take the idea apart. That was reverse engineering, and step by step I kept adding more multimedia features. The audio-effects lab came from something I had wanted for years: building effects for music myself.
 
@@ -195,7 +195,7 @@ It is one web application with separate workspaces: Studio (transcribe, edit lin
 
 ### Le Sound Normalizer
 
-![Le Sound Normalizer in three looks side by side: cyan dark, green dark and cyan light, with meters, compressor, oscilloscope, spectrum and 17-band equalizer](https://raw.githubusercontent.com/logicencoder/le-sound-normalizer-overview/ec4d6f62b7d6acea92032661e5b60e4caf4084d0/assets/le-sound-normalizer-three-themes.png)
+![Le Sound Normalizer in three looks side by side: cyan dark, green dark and cyan light, with meters, compressor, oscilloscope, spectrum and 17-band equalizer](https://raw.githubusercontent.com/logicencoder/le-sound-normalizer-overview/187a54bb540903bf3030576355e1a4c6af7d1516/assets/le-sound-normalizer-three-themes.png)
 
 Watching films, the jump from quiet dialogue to a loud action scene meant reaching for the volume again and again, which is annoying. I built a normalizer for that. It was also my test of building, compiling and packaging an application for Windows, because most of what I write targets Linux.
 
@@ -340,7 +340,7 @@ A public web page with the electricity market of Europe zone by zone: hourly day
 
 ### LE HSCR
 
-![LE HSCR Bluetooth tab with 24 devices on the radar, heatmap, event log and device list (lab copy, invented data)](https://raw.githubusercontent.com/logicencoder/le-hscr-overview/074b0e57b09bb34b7d55ca02a8e81716bdc6b667/assets/le-hscr-bluetooth-desktop.png)
+![LE HSCR Bluetooth tab with 24 devices on the radar, heatmap, event log and device list (lab copy, invented data)](https://raw.githubusercontent.com/logicencoder/le-hscr-overview/8dab58c0958a707567c4febafaad134f818b73ee/assets/le-hscr-bluetooth-desktop.png)
 
 A single browser console for Bluetooth, Wi-Fi, satellite reception and USB, meant for authorised radio research on equipment and networks I own or may test.
 
@@ -358,7 +358,7 @@ It shows what the connected adapters and the tuner can see, keeps the history of
 
 ### LE Media Player
 
-![LE Media Player playing a synthetic demo track: Event horizon visualizer, waveform, transport, 20-band equalizer, playlist, visualizer gallery and the tuning panel](https://raw.githubusercontent.com/logicencoder/le-media-player-overview/32b9cfc8eb16bc0bf3e225b07e7b3bc336c9323b/assets/le-media-player-desktop.png)
+![LE Media Player playing a synthetic demo track: Event horizon visualizer, waveform, transport, 20-band equalizer, playlist, visualizer gallery and the tuning panel](https://raw.githubusercontent.com/logicencoder/le-media-player-overview/09b1335195e90d39dfbf72b6784c2d7b0c6b5174/assets/le-media-player-desktop.png)
 
 A test project: porting my browser-based audio-effects lab to Rust. I wanted to learn Rust, development, building and compiling, so I picked something I already understood.
 
@@ -423,7 +423,7 @@ A Python process reads new Ethereum blocks and logs from a node, recognises swap
 
 ### System Monitor App
 
-![System Monitor App terminal dashboard with nine tabs, status line, CPU and RAM, processes, alerts, network, disks, services, GPU and temperatures](https://raw.githubusercontent.com/logicencoder/system-monitor-app-overview/26739aca6145e5ef378deeb5171140ce32c834fd/assets/system-monitor-app-desktop.png)
+![System Monitor App terminal dashboard with nine tabs, status line, CPU and RAM, processes, alerts, network, disks, services, GPU and temperatures](https://raw.githubusercontent.com/logicencoder/system-monitor-app-overview/123d9b355d967381c337f34de4d03c127502358e/assets/system-monitor-app-desktop.png)
 
 I did not want seven terminals open just to watch the hardware. I wanted to work more efficiently, so I put everything in one place.
 
@@ -564,7 +564,7 @@ These are skeletons, prototypes and work in progress. They are listed so it is c
 
 ### LE Auto Record
 
-![LE Auto Record setup screen on an OpenPLi receiver (lab render from the plugin's skin and defaults)](https://raw.githubusercontent.com/logicencoder/le-auto-record-overview/f74bb78c8523af7c2bb943d33f590fb44695ddc6/assets/le-auto-record-setup.png)
+![LE Auto Record setup screen on an OpenPLi receiver (lab render from the plugin's skin and defaults)](https://raw.githubusercontent.com/logicencoder/le-auto-record-overview/e887da84ab429895ee054186de739e7098ead197/assets/le-auto-record-setup.png)
 
 A plugin for satellite and cable receivers running OpenPLi (Enigma2): every programme watched for at least 10 minutes is saved as a normal recording in the movie folder, one file per programme, without setting a timer. The screenshot is a lab render; the plugin itself is fully working and was tested on a real VU+ Duo4K SE.
 

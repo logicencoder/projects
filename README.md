@@ -82,7 +82,7 @@ It is a desktop program for satellite TV and radio over DVB-S and DVB-S2, from a
 
 ### Military Flights Monitor
 
-![Military Flights Monitor live map over Europe with military aircraft, flight paths and the contacts list](https://raw.githubusercontent.com/logicencoder/military-flights-monitor-bridge-overview/cb032c863d82c4329c3266b5b2defc3cb8b2fed7/assets/military-flights-monitor-live-map-europe-dark.png)
+![Military Flights Monitor live map over Europe with military aircraft, flight paths and the contacts list](https://raw.githubusercontent.com/logicencoder/military-flights-monitor-bridge-overview/1aa46ce1f760a32cd968152667fe8ed5916d67ec/assets/military-flights-monitor-live-map-europe-dark.png)
 
 Public ADS-B observations of military aircraft on a live map with four basemaps and replay, a searchable board, and views for activity, regions, missions, signal, intel and history.
 
@@ -99,7 +99,7 @@ A Python worker keeps a 14-day sighting log and feeds the page. The page has a l
 
 ### CVE Exploit Tracker
 
-![CVE Exploit Tracker overview: KEV catalogue counters, the vulnerabilities to patch first, overdue KEV deadlines and KEV additions per week](https://raw.githubusercontent.com/logicencoder/cve-exploit-tracker-overview/8eddf56f90c1c5ac3692e07239579e08da3a3ec8/assets/cve-exploit-tracker-desktop.png)
+![CVE Exploit Tracker overview: KEV catalogue counters, the vulnerabilities to patch first, overdue KEV deadlines and KEV additions per week](https://raw.githubusercontent.com/logicencoder/cve-exploit-tracker-overview/ae6a35414e3046cc179ea3a15c6d4f3b53662116/assets/cve-exploit-tracker-desktop.png)
 
 Exploited vulnerabilities from public records (the CISA KEV catalogue and recent NVD publications) in a searchable digest, with the vulnerabilities to patch first and overdue KEV deadlines.
 
@@ -336,7 +336,7 @@ The repository ships one out-of-tree kernel module, the stb0899 driver patched f
 | Layer | Technologies |
 |---|---|
 | Driver | Out-of-tree stb0899.ko kernel module — DVB-S2 lock, signal scale, SNR calibration patches |
-| Sat>IP server | minisatip — RTSP port 8554, web UI 8080 |
+| Sat>IP server | minisatip |
 | Host | Ubuntu 24.04 LTS, kernel 6.8 (tested); Windows clients consume via Sat>IP |
 | Clients | DVBViewer, TransEdit, VLC, ffprobe |
 

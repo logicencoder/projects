@@ -294,7 +294,7 @@ A stream can look unstable because of reception, tuning, transport errors or the
 
 ### Rocinante
 
-![Rocinante, Nav and Tactical: sensor grid with 18 contacts, encounter forecast, 3D solar system map, contact list, velocity, acceleration and drive histories, sensor array and system log](https://raw.githubusercontent.com/logicencoder/roci-command-center-overview/c5c999f9fdf6920867856149a98f61f7e2d01d55/assets/rocinante-desktop.png)
+![Rocinante, Nav and Tactical: sensor grid with 18 contacts, encounter forecast, 3D solar system map, contact list, velocity, acceleration and drive histories, sensor array and system log](https://raw.githubusercontent.com/logicencoder/roci-command-center-overview/c101792e6615aa2a554bf2aebcadaed080c8a485/assets/rocinante-desktop.png)
 
 A fictional ship command deck that I built to show a visual style I can deploy to other applications: dense, instrument-like panels, 3D scenes and live-moving data.
 
@@ -358,7 +358,7 @@ It shows what the connected adapters and the tuner can see, keeps the history of
 
 ### LE Media Player
 
-![LE Media Player playing a synthetic demo track: Event horizon visualizer, waveform, transport, 20-band equalizer, playlist, visualizer gallery and the tuning panel](https://raw.githubusercontent.com/logicencoder/le-media-player-overview/5be2a204a92187109fcdec7aba1365635b15aad7/assets/le-media-player-desktop.png)
+![LE Media Player playing a synthetic demo track: Event horizon visualizer, waveform, transport, 20-band equalizer, playlist, visualizer gallery and the tuning panel](https://raw.githubusercontent.com/logicencoder/le-media-player-overview/32b9cfc8eb16bc0bf3e225b07e7b3bc336c9323b/assets/le-media-player-desktop.png)
 
 A test project: porting my browser-based audio-effects lab to Rust. I wanted to learn Rust, development, building and compiling, so I picked something I already understood.
 
@@ -526,7 +526,7 @@ The console has thirteen views. Besides fixing titles, descriptions and redirect
 
 ### LE Settings
 
-![LE Settings status tab with site feature and Telegram alert toggles and site information (local test site)](https://raw.githubusercontent.com/logicencoder/le-settings-plugin-overview/2cd0a4cd2bb88d25f76a9198d7f85e90a81fe379/assets/le-settings-status-desktop.png)
+![LE Settings status tab with site feature and Telegram alert toggles and site information (local test site)](https://raw.githubusercontent.com/logicencoder/le-settings-plugin-overview/cbefae3b267cb6d19f53974b5a73ff62f74f6356/assets/le-settings-status-desktop.png)
 
 A test bed for managing my own WordPress site from one console: protection and security features, and notifications to me when something happens.
 

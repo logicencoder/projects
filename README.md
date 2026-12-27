@@ -376,9 +376,9 @@ It shows what the connected adapters and the tuner can see, keeps the history of
 
 ### European Electricity Monitor
 
-![European Electricity Monitor map: bidding zones of Europe coloured from cheap to expensive](https://raw.githubusercontent.com/logicencoder/elec-prices-bridge-overview/40318c9fa3e869818fa6d8129348037c85378637/assets/european-electricity-monitor-map-desktop.png)
+![European Electricity Monitor map: bidding zones of Europe coloured from cheap to expensive](https://raw.githubusercontent.com/logicencoder/elec-prices-bridge-overview/4ecb18c5ad2c16c4f3bd508ff397056215e4568a/assets/european-electricity-monitor-map-desktop.png)
 
-I was trying out how to build a wrapper around publicly available data, and this is one of the two I made: the electricity market of Europe, zone by zone. It has hourly day-ahead prices, demand, generation by fuel, cross-border flows, installed capacity and imbalance prices, from the ENTSO-E Transparency Platform. The map colours each zone from cheap to expensive, the heatmap finds the cheapest hours, and the statistics compare markets and months.
+I was trying out how to build a wrapper around publicly available data, and this is one of the two I made: the electricity market of Europe, zone by zone. It has hourly day-ahead prices, demand, generation by fuel, cross-border flows, installed capacity and imbalance prices, from the ENTSO-E Transparency Platform. The map colours each zone from cheap to expensive, the heatmap finds the cheapest hours, and the statistics compare markets and months. Power system puts generation by fuel, consumption, export and price of one country together, and compares what each country runs on.
 
 | Layer | Technologies |
 |---|---|

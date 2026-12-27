@@ -358,11 +358,11 @@ A stream can look unstable because of reception, tuning, transport errors or the
 
 ### LE HSCR
 
-![LE HSCR Bluetooth tab with 24 devices on the radar, heatmap, event log and device list (lab copy, invented data)](https://raw.githubusercontent.com/logicencoder/le-hscr-overview/8dab58c0958a707567c4febafaad134f818b73ee/assets/le-hscr-bluetooth-desktop.png)
+![LE HSCR Bluetooth tab with 24 devices on the radar, heatmap, event log and device list (lab copy, invented data)](https://raw.githubusercontent.com/logicencoder/le-hscr-overview/be126a826cdcdedbef9f46b4732118607343ce7a/assets/le-hscr-bluetooth-desktop.png)
 
-A single browser console for Bluetooth, Wi-Fi, satellite reception and USB, meant for authorised radio research on equipment and networks I own or may test.
+This one started from curiosity: I wanted to know what is around me. It is a single browser console for Bluetooth, Wi-Fi, satellite reception and USB, meant for authorised radio research on equipment and networks I own or may test.
 
-It shows what the connected adapters and the tuner can see, keeps the history of what was seen and merges the logs of all radios into one stream. Bluetooth LE scans actively or passively and parses iBeacon and Eddystone advertisements; Wi-Fi scans in managed or monitor mode with a spectrum trace and waterfall; Wi-Fi capture saves handshakes as .pcap and hc22000 for my own networks; the satellite tuner scans transponders into a channel list, plays and records channels and analyses the transport stream; the USB view shows the device tree and can rescan or reset the host controllers when an adapter disappears. It runs in a Docker container with the adapters passed through, on my own network, without a login. The app is fully working and in use; the screenshot comes from a lab run with invented devices, because what my radios really hear is private.
+It shows what the connected adapters and the tuner can see, keeps the history of what was seen and merges the logs of all radios into one stream. Bluetooth LE scans actively or passively and parses iBeacon and Eddystone advertisements; Wi-Fi scans in managed or monitor mode with a spectrum trace and waterfall; Wi-Fi capture saves handshakes as .pcap and hc22000 for my own networks; the satellite tuner scans transponders into a channel list, plays and records channels and analyses the transport stream; the USB view shows the device tree and can rescan or reset the host controllers when an adapter disappears. It runs in a Docker container with the adapters passed through, on my own network, without a login. The app is real and runs with real adapters; the screenshot comes from a lab run with invented devices, because what my radios really hear is private.
 
 | Layer | Technologies |
 |---|---|
@@ -376,9 +376,9 @@ It shows what the connected adapters and the tuner can see, keeps the history of
 
 ### European Electricity Monitor
 
-![European Electricity Monitor overview: European day-ahead mean price, hourly price across Europe, cheapest and most expensive market and markets ranked by daily average](https://raw.githubusercontent.com/logicencoder/elec-prices-bridge-overview/430fb53260f3488f0a18b0f8c40da9a4caf46bd5/assets/european-electricity-monitor-desktop.png)
+![European Electricity Monitor overview: European day-ahead mean price, hourly price across Europe, cheapest and most expensive market and markets ranked by daily average](https://raw.githubusercontent.com/logicencoder/elec-prices-bridge-overview/721f8987dffe91d5315d1d16b6771d4615fc8a81/assets/european-electricity-monitor-desktop.png)
 
-A public web page with the electricity market of Europe zone by zone: hourly day-ahead prices, demand, generation by fuel, cross-border flows, installed capacity and imbalance prices, from the ENTSO-E Transparency Platform. Heatmaps show the cheapest hours of a day and up to 60 days of history.
+I was trying out how to build a wrapper around publicly available data, and this is one of the two I made: the electricity market of Europe, zone by zone. It has hourly day-ahead prices, demand, generation by fuel, cross-border flows, installed capacity and imbalance prices, from the ENTSO-E Transparency Platform. In the heatmaps you find the cheapest hours of a day and up to 60 days of history.
 
 | Layer | Technologies |
 |---|---|
@@ -389,9 +389,9 @@ A public web page with the electricity market of Europe zone by zone: hourly day
 
 ### Russian DC Observatory
 
-![Russian DC Observatory overview of blocked services inside Russia with provider and test data](https://raw.githubusercontent.com/logicencoder/russian-dc-observatory-monitor-overview/43f4c039837a6b3117529e57d1bd5b3bfa904e30/assets/russian-dc-observatory-desktop.png)
+![Russian DC Observatory overview of blocked services inside Russia with provider and test data](https://raw.githubusercontent.com/logicencoder/russian-dc-observatory-monitor-overview/64a727e6e12c17ca5f31eaaa115184f75a995438/assets/russian-dc-observatory-desktop.png)
 
-A research workspace for comparing evidence about Russian Internet connectivity, where sources and uncertainty stay visible and a missing observation is never treated as proof of an outage.
+Is a service in Russia down, is it blocked, or is somebody only complaining? This is a research workspace for comparing what is known about it. The sources stay visible and a missing observation is never treated as proof of an outage.
 
 The overview brings service observations, network incidents, traffic context and source freshness together; Services groups provider components, incident references and maintenance; Access shows website-access measurement samples and their coverage; facility and map views explore the infrastructure geographically; and watchlists with an in-app change feed follow the sites and components you care about.
 
@@ -405,11 +405,11 @@ The overview brings service observations, network incidents, traffic context and
 
 ### Air Quality Slovakia
 
-![Air Quality Slovakia overview with the national median index, stations and regions](https://raw.githubusercontent.com/logicencoder/air-quality-slovakia-bridge-overview/40c66aa60bb1ce45b61e4418ea9b0c4a6a2592d8/assets/air-quality-slovakia-desktop.png)
+![Air Quality Slovakia overview with the national median index, stations and regions](https://raw.githubusercontent.com/logicencoder/air-quality-slovakia-bridge-overview/d0abc26caf37151102860f8afcae6eced71ef950/assets/air-quality-slovakia-desktop.png)
 
-Air quality in Slovakia from the national monitoring network, with the source and the age of each number visible.
+The second of my two wrappers around publicly available data: the air in Slovakia from the national monitoring network, with the source and the age of each number visible.
 
-Eight views show where the air is clean, where it is not and how that changed. The overview compares the national median with the last 7 and 30 days, the map colours all 52 SHMU stations by class on the outline of Slovakia, the station table filters by class and region, the pollutant view sets each station against the WHO guideline, a four-day CAMS model forecast covers every region, history looks back 30 days, and a health view turns the class into advice. Citizen sensors and the model are labelled and kept apart from the official data. Data refreshes every hour.
+In eight views you see where the air is clean, where it is not and how that changed. The overview compares the national median with the last 7 and 30 days, the map colours all 52 SHMU stations by class on the outline of Slovakia, the station table filters by class and region, the pollutant view sets each station against the WHO guideline, a four-day CAMS model forecast covers every region, history looks back 30 days, and a health view turns the class into advice. Citizen sensors and the model are labelled and kept apart from the official data. Data refreshes every hour.
 
 | Layer | Technologies |
 |---|---|
@@ -425,9 +425,9 @@ Eight views show where the air is clean, where it is not and how that changed. T
 
 ### LE SEO
 
-![LE SEO console overview with counters, pages to look at first, findings by type and data freshness (lab copy, invented data)](https://raw.githubusercontent.com/logicencoder/le-seo-plugin-overview/9c28a750ce131ea0ccb38180c980d204eeae6084/assets/le-seo-overview.png)
+![LE SEO console overview with counters, pages to look at first, findings by type and data freshness (lab copy, invented data)](https://raw.githubusercontent.com/logicencoder/le-seo-plugin-overview/2abb4cf0800440cbc8e40b96c6805bf92b8ab2ec/assets/le-seo-overview.png)
 
-The SEO plugin of my own site, written to replace Rank Math: titles and descriptions, robots and canonical tags, Open Graph and JSON-LD, redirects, a 404 monitor, XML sitemaps and `llms.txt`, with a console that shows what search engines and AI assistants actually see. It runs on logicencoder.com; the screenshots come from a lab copy with invented data, because the real data is private.
+My SEO testing stuff, on my own site. It is a WordPress plugin written to replace Rank Math: titles and descriptions, robots and canonical tags, Open Graph and JSON-LD, redirects, a 404 monitor, XML sitemaps and `llms.txt`, with a console that shows what search engines and AI assistants actually see. It runs on logicencoder.com; the screenshots come from a lab copy with invented data, because the real data is private.
 
 The console has thirteen views. Besides fixing titles, descriptions and redirects page by page, it shows Google Search Console and Bing numbers with pages and queries losing traffic, visits from AI assistants, content weak spots such as orphan pages and images without alt text, and a scheduled check of every page; Python workers collect the outside data and push it to the plugin.
 
@@ -441,9 +441,9 @@ The console has thirteen views. Besides fixing titles, descriptions and redirect
 
 ### CFMS
 
-![CFMS Overview: tunnel status above the hostname table with live state, HTTP code, connections, requests and errors (lab copy, invented data)](https://raw.githubusercontent.com/logicencoder/cfms-overview/06377d86f7b16d0644e64edc033cf00827dc86a4/assets/cfms-desktop.png)
+![CFMS Overview: tunnel status above the hostname table with live state, HTTP code, connections, requests and errors (lab copy, invented data)](https://raw.githubusercontent.com/logicencoder/cfms-overview/23a824c520bfa6da8100ee8b39fbc92d2c983946/assets/cfms-desktop.png)
 
-My Cloudflare console: one dashboard for the tunnel that publishes my services and for the zone around it, so an access problem is checked and fixed in one place. It runs around the clock on my own server; the screenshots come from a lab copy with invented data, because the real data is private.
+My connector to Cloudflare, so that I don't have to set things up by hand. For example, I do my tunnels through it automatically. It is one dashboard for the tunnel that publishes my services and for the zone around it, and it runs around the clock on my own server; the screenshots come from a lab copy with invented data, because the real data is private.
 
 The Overview shows every hostname the tunnel serves with a live check, HTTP code and connections; endpoints are added through a YAML preview and every config write is backed up first. The zone side covers DNS records, all rule types on one Rules & Firewall screen, security events, a live test and trace, cache purge, traffic analytics and SSL/TLS settings, and the tunnel service can be started, stopped and reloaded from the header.
 
@@ -511,9 +511,9 @@ A score gauge and cards for temperature, humidity and the other air-quality valu
 
 ### LE Auto Record
 
-![LE Auto Record setup screen on an OpenPLi receiver (lab render from the plugin's skin and defaults)](https://raw.githubusercontent.com/logicencoder/le-auto-record-overview/e887da84ab429895ee054186de739e7098ead197/assets/le-auto-record-setup.png)
+![LE Auto Record setup screen on an OpenPLi receiver (lab render from the plugin's skin and defaults)](https://raw.githubusercontent.com/logicencoder/le-auto-record-overview/0a43f27f83c08cef9f625aec1051a62162a90c1b/assets/le-auto-record-setup.png)
 
-A plugin for satellite and cable receivers running OpenPLi (Enigma2): every programme watched for at least 10 minutes is saved as a normal recording in the movie folder, one file per programme, without setting a timer. The screenshot is a lab render; the plugin itself is fully working and was tested on a real VU+ Duo4K SE.
+A plugin for satellite and cable receivers running OpenPLi (Enigma2) that keeps what you watch: every programme you watch for at least 10 minutes is saved as a normal recording in the movie folder, one file per programme, without setting a timer. The screenshot is a lab render; the plugin itself is fully working and was tested on a real VU+ Duo4K SE.
 
 | Layer | Technologies |
 |---|---|

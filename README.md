@@ -376,9 +376,9 @@ It shows what the connected adapters and the tuner can see, keeps the history of
 
 ### European Electricity Monitor
 
-![European Electricity Monitor overview: European day-ahead mean price, hourly price across Europe, cheapest and most expensive market and markets ranked by daily average](https://raw.githubusercontent.com/logicencoder/elec-prices-bridge-overview/721f8987dffe91d5315d1d16b6771d4615fc8a81/assets/european-electricity-monitor-desktop.png)
+![European Electricity Monitor map: bidding zones of Europe coloured from cheap to expensive](https://raw.githubusercontent.com/logicencoder/elec-prices-bridge-overview/40318c9fa3e869818fa6d8129348037c85378637/assets/european-electricity-monitor-map-desktop.png)
 
-I was trying out how to build a wrapper around publicly available data, and this is one of the two I made: the electricity market of Europe, zone by zone. It has hourly day-ahead prices, demand, generation by fuel, cross-border flows, installed capacity and imbalance prices, from the ENTSO-E Transparency Platform. In the heatmaps you find the cheapest hours of a day and up to 60 days of history.
+I was trying out how to build a wrapper around publicly available data, and this is one of the two I made: the electricity market of Europe, zone by zone. It has hourly day-ahead prices, demand, generation by fuel, cross-border flows, installed capacity and imbalance prices, from the ENTSO-E Transparency Platform. The map colours each zone from cheap to expensive, the heatmap finds the cheapest hours, and the statistics compare markets and months.
 
 | Layer | Technologies |
 |---|---|
@@ -389,27 +389,26 @@ I was trying out how to build a wrapper around publicly available data, and this
 
 ### Russian DC Observatory
 
-![Russian DC Observatory overview of blocked services inside Russia with provider and test data](https://raw.githubusercontent.com/logicencoder/russian-dc-observatory-monitor-overview/64a727e6e12c17ca5f31eaaa115184f75a995438/assets/russian-dc-observatory-desktop.png)
+![Russian DC Observatory overview of blocked services inside Russia with provider and test data](https://raw.githubusercontent.com/logicencoder/russian-dc-observatory-monitor-overview/0e8367e91213e12de6f2de3a123d9287b7610892/assets/russian-dc-observatory-desktop.png)
 
 Is a service in Russia down, is it blocked, or is somebody only complaining? This is a research workspace for comparing what is known about it. The sources stay visible and a missing observation is never treated as proof of an outage.
 
-The overview brings service observations, network incidents, traffic context and source freshness together; Services groups provider components, incident references and maintenance; Access shows website-access measurement samples and their coverage; facility and map views explore the infrastructure geographically; and watchlists with an in-app change feed follow the sites and components you care about.
+You see which of 14 services are likely blocked inside Russia, what 13 providers say about their own incidents, a map of 61 data centre facilities, and how the Internet of the whole country is doing by access tests, traffic and routing.
 
 | Layer | Technologies |
 |---|---|
-| Application | Python; SQLite |
-| Dashboard | JavaScript; HTML; CSS; SVG |
-| Administration | WordPress; PHP |
+| Data collection | Python; SQLite |
+| Public page | WordPress plugin in PHP; JavaScript; HTML; CSS; SVG |
 
 [Overview](https://github.com/logicencoder/russian-dc-observatory-monitor-overview) · [Live](https://logicencoder.com/russian-dc-observatory/)
 
 ### Air Quality Slovakia
 
-![Air Quality Slovakia overview with the national median index, stations and regions](https://raw.githubusercontent.com/logicencoder/air-quality-slovakia-bridge-overview/d0abc26caf37151102860f8afcae6eced71ef950/assets/air-quality-slovakia-desktop.png)
+![Air Quality Slovakia map with the terrain of Slovakia and the stations coloured by class](https://raw.githubusercontent.com/logicencoder/air-quality-slovakia-bridge-overview/9e5868e5891154e89b14946940038af9b8c0133b/assets/air-quality-slovakia-terrain-map-desktop.png)
 
 The second of my two wrappers around publicly available data: the air in Slovakia from the national monitoring network, with the source and the age of each number visible.
 
-In eight views you see where the air is clean, where it is not and how that changed. The overview compares the national median with the last 7 and 30 days, the map colours all 52 SHMU stations by class on the outline of Slovakia, the station table filters by class and region, the pollutant view sets each station against the WHO guideline, a four-day CAMS model forecast covers every region, history looks back 30 days, and a health view turns the class into advice. Citizen sensors and the model are labelled and kept apart from the official data. Data refreshes every hour.
+In eight views you see where the air is clean, where it is not and how that changed. The overview compares the national median with the last 7 and 30 days, the map colours all 53 SHMU stations by class over plain Slovakia or its mountains, the station table filters by class and region, the pollutant view sets each station against the WHO guideline, a four-day CAMS model forecast covers every region, history looks back 30 days, and a health view turns the class into advice. Citizen sensors and the model are labelled and kept apart from the official data. Data refreshes every hour.
 
 | Layer | Technologies |
 |---|---|

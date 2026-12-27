@@ -248,7 +248,7 @@ The repository ships one out-of-tree kernel module, the stb0899 driver patched f
 
 ### LE Pulse
 
-![LE Pulse console, Overview screen: summary tiles above 52 monitors, next to open incidents, response times and recent alerts (lab copy, invented data)](https://raw.githubusercontent.com/logicencoder/le-pulse-overview/469be948fac7d55c177072a39bd7e8a21bf2f56b/assets/le-pulse-overview.png)
+![LE Pulse console, Overview screen: summary tiles above 52 monitors, next to open incidents, response times and recent alerts (lab copy, invented data)](https://raw.githubusercontent.com/logicencoder/le-pulse-overview/a869b7ee77550bef651430dbc52371e3a4408b05/assets/le-pulse-overview.png)
 
 My own monitoring system: one tool that answers both "is it down" and "why" for my services and a handful of hosts. It runs around the clock on my own server; the screenshots come from a lab copy with invented data, because the real data is private.
 

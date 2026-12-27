@@ -393,7 +393,7 @@ Inside WordPress it shows how visitors reach the site and what they use: an over
 
 ### CEX/DEX Arbitrage App
 
-![CEX/DEX Arbitrage App: load pools, live stats, pool info and active coins on top, automatic trading with wallet, MEXC and Gate balances and trading rules beside the arbitrage scanner, and the sell and buy tables for ten trade sizes (lab copy, invented data)](https://raw.githubusercontent.com/logicencoder/cex-dex-arb-overview/2173abaa9a840da5ef55867cfba352064da510b0/assets/cex-dex-arbitrage-app-pool-discovery-arb-scanner-trading-rules.png)
+![CEX/DEX Arbitrage App: load pools, live stats, pool info and active coins on top, automatic trading with wallet, MEXC and Gate balances and trading rules beside the arbitrage scanner, and the sell and buy tables for ten trade sizes (lab copy, invented data)](https://raw.githubusercontent.com/logicencoder/cex-dex-arb-overview/cd236e362c902835f6670df9aba61aebd62be776/assets/cex-dex-arbitrage-app-pool-discovery-arb-scanner-trading-rules.png)
 
 One of my first big applications, a monolith of roughly twenty thousand lines. I used it to test how such a project can be taken apart into microservices, how to display a lot of different real-time data at once and how to automate trades by market criteria.
 

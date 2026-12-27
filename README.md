@@ -12,7 +12,7 @@ The technology listed with each project is not a limit; I use whatever a project
 
 ### Universal Service Manager
 
-![Universal Service Manager services as cards with CPU and memory curves, ports, restarts and controls (lab copy, invented data)](https://raw.githubusercontent.com/logicencoder/universal-service-manager-overview/05d159c09401c2d63f146aebadcc48692f16a10b/assets/universal-service-manager-services.png)
+![Universal Service Manager services as cards with CPU and memory curves, ports, restarts and controls (lab copy, invented data)](https://raw.githubusercontent.com/logicencoder/universal-service-manager-overview/683f6d4f28fb68f41549c66f5abce2f4333fef60/assets/universal-service-manager-services.png)
 
 Running a growing set of applications meant a terminal for each of them, separate tools for logs, Docker and systemd, and an SSH session for every small change. I wanted to work efficiently with everything in one place and found nothing that fitted my requirements, so I built my own. It saves the time I used to lose switching between tools, and it is the control point for most of what I run.
 
@@ -115,7 +115,7 @@ It checks websites, ports, DNS names, certificates, domains, mail servers, datab
 
 ### Ethereum Gas Tracker
 
-![Ethereum Gas Tracker live app with gas price history, network statistics, fee calculator and hourly heatmap](https://raw.githubusercontent.com/logicencoder/ethereum-gas-tracker-plugin-overview/1170aa8d83c248d720ab047b8ba56fc193114d36/assets/ethereum-gas-tracker-desktop.png)
+![Ethereum Gas Tracker live app with gas price history, network statistics, fee calculator and hourly heatmap](https://raw.githubusercontent.com/logicencoder/ethereum-gas-tracker-plugin-overview/852903f17a10c1e80773640e231c168a286a6046/assets/ethereum-gas-tracker-desktop.png)
 
 Other gas trackers did not have everything I wanted, so I built my own. It runs publicly on my site and was also a test bed for server-side rendering and search-engine optimisation.
 
@@ -346,7 +346,7 @@ In eight views you see where the air is clean, where it is not and how that chan
 
 ### MEXC Live Trading Stats
 
-![MEXC Live Trading Stats, Overview of BTC/USDT: last price, change, volume, trades, net flow and bot score, price range and volume split](https://raw.githubusercontent.com/logicencoder/mexc-live-stats-plugin-overview/5c1b0c532421170ae0c9f774e9710ef67e06f6cb/assets/mexc-live-stats-pair-overview.png)
+![MEXC Live Trading Stats, Overview of BTC/USDT: last price, change, volume, trades, net flow and bot score, price range and volume split](https://raw.githubusercontent.com/logicencoder/mexc-live-stats-plugin-overview/67f5943f16e4c3c49ce63e790550c5dea0e20c51/assets/mexc-live-stats-pair-overview.png)
 
 A test of optimisation: processing a lot of real-time data, aggregating it and drawing it for many visitors at once without wasting resources. There is also an app of the same kind for the Gate exchange: [Gate Live Stats](https://logicencoder.com/gate-app/).
 
@@ -441,7 +441,7 @@ The console has thirteen views. Besides fixing titles, descriptions and redirect
 
 ### CFMS
 
-![CFMS Overview: tunnel status above the hostname table with live state, HTTP code, connections, requests and errors (lab copy, invented data)](https://raw.githubusercontent.com/logicencoder/cfms-overview/605889126c4b777dbcebde03905de4e315e60905/assets/cfms-desktop.png)
+![CFMS Overview: tunnel status above the hostname table with live state, HTTP code, connections, requests and errors (lab copy, invented data)](https://raw.githubusercontent.com/logicencoder/cfms-overview/daee9da7ee8e6466664c4808eb61d289547af2fa/assets/cfms-desktop.png)
 
 My connector to Cloudflare, so that I don't have to set things up by hand. For example, I do my tunnels through it automatically. It is one dashboard for the tunnel that publishes my services and for the zone around it, and it runs around the clock on my own server; the screenshots come from a lab copy with invented data, because the real data is private.
 

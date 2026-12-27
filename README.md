@@ -89,14 +89,14 @@ A Linux desktop program for satellite TV and radio over DVB-S and DVB-S2, from a
 
 Public ADS-B observations of military aircraft on a live map with four basemaps and replay, a searchable board, and views for activity, regions, missions, signal, intel and history.
 
-A Python worker keeps a 14-day sighting log and posts snapshots to a WordPress plugin. The page has a live map with trails and a density layer, a contact card with a 1 to 10 interest score and its reasons, a board that sorts, filters and exports to CSV, 48-hour activity charts and an intel view with aircraft on station, close pairs and new airframes. It is placed with one shortcode.
+A Python worker keeps a 14-day sighting log and sends snapshots to a live service and a WordPress plugin. The page has a live map with trails and a density layer, a contact card with a 1 to 10 interest score and its reasons, a board that sorts, filters and exports to CSV, 48-hour activity charts and an intel view with special missions, close pairs and new airframes. It is placed with one shortcode.
 
 | Layer | Technologies |
 |---|---|
 | Type | WordPress plugin |
-| Worker | Python, SQLite sighting log |
+| Worker | Python, SQLite sighting log, ClickHouse archive |
 | Plugin | PHP and WordPress, REST ingest, shortcode |
-| Interface | JavaScript, Leaflet, SVG charts |
+| Interface | JavaScript, MapLibre GL JS, SVG charts |
 
 [Overview](https://github.com/logicencoder/military-flights-monitor-bridge-overview) · [Live](https://logicencoder.com/military-flight-tracker/)
 

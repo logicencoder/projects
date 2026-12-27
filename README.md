@@ -12,7 +12,7 @@ The technology listed with each project is not a limit; I use whatever a project
 
 ### Universal Service Manager
 
-![Universal Service Manager services as cards with CPU and memory curves, ports, restarts and controls (lab copy, invented data)](https://raw.githubusercontent.com/logicencoder/universal-service-manager-overview/40cd57ac05303b745dda6669b6aff4fcd7e259cf/assets/universal-service-manager-services.png)
+![Universal Service Manager services as cards with CPU and memory curves, ports, restarts and controls (lab copy, invented data)](https://raw.githubusercontent.com/logicencoder/universal-service-manager-overview/6dadb35d2d4e34f8dc2cd65ec5a9386d0849a8a3/assets/universal-service-manager-services.png)
 
 Running a growing set of applications meant a terminal for each of them, separate tools for logs, Docker and systemd, and an SSH session for every small change. I wanted to work efficiently with everything in one place and found nothing that fitted my requirements, so I built my own. It saves the time I used to lose switching between tools, and it is the control point for most of what I run.
 

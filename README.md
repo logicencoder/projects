@@ -165,7 +165,7 @@ Exploited vulnerabilities from public records (the CISA KEV catalogue and recent
 
 ### Security Orchestrator
 
-![Security Orchestrator overview with threat posture, open findings by severity, devices to look at first, event ticker and intel feeds (lab copy, invented data)](https://raw.githubusercontent.com/logicencoder/security-orchestrator-overview/96dde876bb8b63aef6dda0d21bb83c1329fb820d/assets/security-orchestrator-overview.png)
+![Security Orchestrator overview with threat posture, open findings by severity, devices to look at first, event ticker and intel feeds (lab copy, invented data)](https://raw.githubusercontent.com/logicencoder/security-orchestrator-overview/27dc7beee32765d851b0bde0cc49dd2b64819e0f/assets/security-orchestrator-overview.png)
 
 A self-hosted, defensive vulnerability-management console for my own network and websites. It finds the devices on the networks it is allowed to scan, lists their services and installed packages, matches them against a local copy of public vulnerability databases (NVD, CISA KEV, EPSS, OSV, Exploit-DB, Ubuntu and Debian trackers), confirms findings with safe checks only (Metasploit runs just a module's `check`), and plans package upgrades that run only after two approvals, with a dry run and rollback. Websites get passive header and TLS checks, and active checks only with an authorisation. It runs around the clock on my own server; the screenshots come from a lab copy with invented data, because the real data is private; the earlier Red-Team Lite project was merged into it.
 
@@ -391,7 +391,7 @@ Inside WordPress it shows how visitors reach the site and what they use: an over
 
 ### CEX/DEX Arbitrage App
 
-![MEXC-DEX Arb Monitor with live arbitrage spreads per token](https://raw.githubusercontent.com/logicencoder/cex-dex-arb-overview/8a98f79288635cda5e1d18afb64c716dafd6668d/assets/cex-dex-arb-monitor-desktop.png)
+![CEX/DEX Arbitrage App: load pools, live stats, pool info and active coins on top, automatic trading with wallet, MEXC and Gate balances and trading rules beside the arbitrage scanner, and the sell and buy tables for ten trade sizes (lab copy, invented data)](https://raw.githubusercontent.com/logicencoder/cex-dex-arb-overview/18a057948d7d95787259449bb434a9872780eb8b/assets/cex-dex-arbitrage-app-pool-discovery-arb-scanner-trading-rules.png)
 
 One of my first big applications, a monolith of roughly twenty thousand lines. I used it to test how such a project can be taken apart into microservices, how to display a lot of different real-time data at once and how to automate trades by market criteria.
 

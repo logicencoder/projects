@@ -421,11 +421,11 @@ A Python process reads new Ethereum blocks and logs from a node, recognises swap
 
 ### System Monitor App
 
-![System Monitor App terminal dashboard with status line, CPU and RAM, processes, network, disks, firewall, services and alerts](https://raw.githubusercontent.com/logicencoder/system-monitor-app-overview/5f5c22821834c5e7211ed596e67d8e03c67b44d1/assets/system-monitor-app-desktop.png)
+![System Monitor App terminal dashboard with nine tabs, status line, CPU and RAM, processes, alerts, network, disks, services, GPU and temperatures](https://raw.githubusercontent.com/logicencoder/system-monitor-app-overview/35d17c6bb7fe0637126f57a076c8089adb460f78/assets/system-monitor-app-desktop.png)
 
 I did not want seven terminals open just to watch the hardware, so I put everything in one place and can keep working.
 
-A single terminal program (Textual and psutil, also built as one Linux x86_64 executable) with a one-line status bar and panels for CPU with per-core load, memory and swap, processes, network rates and connections, every mounted disk with its I/O, the firewall, systemd services and alerts from configurable thresholds; an NVIDIA GPU, temperature sensors with the battery and the app's own usage can be switched on. Slow sources are read in a background thread, so the screen never freezes, and a Settings window turns panels on or off and moves them between the two columns while the program runs.
+A single terminal program (Textual and psutil) with a one-line status bar, nine tabs and panels for CPU with per-core load, memory and swap, processes, network rates and connections, every mounted disk with its I/O, systemd services, an NVIDIA GPU, temperature sensors and alerts from configurable thresholds. Slow sources are read in a background thread, so the screen never freezes, and a Settings window turns panels on or off and moves them between the two columns while the program runs.
 
 | Layer | Technologies |
 |---|---|

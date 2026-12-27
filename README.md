@@ -131,7 +131,7 @@ Nine live modules and a Space overview page share one workspace. Earth observati
 
 ### MEXC Live Trading Stats
 
-![MEXC Live Trading Stats live app with the markets table, prices, volume and buy share](https://raw.githubusercontent.com/logicencoder/mexc-live-stats-plugin-overview/5f2bd7e0adc4617e3df9db832f42cea82b20f3bc/assets/mexc-live-stats-desktop.png)
+![MEXC Live Trading Stats live app with the markets table, prices, volume and buy share](https://raw.githubusercontent.com/logicencoder/mexc-live-stats-plugin-overview/62990e9532cd85e3222e68c90db655bd89919326/assets/mexc-live-stats-desktop.png)
 
 A test of optimisation: processing a lot of real-time data, aggregating it and drawing it for many visitors at once without wasting resources. There is also an app of the same kind for the Gate exchange: [Gate Live Stats](https://logicencoder.com/gate-app/).
 
@@ -177,7 +177,7 @@ It is one web application with separate workspaces: Studio (transcribe, edit lin
 
 ### Logic Encoder Work Brain
 
-![Logic Encoder Work Brain 3D knowledge graph with notes, sources and connections](https://raw.githubusercontent.com/logicencoder/second-brain-overview/7e44b9dba9e4f0c745884acd9a2814aa1d360e21/assets/work-brain-3d-desktop.png)
+![Logic Encoder Work Brain 3D knowledge graph with notes, sources and connections](https://raw.githubusercontent.com/logicencoder/second-brain-overview/734d9d19764d47030948f74b6f15b2f50df7b25b/assets/work-brain-3d-desktop.png)
 
 My work is spread over dozens of projects, notes and decisions. Based on Andrej Karpathy's idea of an LLM-maintained wiki and the 3D brain application from Nate Herk's AIS-OS, I built a personal knowledge system so that I can work more efficiently. It really does improve my work; I have checked that myself.
 
@@ -195,7 +195,7 @@ Notes become points of an explorable 3D graph, coloured by kind (work knowledge,
 
 ### LE Pulse
 
-![LE Pulse console, Overview screen: summary tiles above 52 monitors, next to open incidents, response times and recent alerts (lab copy, invented data)](https://raw.githubusercontent.com/logicencoder/le-pulse-overview/15bff4590c9f29d4a47b53701149a15a2698e5f7/assets/le-pulse-overview.png)
+![LE Pulse console, Overview screen: summary tiles above 52 monitors, next to open incidents, response times and recent alerts (lab copy, invented data)](https://raw.githubusercontent.com/logicencoder/le-pulse-overview/629bcb863ee6c0361c27f3a9258670c5bfcbc465/assets/le-pulse-overview.png)
 
 My own monitoring system: one tool that answers both "is it down" and "why" for my services and a handful of hosts. It runs around the clock on my own server; the screenshots come from a lab copy with invented data, because the real data is private.
 
@@ -211,17 +211,17 @@ It checks websites, ports, DNS names, certificates, domains, mail servers, datab
 
 ### LE Failover Monitor
 
-![LE Failover Monitor Stats: uptime strip of every worker, response times, machine load and the list of changes (lab copy, invented data)](https://raw.githubusercontent.com/logicencoder/le-failover-monitor-overview/c1f88a57ef187262d9ce5693d9446d3f69f4d777/assets/le-failover-monitor-stats.png)
+![LE Failover Monitor Stats: uptime strip of every worker, response times, machine load and the list of changes (lab copy, invented data)](https://raw.githubusercontent.com/logicencoder/le-failover-monitor-overview/d4be693a0e1cbc6a23a0bb702f132285e5141a25/assets/le-failover-monitor-stats.png)
 
 I run the same applications on two machines, a main one and a backup, and this page tells me whether the backup would really take over. It runs around the clock on my own servers; the screenshots come from a lab copy with invented data, because the real data is private.
 
-For every pair of workers it shows whether the backup runs, whether it works all the time or only waits, how old its data is and whether it is carrying the application right now. It draws the channels between the machines with their traffic and round trip, lists every repair, copy and link cut, and keeps uptime, takeovers and response times for the last 7 days. The page is read-only: nothing on either machine can be started or stopped from it.
+For every pair of workers it shows whether the backup runs, how old its data is and whether it is carrying the application right now. It lists every change and keeps uptime, takeovers and response times for the last 7 days. The page is read-only: nothing on either machine can be started or stopped from it.
 
 | Layer | Technologies |
 |---|---|
 | Type | Monitoring server with a web page |
 | Application | Python, standard library only |
-| Supporting technologies | SQLite; HTML, CSS, JavaScript, SVG; systemd |
+| Supporting technologies | SQLite; HTML, CSS, JavaScript, SVG |
 
 [Overview](https://github.com/logicencoder/le-failover-monitor-overview)
 
@@ -440,7 +440,7 @@ The console has thirteen views. Besides fixing titles, descriptions and redirect
 
 ### CFMS
 
-![CFMS Overview: tunnel status above the hostname table with live state, HTTP code, connections, requests and errors (lab copy, invented data)](https://raw.githubusercontent.com/logicencoder/cfms-overview/a5c9b585a12c8fac1ad7e9fed9b96aa8c9e4aa06/assets/cfms-desktop.png)
+![CFMS Overview: tunnel status above the hostname table with live state, HTTP code, connections, requests and errors (lab copy, invented data)](https://raw.githubusercontent.com/logicencoder/cfms-overview/91787f926f84b557da2f15f489718bb0b4cefd54/assets/cfms-desktop.png)
 
 My connector to Cloudflare, so that I don't have to set things up by hand. For example, I do my tunnels through it automatically. It is one dashboard for the tunnel that publishes my services and for the zone around it, and it runs around the clock on my own server; the screenshots come from a lab copy with invented data, because the real data is private.
 

@@ -180,7 +180,7 @@ A self-hosted, defensive vulnerability-management console for my own network and
 
 ### LE Karaoke Studio
 
-![LE Karaoke Studio, Audio Effects Lab playing a song from a playlist: the Circular mirror visualizer moves with the music above the waveform and the 20-band equalizer, beside the grid of effects and the settings of the chosen one](https://raw.githubusercontent.com/logicencoder/le-karaoke-studio-overview/5d4c1cc4798a570a373796d8b8e222b1dddbfd40/assets/le-karaoke-studio-audio-effects.png)
+![LE Karaoke Studio, Audio Effects Lab playing a song from a playlist: the Circular mirror visualizer moves with the music above the waveform and the 20-band equalizer, beside the grid of effects and the settings of the chosen one](https://raw.githubusercontent.com/logicencoder/le-karaoke-studio-overview/f7d7e28d54d3b99515f690ce703c5784e7a9bc55/assets/le-karaoke-studio-audio-effects.png)
 
 I was curious how the applications that add subtitles to a video are made, so I started to take the idea apart. That was reverse engineering, and step by step I kept adding more multimedia features. The audio-effects lab came from something I had wanted for years: building effects for music myself.
 

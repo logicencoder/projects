@@ -469,9 +469,30 @@ A single terminal program (Textual and psutil) with a one-line status bar, nine 
 - [Logic Encoder Login System](https://github.com/logicencoder/logicencoder-login-system-plugin-overview)
 - [TS Analyzer](https://github.com/logicencoder/ts-analyzer-overview)
 
-## In short
+## Looking back at all of it
 
-In short: real-time data and exchange tooling, blockchain monitoring, media processing, native desktop software, WordPress plugins and web applications, hardware and driver work, and the tools that keep it all running. Each project is a place where I learned how something works.
+It is quite a mix. Sometimes the tool I needed didn't exist, sometimes something annoyed me, and sometimes I was simply curious how a thing works inside. That was enough to start.
+
+**What I have built so far**
+
+- **Live data.** Trades on crypto exchanges, swaps on Ethereum, gas fees, aircraft, electricity prices, air quality. Collect a lot of it, add it up and draw it in real time, without needing a bigger server for it.
+- **Tools for my own machines.** One place to run everything, watch the hardware, check the backups and look after Cloudflare, instead of seven open terminals.
+- **Security.** A scanner that finds the weak spots and helps me patch them, a database of what is being exploited right now, and a shop where I tested protections around payments.
+- **Trading.** My own desk with bots, and a comparison of exchanges with decentralised pools.
+- **Sound and video.** A normalizer for Windows, a karaoke studio, and a media player in Rust.
+- **Satellites, radio and hardware.** A viewer for Linux, a SAT>IP server that works on my receiver, and a tuner card I rescued by repairing its driver.
+- **My website.** The theme, the statistics, the SEO and the plugins behind the apps are my own.
+- **AI.** A second brain that remembers my projects and notes, and helps me work with them.
+
+**What I can build**
+
+A service that runs in the background, a live dashboard, a WordPress plugin, a shop inside Telegram, a desktop program for Linux or Windows, or a fix for a driver nobody looks after any more. I have done each of these at least once, and they are all on this page. I decide the architecture, direct AI coding agents, then check and run what comes out. When a project needs a language or a technology I don't know yet, I learn it. The media player, for example, is how I learned Rust.
+
+**What I enjoy about it**
+
+Starting from nothing and having something that works. Watching it handle real data, and improving it by what I see. Taking things apart to find out how they behave, and saving hardware I didn't want to throw away. And finally making the things I had wanted for years: the satellite viewer, my own trading desk, my own audio effects. I am also an astronomy fan, so there is a piece of space here too.
+
+I do this as a hobby, and I keep learning with every one of them.
 
 ---
 

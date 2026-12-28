@@ -183,7 +183,7 @@ For every pair of workers it shows whether the backup runs, how old its data is 
 
 ### Le DVBS Viewer
 
-![Le DVBS Viewer with a free station from Astra 28.2E: station list, live picture with the infobar, timeshift slider and signal bars](https://raw.githubusercontent.com/logicencoder/le-dvbs-viewer-overview/b7c3de48d36a9e117946d2a9f1365fc400ce96b7/assets/le-dvbs-viewer-live-station.png)
+![Le DVBS Viewer with a free station from Astra 28.2E: station list, live picture with the infobar, timeshift slider and signal bars](https://raw.githubusercontent.com/logicencoder/le-dvbs-viewer-overview/f8fbe48ffc65c8664509c1e5b82803fd09477208/assets/le-dvbs-viewer-live-station.png)
 
 One of the projects I wanted to do for a long time. I found nothing like it for Linux, so I made it myself.
 

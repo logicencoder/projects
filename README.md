@@ -246,7 +246,7 @@ You see which of 14 services are likely blocked inside Russia, what 13 providers
 
 ### CVE Exploit Tracker
 
-![CVE Exploit Tracker overview: KEV catalogue counters, the vulnerabilities to patch first, overdue KEV deadlines and KEV additions per week](https://raw.githubusercontent.com/logicencoder/cve-exploit-tracker-overview/2c826e10cadb294b36516afbc4ffa23cddccd911/assets/cve-exploit-tracker-desktop.png)
+![CVE Exploit Tracker overview: KEV catalogue counters, the vulnerabilities to patch first, overdue KEV deadlines and KEV additions per week](https://raw.githubusercontent.com/logicencoder/cve-exploit-tracker-overview/5a3589c34e50899bab6f79f405caeaaa055bb01b/assets/cve-exploit-tracker-desktop.png)
 
 Exploited vulnerabilities from public records (the CISA KEV catalogue and recent NVD publications) in a searchable digest, with the vulnerabilities to patch first and overdue KEV deadlines.
 

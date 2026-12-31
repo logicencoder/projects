@@ -187,7 +187,7 @@ For every pair of workers it shows whether the backup runs, how old its data is 
 
 One of the projects I wanted to do for a long time. I found nothing like it for Linux, so I made it myself.
 
-It is a desktop program for satellite TV and radio over DVB-S and DVB-S2, from a USB tuner or a SAT>IP server: live TV and radio, timeshift, recording, EPG, teletext, a transponder analyzer, signal analysis and setup of a dish with a motor in one window. It also has a web interface and its own Android app. It is fully working and in use on my own Linux receiver computer, where the screenshot comes from.
+It is a desktop program for satellite TV and radio over DVB-S and DVB-S2, from a USB tuner or a SAT>IP server: live TV and radio, timeshift, recording, EPG, teletext, a transponder analyzer, signal analysis and setup of a dish with a motor in one window. It also has a web interface and its own Android app. It is fully working and in use on my own Linux receiver computer.
 
 | Layer | Technologies |
 |---|---|
@@ -441,7 +441,7 @@ The console has thirteen views. Besides fixing titles, descriptions and redirect
 
 ### CFMS
 
-![CFMS Overview: tunnel status above the hostname table with live state, HTTP code, connections, requests and errors (lab copy, invented data)](https://raw.githubusercontent.com/logicencoder/cfms-overview/daee9da7ee8e6466664c4808eb61d289547af2fa/assets/cfms-desktop.png)
+![CFMS Overview: tunnel status above the hostname table with live state, HTTP code, connections, requests and errors (lab copy, invented data)](https://raw.githubusercontent.com/logicencoder/cfms-overview/f5436bd5056465627e021fb2d8a61420964c8527/assets/cfms-desktop.png)
 
 My connector to Cloudflare, so that I don't have to set things up by hand. For example, I do my tunnels through it automatically. It is one dashboard for the tunnel that publishes my services and for the zone around it, and it runs around the clock on my own server; the screenshots come from a lab copy with invented data, because the real data is private.
 

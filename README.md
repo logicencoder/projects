@@ -260,7 +260,7 @@ Exploited vulnerabilities from public records (the CISA KEV catalogue and recent
 
 ### Celestial Lab
 
-![Celestial Lab space overview: the main number of every module, the world now and the closest events](https://raw.githubusercontent.com/logicencoder/celestial-lab-plugin-overview/a95a66735fa143713ece75bee9bca8458da42a74/assets/celestial-lab-desktop.jpg)
+![Celestial Lab space overview: the main number of every module, the world now and the closest events](https://raw.githubusercontent.com/logicencoder/celestial-lab-plugin-overview/bf289b98315a007cbc4c7fe823d4b074aa0c1e5f/assets/celestial-lab-desktop.jpg)
 
 Mostly a fun project: I am an astronomy fan, and I wanted one place where I can look at space instead of many separate archives.
 

@@ -260,11 +260,11 @@ Exploited vulnerabilities from public records (the CISA KEV catalogue and recent
 
 ### Celestial Lab
 
-![Celestial Lab space overview with the station model, world map, instruments and space data panels](https://raw.githubusercontent.com/logicencoder/celestial-lab-plugin-overview/2dc3a220ca5bd622a0ddeae571e97b7bd883f95f/assets/celestial-lab-desktop.jpg)
+![Celestial Lab space overview: the main number of every module, the world now and the closest events](https://raw.githubusercontent.com/logicencoder/celestial-lab-plugin-overview/dd37f146eca58a2c209ba5672118de67f21320d0/assets/celestial-lab-desktop.jpg)
 
 Mostly a fun project: I am an astronomy fan, and I wanted one place where I can look at space instead of many separate archives.
 
-Nine live modules and a Space overview page share one workspace. Earth observation shows earthquakes, satellite fire detections, industrial fires, Arctic and Antarctic sea ice and a day-and-night globe. Satellites follows every tracked object from the CelesTrak catalogues on a live 3D globe, predicts visible passes for your location and watches orbital decay. People in space lists who is aboard the ISS and Tiangong with their ground track; the Moon module computes phases, eclipses and landing sites without any feed; Space weather and Sun show the Kp index, aurora forecast, 12 solar channels, active regions and flare probabilities; and there are views for launches, near-Earth asteroids, fireballs and exoplanets.
+Ten modules and a Space overview page share one workspace. Earth observation has earthquakes, fires seen from satellites, industrial fires, sea ice, clouds and a day-and-night globe. Satellites follows the CelesTrak catalogue on a live 3D globe, predicts the passes over your place and watches which orbits are falling. People in space says who is on the ISS and Tiangong and what the stations fly over now. Moon counts phases, eclipses and distances itself. Space weather and Sun cover the Kp index, the aurora, the solar wind, the active regions and the flares. Then there are launches with their pads and rockets, asteroids and fireballs, exoplanets on a map of the galaxy, and a 3D Gallery where rockets, ships and probes stand next to each other at one scale. Every map and globe can be turned and zoomed.
 
 | Layer | Technologies |
 |---|---|
